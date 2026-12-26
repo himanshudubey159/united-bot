@@ -1,0 +1,39 @@
+Source URL: https://www.united.ac.in/ucer/download//patent/Patents%202024.pdf
+==================================================
+
+--- Page 1 ---
+UNITED COLLEGE OF ENGINEERING & RESEARCH, NAINI RAYAGRAJ
+Deartment of Computer Science and Engineering
+Patent
+SESSION: 2023-2024
+Sr. No. Faculty Name Authors' Name Title Date Application No:
+Dr. Shruti Bharadwaj, Dr. Suneetha Rikhari, Dr. u Sivraji, Dr. K. Srinivasa Rao, Mr. Prasant Soni , Real Time Traffic Management using IoT and Machine
+1 Dr. Shruti Bharadwaj 04 August 2023 202311052673
+Dr. U.Devee Prasan, Mr. K. Syam Babu, Dr. V.V.S. Sasank, Dr. R. Rajavignesh, Mr. Msreedhar Learning Techniques
+Dr. Shruti Bharadwaj, Dr. Suneetha Rikhari, Dr. u Sivraji, Dr. K. Srinivasa Rao, Mr. Prasant Soni , Dr. Real Time Traffic Management using IoT and Machine
+2 Mr. Prasant Soni 04 August 2023 202311052673
+U.Devee Prasan, Mr. K. Syam Babu, Dr. V.V.S. Sasank, Dr. R. Rajavignesh, Mr. Msreedhar Learning Techniques
+Sambit Satpathy , Vijay Kumar Dwivedi , Adithya Padthe, Srinivas Aditya Vaddadi, Mahesh Singh
+3 Dr. Vijay Kumar Dwivedi Block chain Based Health Care System 06 November 2023 389280-001
+Swati Vashisht
+Ms. Lata Yadav, Ms. Poonam Sangwan, Ms. Jyoti Kesarwani, Ms. Charvi, Ms. Ankita Sharma, Mr. Inteligent Web Services: Empowering User Experiences
+4 Ms. Jyoti Kesarwani 08 January 2024 202411001519A
+Anurag Mishra Through Machine Learning
+Mr. Shivendra Kumar Dr.Thangavelu Subburaj, Shivendra Kumar Singh, Rashima Mahajan, Udaya Pratap
+5 Traffic Control Barrier 07 March 2024 6351543
+Singh Singh, Dr. Varun Kumar, Dr.Ravindran Ramkumar
+Dr. Nandkishor Marotrao Sawal, Prof. Avinash Rambhau Mankar, rakesh Dubey, Ravi kant Singh, Dr.
+6 Ms. Akansha Singh Shruti Bhardwaj, Akansha Singh, Pankaj Ramesh Katwar, Dr. Ankush A. Mankar, Kunal Kishor Floor Cleaning Device 15 March 2023 405298-001
+Meshram, Dr. Sachin G. Ghalme, Dr. Charmanu Yadav, Dr. Raju Kumar Thakur
+Vivek Kumar Pandey, Dr. Shiv Prakash, Gaurav Ojha, Dr. Ram Bhushan,Dr Pawan Kumar, Saifullah
+7 Mr. Vivek Pandey Intrusion Detection System for Wireless Sensor Networks 24 March 2024 6355122
+Khalid
+Vivek Kumar Pandey, Dr. Shiv Prakash, Gaurav Ojha, Dr. Ram Bhushan,Dr Pawan Kumar, Saifullah
+8 Mr. Gaurav Ojha Intrusion Detection System for Wireless Sensor Networks 24 March 2024 6355122
+Khalid
+Vivek Kumar Pandey, Dr. Shiv Prakash, Pradeep Kumar Tiwari, Animesh Tripathi, Adesh Srivastava, Graphical image of a system for leach protocol optimization
+9 Mr. Vivek Pandey 31 March 2024 6356328
+Prof. Narendra Kumar Shukla, Saifullah Khalid using Gini index.
+Dr arun deepak, Vivek Kumar Pandey,anil kumar,bikram kumar dutta, dr. ruchi lal, smriti singh Emotion Detection and Analysis System for social Media
+10 Mr. Vivek Pandey 202341048098
+chauhan, adarsh kumar,vandana yadav Posts

@@ -1,0 +1,616 @@
+Source URL: https://www.united.ac.in/ucer/Faculty-Details-CS.php
+Page Title: United College of Engineering & Research, Prayagraj
+==================================================
+
+## List of Faculty
+
+Computer Science & Engineering Department
+
+# Dr. Vijay Kumar Dwivedi
+
+# Designation : Associate Professor & Dean
+
+# Qualification : Ph.D.
+
+# Date of Joining : 20-07-2018
+
+# Areas of Specialization  : Machine learning, Sentiment Mining, Argentic AI
+
+# Association Type  : Regular
+
+# Dr. Dharmendra Kumar
+
+# Designation : Associate Professor
+
+# Qualification : Ph.D.
+
+# Date of Joining : 09-10-2001
+
+# Areas of Specialization  : Algorithm, Machine Learning, Database, Automata, Computer Network.
+
+# Association Type  : Regular
+
+# Dr. Bhanu Partap Rai
+
+# Designation : Assistant Professor (Trainer)
+
+# Qualification : Ph.D.
+
+# Date of Joining : 29-07-2015
+
+# Areas of Specialization  : C,C++,DS,java,sProgramming
+
+# Association Type  : Regular
+
+# Dr. Snehlata
+
+# Designation : Assistant Professor
+
+# Qualification : Ph.D.
+
+# Date of Joining : 06-09-2021
+
+# Areas of Specialization  : ML & GenAI, Cyber Forensics, Cyber Security, Information Security, Blockchain
+
+# Association Type  : Regular
+
+# Dr. Saket Kumar Choudhary
+
+# Designation : Associate Professor
+
+# Qualification : Ph.D.
+
+# Date of Joining : 04-07-2025
+
+# Areas of Specialization  : Data Science, Machine Learning and Artificial Intelligence.
+
+# Association Type  : Regular
+
+# Dr. Neelam Dwivedi
+
+# Designation : Assistant Professor
+
+# Qualification : Ph.D.
+
+# Date of Joining : 18-08-2025
+
+# Areas of Specialization  : Computer Vision, Image Processing, AI & Machine learning
+
+# Association Type  : Regular
+
+# Dr. Ashok Kr.  Tripathi
+
+# Designation : Assistant Professor
+
+# Qualification : Ph.D.
+
+# Date of Joining : 18-08-2025
+
+# Areas of Specialization  : Machine Learning & Data Mining
+
+# Association Type  : Regular
+
+# Dr. Ali Zaheer Agha
+
+# Designation : Assistant Professor
+
+# Date of Joining : 27-08-2025
+
+# Areas of Specialization  : Area of Specialization: Cloud Computing, Cybersecurity, Cryptography.
+
+# Association Type  : Regular
+
+# Mr. Sanjay Kumar Pandey
+
+# Designation : Associate Professor
+
+# Qualification : M.Tech.
+
+# Date of Joining : 28-02-2000
+
+# Areas of Specialization  : Operating System, Machine Learning, Database etc
+
+# Association Type  : Regular
+
+# Mr. Anshu Tiwari
+
+# Designation : Associate Professor
+
+# Qualification : B.Tech(CSE), M.Tech.
+
+# Date of Joining : 05-01-2004
+
+# Areas of Specialization  : Data Structure, Operating system
+
+# Association Type  : Regular
+
+# Mr. Sunil Kumar Khare
+
+# Designation : Assistant Professor
+
+# Qualification : M.Tech (IT), Ph.D. (CSE) (Pursuing)
+
+# Date of Joining : 12-09-2007
+
+# Areas of Specialization  : Image Processing
+
+# Association Type  : Regular
+
+# Mr. Vivek Kumar Pandey
+
+# Designation : Assistant Professor
+
+# Qualification : M.Tech
+
+# Date of Joining : 16-07-2009
+
+# Areas of Specialization  : Computer Network, Database Management System, Bigdata
+
+# Association Type  : Regular
+
+# Mr. Jeetesh kumar Srivastava
+
+# Designation : Assistant Professor
+
+# Qualification : M.Tech, Ph.D(Pursuing)
+
+# Date of Joining : 16-07-2009
+
+# Areas of Specialization  : Data Structure, Machine Learning
+
+# Association Type  : Regular
+
+# Mr. Shivendra Singh
+
+# Designation : Assistant Professor
+
+# Qualification : M.Tech., Ph.D. (Pursuing)
+
+# Date of Joining : 19-08-2009
+
+# Areas of Specialization  : Programming
+
+# Association Type  : Regular
+
+# Ms. Jyoti Kesarwani
+
+# Designation : Assistant Professor
+
+# Qualification : M.Tech.
+
+# Date of Joining : 22-07-2010
+
+# Areas of Specialization  : Machine Learning and Deep Learning
+
+# Association Type  : Regular
+
+# Mr. Rajeev Dixit
+
+# Designation : Assistant Professor
+
+# Qualification : M.Tech
+
+# Date of Joining : 01-08-2011
+
+# Areas of Specialization  : Machine learning, Data bases, Theory of Computation, Compiler Design
+
+# Association Type  : Regular
+
+# Mr. Mohit Kumar Saxena
+
+# Designation : Assistant Professor
+
+# Qualification : M.Tech
+
+# Date of Joining : 25-07-2012
+
+# Areas of Specialization  : Embedded System and IoT
+
+# Association Type  : Regular
+
+# Mr. Sanjay Goswami
+
+# Designation : Assistant Professor
+
+# Qualification : M.Tech., Ph.D. (Pursuing)
+
+# Date of Joining : 21-01-2013
+
+# Areas of Specialization  : Data Mining, Machine Learning
+
+# Association Type  : Regular
+
+# Mr. Sachin Kumar Sonkar
+
+# Designation : Assistant Professor
+
+# Qualification : M.Tech
+
+# Date of Joining : 15-07-2013
+
+# Areas of Specialization  : Web Development, Servlet, JSP
+
+# Association Type  : Regular
+
+# Mr. Paras Nath Singh
+
+# Designation : Assistant Professor
+
+# Qualification : B.Tech(CSE) , M.Tech. Ph.D. (Pursuing)
+
+# Date of Joining : 01-08-2016
+
+# Areas of Specialization  : Operating system, Programming, Cyber security
+
+# Association Type  : Regular
+
+# Mr. Ratish Srivastava
+
+# Designation : Assistant Professor
+
+# Qualification : M.Tech., Ph.D. (Pursuing)
+
+# Date of Joining : 15-07-2019
+
+# Areas of Specialization  : Machine Learning, Design and Analysis of Algorithms, Compiler Design, Operating Systems
+
+# Association Type  : Regular
+
+# Mr. Shyam Bahadur Verma
+
+# Designation : Assistant Professor
+
+# Qualification : M.Tech., Ph.D. (Pursuing)
+
+# Date of Joining : 27-01-2020
+
+# Areas of Specialization  : Programming
+
+# Association Type  : Regular
+
+# Ms. Pallavi Shukla
+
+# Designation : Assistant Professor
+
+# Qualification : M.Tech., Ph.D. (Pursuing)
+
+# Date of Joining : 01-09-2021
+
+# Areas of Specialization  : Machine Learning
+
+# Association Type  : Regular
+
+# Mr. Saurabh Singh Tomar
+
+# Designation : Assistant Professor
+
+# Qualification : M.Tech.
+
+# Date of Joining : 07-09-2022
+
+# Areas of Specialization  : Computer Network, Database Management System, Bigdata
+
+# Association Type  : Regular
+
+# Mr. Sandeep Mukherji
+
+# Designation : Assistant Professor
+
+# Qualification : M.Tech.
+
+# Date of Joining : 14-11-2022
+
+# Areas of Specialization  : Cyber Security, Python programming,Web technology,Web designing,Block Chain
+
+# Association Type  : Regular
+
+# Mr. Manoj Kumar Mishra
+
+# Designation : Assistant Professor
+
+# Qualification : M. Tech., Ph.D. (Pursuing)
+
+# Date of Joining : 20-12-2022
+
+# Areas of Specialization  : Artificial intelligence, Design & Analysis of algorithm, Software Engineering, Cloud Computing.
+
+# Association Type  : Regular
+
+# Mr. Ganesh Prasad Pal
+
+# Designation : Assistant Professor
+
+# Qualification : M.Tech.,Ph.D. (Pursuing)
+
+# Date of Joining : 19-04-2023
+
+# Areas of Specialization  : Image Processing
+
+# Association Type  : Regular
+
+# Mr. Vipul Kumar Verma
+
+# Designation : Assistant Professor
+
+# Qualification : M.Tech.
+
+# Date of Joining : 03-08-2023
+
+# Areas of Specialization  : CSE
+
+# Association Type  : Regular
+
+# Mr. Shesh Kumar
+
+# Designation : Assistant Professor
+
+# Qualification : M.Tech.
+
+# Date of Joining : 21-08-2023
+
+# Areas of Specialization  : Cyber security, Software Engineering
+
+# Association Type  : Regular
+
+# Mr. Lalit Kumar Tripathi
+
+# Designation : Assistant Professor
+
+# Qualification : MCA
+
+# Date of Joining : 21-08-2023
+
+# Areas of Specialization  : Machine learning
+
+# Association Type  : Regular
+
+# Mr. Amit Kumar Roy
+
+# Designation : Assistant Professor
+
+# Qualification : M.Tech.
+
+# Date of Joining : 18-09-2023
+
+# Areas of Specialization  : DBMS,OS,Soft Computing, NLP,DLD
+
+# Association Type  : Regular
+
+# Mr. Avadh Kishor Singh
+
+# Designation : Assistant Professor
+
+# Qualification : M.Tech., Ph.D. (Pursuing)
+
+# Date of Joining : 25-09-2023
+
+# Areas of Specialization  : Machin Learning and Deep Learning
+
+# Association Type  : Regular
+
+# Mr. Santosh Kumar
+
+# Designation : Assistant Professor
+
+# Qualification : M.Tech.(Pursuing)
+
+# Date of Joining : 01-08-2024
+
+# Areas of Specialization  : DLD, COA, DAA, DBMS, OS, CN, TAFL, CD, DISCRETE MATH
+
+# Association Type  : Regular
+
+# Ms. Devanshi Dwivedi
+
+# Designation : Assistant Professor
+
+# Qualification : M.Tech
+
+# Date of Joining : 02-09-2024
+
+# Areas of Specialization  : Cyber Security
+
+# Association Type  : Regular
+
+# Ms. Monika Dubey
+
+# Designation : Assistant Professor
+
+# Qualification : M.Tech.
+
+# Date of Joining : 24-08-2022
+
+# Areas of Specialization  : AI, ML, Networking. IoT
+
+# Association Type  : Regular
+
+# Mr. Prashant Soni
+
+# Designation : Assistant Professor
+
+# Qualification : M.Tech., Ph.D. (Pursuing)
+
+# Date of Joining : 05-01-2017
+
+# Areas of Specialization  : Programming
+
+# Association Type  : Regular
+
+# Mr. Rahul Kesarwani
+
+# Designation : Assistant Professor
+
+# Qualification : M.Tech.
+
+# Date of Joining : 01-01-2020
+
+# Areas of Specialization  : Front-end technologies (React/Angular), back-end development (Spring Boot/Express), databases (MySQL, MongoDB), cloud computing (AWS)
+
+# Association Type  : Regular
+
+# Mr. Ajay Kumar Maurya
+
+# Designation : Assistant Professor
+
+# Qualification : M.Tech
+
+# Date of Joining : 25-08-2023
+
+# Areas of Specialization  : JAVA
+
+# Association Type  : Regular
+
+# Mr. Shashi Mauli Tripathi
+
+# Designation : Assistant Professor
+
+# Qualification : B.Tech.
+
+# Date of Joining : 26-09-2023
+
+# Areas of Specialization  : C, C++, Java, Spring, Spring Boot
+
+# Association Type  : Regular
+
+# Mr. Syed Zeeshanul Haque
+
+# Designation : Assistant Professor
+
+# Qualification : MSC (CS)
+
+# Date of Joining : 03-10-2023
+
+# Areas of Specialization  : Web Development, Programming, Big Data, Python with Data Science
+
+# Association Type  : Regular
+
+# Mr. Singh Nitish Kumar
+
+# Designation : Assistant Professor
+
+# Qualification : MSC (CS)
+
+# Date of Joining : 03-10-2023
+
+# Areas of Specialization  : Cyber Security
+
+# Association Type  : Regular
+
+# Mrs. Anjali Dwivedi
+
+# Designation : Assistant Professor
+
+# Qualification : M.Tech.
+
+# Date of Joining : 02-09-2024
+
+# Areas of Specialization  : Machine Learning and Artificial intelligence
+
+# Association Type  : Regular
+
+# Mrs. Suchitra
+
+# Designation : Assistant Professor
+
+# Qualification : MCA, MBA, M.TECH(Pursuing)
+
+# Date of Joining : 01-03-2025
+
+# Areas of Specialization  : Artificial Intelligence, Generative Artificial Intelligence, Data Structure
+
+# Association Type  : Regular
+
+# Mr. Abhishek Kumar Tiwari
+
+# Designation : Assistant Professor
+
+# Date of Joining : 11-08-2025
+
+# Areas of Specialization  : C ,C++ , Java, Python
+
+# Association Type  : Regular
+
+# Ms. Shaikh Nishat Bano
+
+# Designation : Assistant Professor
+
+# Date of Joining : 27-08-2025
+
+# Areas of Specialization  : Artificial Intelligence (AI), Data Science, Machine Learning
+
+# Association Type  : Regular
+
+# Mr. Dilip Kumar
+
+# Designation : Assistant Professor
+
+# Date of Joining : 26-08-2025
+
+# Areas of Specialization  : C,C++,JAVA, PYTHON,DSA
+
+# Association Type  : Regular
+
+# Mr. Sushil Singh
+
+# Designation : Assistant Professor
+
+# Date of Joining : 01-09-2025
+
+# Areas of Specialization  : Web Development Robotic Process Automation
+
+Python
+
+# Association Type  : Regular
+
+# Mr. Manoj Kumar Yadav
+
+# Designation : Assistant Professor
+
+# Date of Joining : 22-07-2009
+
+# Areas of Specialization  : Computer Organization and Architecture, Web Technology, and Python Programming
+
+# Association Type  : Regular
+
+# Mr. Shubham Shukla
+
+# Designation : Assistant Professor
+
+# Date of Joining : 05-09-2025
+
+# Areas of Specialization  : 'C' Language
+
+# Association Type  : Regular
+
+SCHOLARSHIPS GIVEN BY UNITED
+PLACEMENTS OFFERED ON CAMPUS
+ALUMNI PAN INDIA
+STUDENTS OUR CAMPUS
+
+#### Corporate Office
+
+- United Tower 53, Leader Road, Allahabad, U.P. India.
+United Tower 53, Leader Road, Allahabad, U.P. India.
+- Phone : 0532-2402951-55 Toll Free No : 1800 3131 808
+Phone : 0532-2402951-55
+Toll Free No : 1800 3131 808
+- Email ID : info@united.ac.in
+Email ID : info@united.ac.in
+
+#### Campus Address
+
+- UPSIDC INDUSTRIAL AREA, NAINI, ALLAHABAD, U.P., 211010
+UPSIDC INDUSTRIAL AREA, NAINI, ALLAHABAD, U.P., 211010
+- Phone : +91-9999707942 Toll Free No : 1800 3131 808
+Phone : +91-9999707942
+Toll Free No : 1800 3131 808
+- Email ID : info@united.ac.in
+Email ID : info@united.ac.in
+
+#### Important Links
+
+- Vision & Mission
+- Detail As Per NBA
+- For Grievance Redressal Click Here
+- Feedback Facility - Faculty & Students (AICTE Portal)
+© 2025 United College of Engineering & Research all right reserved

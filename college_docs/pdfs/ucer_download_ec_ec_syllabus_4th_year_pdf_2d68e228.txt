@@ -1,0 +1,1189 @@
+Source URL: https://www.united.ac.in/ucer/download/ec/EC-Syllabus-4th-year.pdf
+==================================================
+
+--- Page 1 ---
+DR. A.P...JJJ... AAABBBDDDUUULLL KKKAAALLLAAAMMM TTTEEECCCHHHNNNIIICCCAAALLLUUUNNNIIIVVVEEERRRSSSIIITTTYYY
+LUCKNOW
+EEEVVVAAALLLUUUAAATTTIIIOOONNN SSSCCCHHHEEEMMMEEE &&& SSSYYYLLLLLLAAABBBUUUSSS
+FOR
+BB.. TTEECCHH.. FFIINNAALL YEAR
+EEELLLEEECCCTTTRRROOONNNIIICCCSSS EEENNNGGGIIINNNEEEEEERRRIIINNNGGG/// EEELLLEEECCCTTTRRROOONNNIIICCCSSS &&&
+CCCOOOMMMMMMUUUNNNIIICCCAAATTTIIIOOONNN EEENNNGGGIIINNNEEEEEERRRIIINNNGGG/// EEELLLEEECCCTTTRRROOONNNIIICCCSSS &&&
+TTEELLEECCOOMMMMUUNNIICCAATTIIOONN EENNGGIINNEEEERRIINNGG
+ON
+CCHHOOIICCEE BBAASSEEDD CCRREEDDIITT SSYYSSTTEEMM ((CCBBCCSS))
+[[EEffffeeccttiivvee ffrroomm tthhee SSeessssiioonn:: 2200119-2200]
+
+--- Page 2 ---
+EVALUATION SCHEME
+B.TECH. ELECTRONICS ENGINEERING,
+ELECTRONICS & COMMUNICATION ENGINEERING, ELECTRONICS &
+TELECOMMUNICATION ENGINEERING
+YEAR 4rd/ SEMESTER VII
+Th/Lab
+Sr. Sessional Subject
+Sub Code Subject Name L-T-P Marks Credit
+No. Dept. Total
+ESE CT TA
+Other
+1 Open Elective-I** 3--0--0 70 20 10 100 3
+Dept.
+Core
+2 Departmental Elective-III 3--0--0 70 20 10 100 3
+Deptt.
+Core
+3 Departmental Elective-IV 3--1--0 70 20 10 100 4
+Deptt.
+Data Communication Core
+4 REC701 3--1--0 70 20 10 100 4
+Networks Deptt.
+Core
+5 REC702 VLSI Design 3--0--0 70 20 10 100 3
+Deptt.
+Optical Communication Core
+6 REC751 0--0--2 50 - 50 100 1
+Lab Deptt.
+Electronics Circuit Core
+7 REC752 0--0—2 - 50 100 1
+Design Lab Deptt. 50
+Industrial Training Viva- Core
+8 REC753 0--0—3 - - 100 100 2
+Voce Deptt.
+Core
+9 REC754 Project I 0--0--6 - - 200 200 3
+Deptt.
+TOTAL 450 100 450 1000 24
+LIST OF DEPTT. ELECTIVES:
+Elective – III REC 07* Departmental Elective III
+1. REC070 Optical Network
+2. REC071 Information Theory & Coding
+3. REC072 Digital Image Processing
+4. REC073 Advance Programming in Engineering
+Elective – IV REC 07* Departmental Elective IV
+1. REC075 Optical Communication
+2. REC076 Filter Design
+3. REC077 Applied Fuzzy Electronic Systems
+4. REC078 Computerized Process Control
+
+--- Page 3 ---
+EVALUATION SCHEME
+B.Tech. Electronics Engineering, Electronics & Communication Engineering, Electronics &
+Telecommunication Engineering
+YEAR 4rd/ SEMESTER VIII
+Th/LAB
+Sr. Sub Marks Sessional Subject
+Subject Name L-T-P Credit
+No Code Dept. Total
+ESE CT TA
+1 Open Elective-II** Other
+Dept. 3-0-0 70 20 10 100 3
+2 Departmental Core
+3-1-0 70 20 10 100 4
+Elective-V Deptt.
+3 Departmental Core
+Elective-VI Deptt. 3-0-0 70 20 10 100 3
+4 REC851 Seminar Core
+0-0-3 100 100 2
+Deptt.
+5 REC852 Project II Core
+0-0-12 350 - 250 600 12
+Deptt.
+TOTAL 560 60 380 1000 24
+LIST OF DEPTT. ELECTIVES:
+Elective – IV REC 08* Departmental Elective V
+1. REC080 Electronic Switching
+2. REC081 Analytical Instrumentation
+3. REC082 Advanced Display Technologies & Systems
+4. REC083 Satellite & RADAR systems
+Elective – VI REC 08* Departmental Elective VI
+1. REC085 Wireless & Mobile Communication )
+2. REC086 Voice Over IP
+3. REC087 Speech Processing
+4. REC088 Micro and Smart Systems
+
+--- Page 4 ---
+REC701 DATA COMMUNICATION NETWORKS
+COURSE OBJECTIVE: After completion of the course student will be able to:
+1. Understand basic terminology of networking.
+2. Evaluate the functions of various layers and their roles.
+COURSE OUTCOME: After completion of the course student will be able to
+CO1 Identify the issues and challenges in the architecture of a network.
+CO2 Understand the ISO/OSI seven layers in a network.
+CO3 Realize protocols at different layers of a network hierarchy
+CO4 Recognize security issues in a network.
+DATA COMMUNICATION NETWORKS 3 1 0
+Unit Topic Lectures
+I Introduction to Networks and Data Communications, Goals and Applications of 8
+Networks, Network structure and architecture, The Internet, Protocols and
+Standards, Layered Tasks, The OSI reference model, TCP / IP, Addressing, Line
+Coding Review.
+II Physical Layer, Transmission Media: Guided and unguided, Network Topology 8
+Design, Data Link Layer: Error detection and Correction, Framing, Flow and
+Error Control Protocols, Networking devices.
+III Multiple Access: Random Access Protocols, CDMA, CSMA/CD, CSMA/CA, 8
+Controlled Access, Channelization Wired LANs: IEEE Standards, Fast Ethernet,
+Gigabit Ethernet, Wireless LAN IEEE 802.11, Bluetooth IEEE 802.16
+IV Network Layer: Point - to Pont Networks routing, Congestion control 8
+Internetworking -TCP / IP, IP packet, IPV4, IPv6, Transport Layer Protocol: UDP
+and TCP, ATM, session Layer-Design issues
+V Application Layer: File Transfer, Electronic mail, Virtual Terminals, 8
+Cryptography, Network Security
+Text Book:
+1. Forouzan, Data Communication & Networking, McGrawhill Education
+2. Lathi, B. P. & Ding, Z., (2010), Modern Digital and Analog Communication Systems,Oxford University Press
+3. Stallings, W., (2010), Data and Computer Communications, Pearson.
+4. Andrew S. Tanenbaum, “Computer Networks” Pearson.
+5. Ajit Pal, “Data Communication and Computer Networks”, PHI
+6. Dimitri Bertsekas, Robert G. Gallager, “Data Networks”, Prentice Hall, 1992
+
+--- Page 5 ---
+REC702 VLSI DESIGN
+COURSE OBJECTIVE:
+1. To learn basic CMOS Circuits.
+2. To learn CMOS process technology.
+3. To learn techniques of chip design using programmable devices.
+4. To learn the concepts of designing VLSI Subsystems.
+5. To learn the concepts of modelling a digital system using Hardware Description Language.
+COURSE OUTCOME: After completion of the course student will be able to:
+CO1 Model the behaviour of a MOS Transistor
+CO2 Design combinational and sequential circuits using CMOS gates
+CO3 Identify the sources of power dissipation in a CMOS circuit.
+CO4 Analyse SRAM cell and memory arrays
+VLSI DESIGN 3 0 0
+Unit Topics Lectures
+I Introduction: A Brief History, Preview, MOS Transistors, CMOS Logic, CMOS 8
+Fabrication and Layout, Design Partitioning, Logic Design, Circuit Design,
+Physical Design, Design Verification, Fabrication, Packaging and Testing.
+II Delay: Introduction, Transient Response, RC delay model, Linear Delay 8
+Model, Logical Effort of Paths, Timing Analysis Delay Models.
+Power: Introduction, Dynamic Power, Static Power
+III Energy – Delay Optimization, Low Power Architectures. 8
+Interconnect: Introduction, Interconnect Modelling, Interconnect Impact,
+Interconnect Engineering, Logical Effort with Wires
+IV Dynamic logic circuits: Introduction, basic principle of pass transistor circuits, 8
+synchronous dynamic circuit techniques, dynamic CMOS circuit techniques,
+domino CMOS logic.
+Semiconductor memories: Introduction, DRAM, SRAM, ROM, flash memory.
+V Low – Power CMOS Logic Circuits: Introduction, Overview of Power 8
+Consumption, Low – Power Design through voltage scaling, Estimation and
+Optimization of switching activity, Reduction of Switched Capacitance and
+Adiabatic Logic Circuits.
+Design for Testability: Introduction, Fault Types and Models, Controllability and
+Observability, Ad Hoc Testable Design Techniques, Scan Based and BIST
+Techniques
+Text Book:
+1. Sung-Mo Kang & Yosuf Leblebici, “CMOS Digital Integrated Circuits: Analysis & Design”,Mcgraw Hill, 4th
+Edition.
+2. Neil H.E.Weste, David Money Harris, “CMOS VLSI Design – A circuits and SystemsPerspective” Pearson, 4th
+Edition
+Reference Books:
+1. D. A. Pucknell and K. Eshraghian, “Basic VLSI Design: Systems and Circuits”, PHI, 3rd Ed.,1994.
+
+--- Page 6 ---
+2. W.Wolf, Modern VLSI Design: System on Chip, Third Edition, Pearson, 2002.
+
+--- Page 7 ---
+DEPARTMENT ELECTIVES - III
+REC070 OPTICAL NETWORK
+COURSE OBJECTIVES:
+1. To make students familiar with Optical Network.
+2. To choose system components.
+3. To identify the networks.
+4. To identify the WDM Network Design.
+5. As a prerequisite for the course in Wireless LANs Optical Switching.
+COURSE OUTCOME: After completion of the course student will be able to
+Familiarize with multiplexing techniques, second generation optical networks, The optical layer,
+CO1
+optical packet switching.
+Understand the concept of Principles of operation, Conservation of energy, Isolators and
+CO2
+circulators: Principles of operation.
+Understand the basics of Multiplexing, SONET/SDH layers, SONET Frame structure,
+CO3
+SONET/SDH physical layer, Elements of a SONET/SDH infrastructure.
+To gain knowledge of Routing and wavelength assignment problems, Dimensioning Wavelength
+CO4
+Routing Networks, Network Survivability.
+To gain knowledge of working of OTDM, Synchronization, Header Processing, Buffering, Burst
+CO5
+Switching, Deployment Considerations- SONET/SDH core Network.
+OPTICAL NETWORK 3 0 0
+Unit Topic Lectures
+I Introduction to Optical Network:- Optical Networks: multiplexing techniques, 8
+second generation optical networks. The optical layer, optical packet switching.
+Transmission Basics: wavelength, frequencies and channel spacing, wavelength
+standards.
+Non linear Effects: Effective length and area, stimulated brillouin scattering,
+stimulated raman scattering, Propagation in a non linear medium, self phase
+modulation, cross phase modulation Four wave mixing
+II Components:-Couplers: Principles of operation, Conservation of energy, Isolators 8
+and circulators: Principles of operation
+Multiplexers and filters: Gratings, diffraction pattern, Bragg grating, Fiber
+gratings, Fabry-perot filters, multilayers dielectric thin – film filters,
+Mach-Zehnder interferometers, Arrayed waveguide grating, Acousto-optic
+tunable filter, High channel count multiplexer Architecture.
+Switching : large optical switches, Optical switch Technologies, large electronic
+switches wavelength converters: Optoelectronic Approch , optical grating,
+interferometric techniques wave mixing. Crosstalk: Intra-channel crosstalk, inter-
+channel crosstalk, crosstalk in Networks, Bidirectional system crosstalk
+reduction.
+III Networks- SONET/SDH: Multiplexing, SONET/SDH layers, SONET Frame 8
+structure, SONET/SDH physical layer, Elements of a SONET/SDH
+infrastructure. ATM: Function of ATM, Adaptation layers, Quality of service.
+
+--- Page 8 ---
+IP: Routing and forwarding, QOS, WDM Network elements: Optical line
+terminals, Optical line amplifiers,.
+Optical add/Drop multiplexers: Architecture, reconfigurable OADMS, Optical
+cross connects: All optical OXC configuration
+IV WDM Network Design Cost Trade-offs, Light path Topology Design, and 8
+Routing and wavelength assignment problems, Dimensioning Wavelength
+Routing Networks, Network Survivability, Basic Concepts, Protection in
+SONET/SDH, Protection in client layer, Optical Layer Protection, Different
+Schemes, Interworking between Layers, Access Networks, Network Architecture
+Overview, Enhanced HFC, FTTC, PON evolution
+V Optical Switching, OTDM, Synchronization, Header Processing, 8
+Buffering, Burst Switching, Deployment Considerations- SONET/SDH core
+Network
+Text Books:
+1. R. Ramaswami, & K. N. Sivarajan, “Optical Networks a Practical perspective”,Morgan
+Kaufmann Publishers, 3rd Ed.
+2. U. Black, “Optical Networks: Third Generation Transport Systems”/ PearsonEducations
+Reference Books:
+1. Biswanath Mukherjee “Optical WDM Networks” Springer Pub 2006
+
+--- Page 9 ---
+REC071 INFORMATION THEORY & CODING
+COURSE OBJECTIVE:
+1. To learn basic of Entropy.
+2. To learn Asymptotic Equipartition Property.
+3. To learn Channel Capacity.
+4. To learn the implementation of Block Codes
+5. To learn the Convolution codes
+COURSE OUTCOME: After completion of the course student will be able to:
+Model the Entropy, Joint Entropy and Conditional Entropy, Relative Entropy and Mutual
+CO1
+Information, Relationship Between Entropy and Mutual Information
+Design Data Compression, Examples of Codes, Kraft Inequality, Optimal Codes, Bounds on the
+CO2
+Optimal Code Length
+Identify the Examples of Channel Capacity, Symmetric Channels, Properties of Channel
+CO3
+Capacity, Preview of the Channel Coding Theorem.
+Analyse Introduction to block codes, Single-parity-check codes, Product codes, Repetition codes,
+CO4
+Hamming codes
+Design Generator matrices for convolutional codes, Generator polynomials for convolutional
+CO5
+codes
+INFORMATION THEORY & CODING 3 0 0
+Unit Topics Lectures
+I Entropy: Entropy, Joint Entropy and Conditional Entropy, Relative 8
+Entropy and Mutual Information, Relationship Between Entropy and
+Mutual Information, Chain Rules for Entropy, Relative Entropy, and
+Mutual Information, Jensen’s Inequality and Its Consequences, Log Sum
+Inequality and Its Applications, Data-Processing Inequality, Sufficient
+Statistics, Fano’s Inequality
+II Asymptotic Equipartition Property: Asymptotic Equipartition Property 8
+Theorem,
+Consequences of the AEP: Data Compression, High-Probability Sets and
+the Typical Set
+Data Compression: Examples of Codes, Kraft Inequality, Optimal Codes,
+Bounds on the Optimal Code Length, Kraft Inequality for Uniquely
+Decodable Codes, Huffman Codes, Some Comments on Huffman Codes,
+Optimality of Huffman Codes, Shannon–Fano–Elias Coding
+III Channel Capacity: Examples of Channel Capacity, Symmetric Channels, 8
+Properties of Channel Capacity, Preview of the Channel Coding Theorem,
+Definitions, Jointly Typical Sequences, Channel Coding Theorem
+IV Block Codes 8
+Digital communication channel, Introduction to block codes, Single-parity-
+check codes, Product codes, Repetition codes, Hamming codes, Minimum
+distance of block codes, Soft-decision decoding, Automatic-repeat-request
+
+--- Page 10 ---
+schemes
+Linear codes
+Definition of linear codes, Generator matrices, Standard array, Parity-check
+matrices, Error
+V Convolution codes 8
+Encoding convolutional codes, Generator matrices for convolutional codes,
+Generator polynomials for convolutional codes, Graphical representation of
+convolutional codes, Viterbi decoder
+Text Books:
+1. Bose, Inforrmation Theory, Coding and Cryptography, Mcgrawhill Education
+2. Joy A. Thomas, Thomas M. Cover, “Elements of information theory”, Wiley-Interscience;
+2edition (July 18, 2006)
+3. S. Gravano, “Introduction to Error Control Codes” OUP Oxford (24 May 2001)
+4. Robert B. Ash, “Information Theory”, Dover Publications (November 1, 1990)
+5. Todd k Moon, “Error Correction Coding: Mathematical Methods and Algorithms ” Wiley,2005
+
+--- Page 11 ---
+REC072 DIGITAL IMAGE PROCESSING
+COURSE OBJECTIVE:
+1. To study the image fundamentals and mathematical transforms necessary for image processing.
+2. To study the image enhancement techniques
+3. To study image restoration procedures.
+4. To study the image compression procedures.
+5. To study the image segmentation and representation techniques
+COURSE OUTCOME: After completion of the course student will be able to:
+CO1 Understand the need for image transforms and their properties
+Choose appropriate technique for image enhancement both in spatial and frequency
+CO2
+Domains.
+CO3 Identify causes for image degradation and apply restoration techniques.
+CO4 Compare the image compression techniques in spatial and frequency domains.
+CO5 Select feature extraction techniques for image analysis and recognition.
+DIGITAL IMAGE PROCESSING 3 0 0
+Unit Topics Lectures
+I Introduction: Overview of Image Processing, Nature of Image Processing, 8
+Application area of image processing, Digital Image Representation, Types of
+images, Digital Image Processing Operations, Fundamental steps in DIP,
+Overview of Digital Image Systems, Physical Aspect of Image Acquisition,
+biological Aspect of Image Acquisition, sampling & quantization, Digital
+Halftone Process, Image storage and File formats.
+II Image Transforms: Need for image transforms, Properties of Fourier transform, 8
+Discrete cosine transform, Discrete sine transform, Hadamard transform, Haar
+transform, Slant transform, SVD and KL transforms, Comparison between
+transforms.
+Image Enhancement: Image Quality and Need for image enhancement, Image
+enhancement operations, Image enhancement in spatial domain, histogram based
+techniques, Spatial Filtering concepts, Image smoothing spatial filters, Image
+Sharpening spatial filters, Image smoothing in frequency domain filtering, Image
+sharpening in frequency domain, Homomorphism filtering.
+III Image Restoration: Introduction to degradation, Types of Image degradations, 8
+image degradation models, noise modeling, Estimation of degradation functions,
+Image restoration in presence of noise only, Periodic noise and band – pass and
+band reject filtering, difference between enhancement & restoration, Image
+restoration techniques
+IV Image Compression: Image compression model, Compression algorithms and 8
+its types, Type of redundancy, lossless compression algorithms, Lossy
+
+--- Page 12 ---
+compression algorithms, Image and video compression standards
+V Image Segmentation: Introduction, Detection of Discontinuities, Edge 8
+Detection, Hough Transforms and Shape Detection, corner detection, Principle of
+thresholding, Principle of region - growing.
+Text Books:
+1. Rafael C. Gonzalez Richard E woods Steven L. Eddins, ‘‘Digital Image Processing
+UsingMATLAB’’, Mc Graw Hill, 2nd Edition
+2. Jayaraman, Digital Image Processing, McGrawhill Education
+3. S. Sridhar, “Digital Image Processing”, OXFORD University Press, Second Edition.
+4. Rafael C. Gonzalez Richard E woods Steven L. Eddins, ‘‘Digital Image’’, Pearson.
+5. Anil K Jain, ‘’Fundamentals of Digital Image Processing”, Pearson.
+
+--- Page 13 ---
+REC073 ADVANCE PROGRAMMING IN ENGINEERING
+COURSE OBJECTIVE:Students undergoing this course are expected:
+1. To understand interactive computation techniques and learn algorithm development in Matlab.
+2. To apply Matlab programming skills in communication engineering applications.
+3. To apply Matlab programming skills in control system applications.
+4. To apply Matlab application in neural networks and fuzzy logic.
+5. To apply Matlab programming skills in digital signal processing applications.
+COURSE OUTCOME: After completion of the course student will be able to:
+Understand the fundamentals of Matlab programming as well as understand and apply
+CO1
+advance level programming techniques for solving problems using numerical methods.
+CO2 Learn, apply, and investigate Matlab applications in advance communication systems.
+Apply and investigate stability of systems and processes using time domain and
+CO3 frequency domain stability criterions like Routh-Hurwitz, State-space representation,
+Bode plots and Root Locus techniques.
+CO4 Learn, apply, and investigate Matlab applications in neural networks and fuzzy logic.
+Learn, apply, and investigate Matlab applications in digital signal processing including
+CO5
+multi-rate DSP algorithms.
+Advance Programming in Engineering 3 0 0
+Unit Topics Lectures
+I Introduction of MATLAB, MATLAB fundamental, Interactive Computation: 8
+Logical vectors, logical operations, logical functions, Matrix and Arrays,
+matrices, matrix operations, MATLAB Graphics: Basics 2-D plots, 3-D plots,
+handle graphics, Saving and printing graphs, Linear equations. Loops, Error and
+Pitfalls. Program design and algorithm development, MATLAB scripts and
+functions and data import-export utilities.
+II MATLAB Applications in Communication Systems: Introduction, Generation 8
+and detection of AM, FM, and PM signals, Sampling of signals, Pulse
+modulation techniques (PAM, PWM, PPM), PCM, Digital modulation
+techniques (ASK, PSK, FSK, M-ary), OFDM, Spread-spectrum techniques
+III MATLAB Applications in control system: Introduction, Laplace and Inverse 8
+Laplace Transform, Transfer function, Zero, Poles and Pole – Zero map of a
+transfer function, State-Space representation, series/cascade, parallel and
+feedback Connections, Time response of control systems Routh Hurwitz
+Criteria. Root Locus, Frequency response Representation: Bode plots, Gain
+Margin, Phase Margin, Polar Plot, Nyquist Plot.
+IV MATLAB Application in Neural Networks: Introduction, salient features of 8
+artificial neural networks, ANN Architectures, Application using multilayer
+perceptron, ANN based control. MATLAB Application in Fuzzy Logic
+Systems: Introduction, Linguistic variables and membership functions, fuzzy
+operations, rule matrix, fuzzy inference systems, washing machine problem,
+
+--- Page 14 ---
+fuzzy controller example (Water Bath).
+V MATLAB Application in Digital Signal Processing: Introduction, signal and 8
+systems classification, operations on discrete-time signals, Multirate signal
+processing functions, convolution, Z- Transform, Discrete Fourier Transform,
+Fast Fourier Transform, Discrete Cosine Transform, Digital Filtrer Design.
+Text Books:
+1. Raj Kumar Bansal, Ashok Kumar Goel and Manoj Kumar Sharma, “MATLAB and its Applications in
+Engineering ”, Pearson 14th impression,2014.
+2. Brian H. Hahn and Daniel T. Valentine, “Essential MATLAB for Engineering and Scientists”,
+Academic Press, Elsevier, 5th edition, 2013.
+3. Rudra Pratap, “MATLAB- A quick introduction for Scientists and Engineers”, Oxford University Press,
+2013.
+4. www.mathworks.com
+
+--- Page 15 ---
+DEPARTMENT ELECTIVES -IV
+REC075 OPTICAL COMMUNICATION
+COURSE OBJECTIVE:
+1. To learn the basic elements of optical fiber transmission link, fiber modes configurations and structures.
+2. To understand the different kind of losses, signal distortion, SM fibers.
+3. To learn the various optical sources, materials and fiber splicing.
+4. To learn the fiber optical receivers and noise performance in photo detector.
+5. To learn link budget, WDM, solitons and SONET/SDH network.
+COURSE OUTCOME: After completion of the course student will be able to:
+CO1 Familiarize with basic concepts and theory of Optical Communication
+Demonstrate OPCOMM components, assemble them and solve problems on Optical
+CO2
+Communication system
+CO3 Able to design, implements, analyse and maintains optical communication system
+CO4 Gain knowledge of different source of light as well as receiver and their comparative study
+To get idea about power budget and ultimately be an engineer with adequate knowledge in
+CO5
+optical domain
+OPTICAL COMMUNICATION 3 1 0
+Unit Topic Lectures
+Overview of optical fiber communication: The general system, Advantages of optical 10
+fiber communication. Optical spectral band.
+Optical Fiber waveguides: Introduction, Ray theory transmission
+I
+Total internal reflection, acceptance angle, numerical aperture, skew rays.
+Electromagnetic mode theory for optical propagation: Electromagnetic waves, modes
+in a planar guide, phase and group velocity, phase shift with total internal reflection
+and the evanescent field, goos hanchen shift.
+II Cylindrical Fiber: modes, mode coupling, step index fibers Graded index fibers, Single 10
+mode Fiber: Cut-off wavelength, Mode field diameter and spot size, effective refractive
+index, Group delay and mode delay factor, The Gaussian approximation, equivalent
+step index methods.
+Signal distortion in optical fibers - Attenuation, Material Absorption, losses in silica
+glass fibers; Intrinsic absorption, Extrinsic absorption. Linear scattering losses; Ray
+light scattering, Mie scattering.
+Non linear Scattering losses: fiber bending losses;
+Dispersion, Chromatic dispersion: material dispersion, waveguide dispersion.
+Intermodal dispersion: Multimode step index fiber, Multimode graded index
+fiber. Overall fiber dispersion Multimode fiber, Dispersion modified single mode fibers
+,Dispersion–shifted fiber, dispersion flatted fibers, nonzero-dispersion-shifted fibers
+(MZ-DSF), Polarization: Fiber birefringence, polarization mode dispersion,
+polarization-maintaining fibers, Non-linear effects: Scattering effects, Kerr
+effects.
+Optical sources - Light Emitting Diodes (LEDs): Structures, light source materials,
+Quantum Efficiency on LED Power Modulation of a LED,
+Laser Diodes- models and threshold conditions, laser diode rate equations, External
+III 6
+
+--- Page 16 ---
+quantum efficiency, resonant frequency, laser diode structures and radiation patterns,
+single mode lasers modulation of laser diodes, laser lines.
+IV Source to fiber power launching, Source Output patterns, Power coupling calculation, 6
+Power launching versus wavelength, equilibrium numerical aperture.
+Photo detectors: Physical principles of photodiodes: The PIN photo detector,
+Avalanche photodiodes.
+Photo detector Noise: Noise sources, signal to noise ration.
+Detector Response time: Depletion layer photocurrent, response time structure of in
+GaAs APDs, Temperature effect on Avalanche gain, comparison of photo detectors
+V Optical receiver operation: Fundamental receiver operation: Digital signal 8
+transmission, error sources, front end amplifier.
+Digital receiver performance: Probability of error receiver sensitivity, The Quantum
+Unit.
+Eye Diagram: Eye Pattern Features, BER and Q Factor Measurement Coherent
+Detection: Fundamental concepts, Homodyne detection, heterodyne detection, IBER
+comparisons.
+Digital links: Point to point links, power penalties.
+Text Book:
+1. Gerd Keiser, “Optical Fiber Communications”, McGraw Hill , 5th Edition, 2013.
+2. John M. Senior, “Optical Fiber Communications”, PEARSON, 3rd Edition, 2010.
+Reference Books:
+1. Sanjay Kumar Raghuwanshi, Santosh Kumar, “Fiber Optical Communications”, University
+Press, 2018.
+2. Govind P. Agrawal, “Fiber Optic Communication Systems”, John Wiley, 3rd Edition, 2004.
+3. Oseph C. Plais, “Fiber Optic Communication”, Pearson Education, 4th Ed, 2004.
+
+--- Page 17 ---
+REC076 FILTER DESIGN
+COURSE OBJECTIVE: Students undergoing this course are expected to:
+1. Understand about the characteristics of different filters.
+2. Understand the concept of Approximation Theory.
+3. Learn about the switched capacitor filter.
+COURSE OUTCOME: After completion of the course student will be able to:
+CO1 Choose an appropriate transform for the given signal.
+CO2 Choose appropriate decimation and interpolation factors for high performance filters.
+CO3 Model and design an AR system.
+CO4 Implement filter algorithms on a given DSP processor platform.
+FILTER DESIGN 3 1 0
+Unit Topics Lectures
+I Introduction: Fundamentals, Types of filters and descriptive terminology, 8
+why we use Analog Filters, Circuit elements and scaling, Circuit simulation
+and modelling.
+Operational amplifiers: Op-amp models, Op-amp slew rate, Operational
+amplifiers with resistive feedback: Noninverting and Inverting, Analysing
+Op-amp circuits, Block diagrams and feedback, The Voltage follower,
+Addition and subtraction, Application of Op-amp resistor circuits.
+II First order filter: Bilinear transfer functions and frequency response – 8
+Bilinear transfer function and its parts, realization of passive elements,
+Bode plots, Active realization, The effect of A(s), cascade design.
+III Second order low pass and band pass filters: Design parameters, Second 8
+order circuit, frequency response of low pass and band pass circuits,
+Integrators and others biquads.
+IV Second order filters with arbitrary transmission zeros: By using summing, 8
+By voltage feed forward, cascade design revisited.
+Low pass filters with maximally flat magnitude: the ideal low pass filter,
+Butterworth response, Butterworth pole locations, low pass filter
+specifications, arbitrary transmission zeros.
+V Low pass filter with equal ripple (Chebyshev) magnitude response: The 8
+chebyshev polynomial ,The chebyshev magnitude response, Location of
+chebyshev poles, Comparison of maximally flat & equal–ripple responses,
+Chebyshev filter design
+Inverse chebyshev and cauer filters: Inverse chebyshev response, From
+specifications to pole and zero locations, Cauer magnitude response,
+Chebyshev rational functions, Cauer filter design.
+
+--- Page 18 ---
+Text Book:
+1. Rolf. Schaumann, Haiqiao Xiao, Mac. E. Van Valkenburg, “Analog Filter Design”, 2ndIndian
+Edition, Oxford University Press.
+Reference Books:
+1. J. Michael Jacob, “Applications and Design with Analog Integrated Circuits”,Second edition,
+Pearson.
+2. T. Deliyannis, Yichuang Sun, J.K. Fidler, “Continuous-Time Active Filter Design”,CRC Press.
+
+--- Page 19 ---
+REC077 APPLIED FUZZY ELECTRONIC SYSTEMS
+COURSE OBJECTIVE:Students undergoing this course are expected:
+1. To understand Fuzzy Sets, Possibility Distributions.
+2. To analysis Fuzzy Rule.
+3. To Be aware of uncertainty in information.
+4. To learn approximate method of Extension.
+5. Analysis Fuzzy Logic in Control Engineering.
+COURSE OUTCOME: After completion of the course student will be able to:
+Understand the Operations of Fuzzy Sets, Properties of Fuzzy Sets, Geometric Interpretations of
+CO1 Fuzzy Sets, Possibility Theory.
+Design Fuzzy Mapping Rule, Fuzzy Implication Rule, Fuzzy Rule Based Models for
+CO2 Function Approximations, Theoretical Foundation of Fuzzy Mapping Rules, Types of
+Fuzzy Rule Based Models.
+Realization of Fuzzy Sets and their properties; Cardinality of Classical Relations and their
+CO3
+properties.
+Aware Principle of Vertex Method, DSW Algorithm, and Restricted DSW Algorithm and
+CO4
+their comparison, Classical Predicate Logic; Fuzzy Logic.
+Understand Fundamental Issues in Control Engineering, Control Design Process,
+CO5 Semiformal Aspects of Design Process, Mamdani Architecture of Fuzzy Control, The
+Sugeno-Takagi Architecture.
+APPLIED FUZZY ELECTRONIC SYSTEMS 3 1 0
+Unit Topics Lectures
+I History of Fuzzy Logic, Fuzzy Sets, Possibility Distributions, Fuzzy Rules, 8
+Fuzzy Sets, Operations of Fuzzy Sets, Properties of Fuzzy Sets, Geometric
+Interpretations of Fuzzy Sets, Possibility Theory, Fuzzy Relations and their
+Compositions, Fuzzy Graphs, Fuzzy Numbers, Functions with Fuzzy
+Arguments, Arithmetic Operations of Fuzzy Numbers.
+II Fuzzy Rules: Fuzzy Mapping Rule, Fuzzy Implication Rule, Fuzzy Rule Based 8
+Models for Function Approximations, Theoretical Foundation of Fuzzy
+Mapping Rules, Types of Fuzzy Rule Based Models: Mamdani Model, TSK
+Model, Standard Additive Model, Fuzzy Implications and Approximate
+Reasoning: Propositional Logic, First Order Predicate Calculus, Fuzzy
+Implications, Approximate Reasoning, Criteria and Family of Fuzzy
+Implications, Possibility vs. Probability, Probability of Fuzzy Event,
+Probabilistic Interpretations of Fuzzy Sets, Fuzzy Measure.
+III Uncertainty in information; Classical Sets, Fuzzy Sets and their properties; 8
+Cardinality of Classical Relations and their properties, The a- Level Set,
+Cardinality of Fuzzy Relations and their properties; Composition; Tolerance
+and Equivalence relationship; Membership Functions; Fuzzification and
+Defuzzification process; Fuzzy to Crisp Conversions; Lambda cuts; Extension
+
+--- Page 20 ---
+Principle, Crisp functions and its mapping, Fuzzy functions and its mapping;
+Fuzzy Numbers; Internal Analysis in Arithmetic
+IV Approximate method of Extension, Vertex Method, DSW Algorithm, and 8
+Restricted DSW Algorithm and their comparison, Classical Predicate Logic;
+Fuzzy Logic; Approximate Reasoning; Fuzzy Tautologies, Contradictions,
+Equivalence, and Logical Proof; Fuzzy Rule Based Systems, Models of Fuzzy
+AND, OR, and Inverter; Fuzzy Algebra; Truth Tables; Fuzzy Functions;
+Concept of Fuzzy Logic Circuits; Fuzzy Flip- Flop; Fuzzy Logic Circuits in
+Current Mode, Furry Numbers.
+V Fuzzy Logic in Control Engineering: Fundamental Issues in Control 8
+Engineering, Control Design Process, Semiformal Aspects of Design Process,
+Mamdani Architecture of Fuzzy Control, The Sugeno-Takagi Architecture.
+Fuzzy Logic in Hierarchical Control Architecture, Historical Overview and
+Reflections on Mamdani`s Approach, Analysis of Fuzzy Control System via
+Lyapunov`s Direct Method, Linguistic Approach to the analysis of Fuzzy
+Control System, Parameter Plane Theory of Stability, Takagi-Sugeno-Kang
+Model Of Stability Analysis.
+Text Book:
+1. John Yen, Reza Langari, “Fuzzy Logic: Intellegent Control and Information”,
+PearsonPublication.
+2. Ahmad M. Ibrahim, “Introduction to Applied Fuzzy Electronics”, Prentice Hall Publication.
+3. Ahmad M. Ibrahim, “Fuzzy Logic for Embedded Systems Applications”, NewnesPublications.
+4. Witold Pedrycz, Fernando Gomide, “Fuzzy Systems Engineering: Toward Human-
+CentricComputing”, John Wiley Publications.
+
+--- Page 21 ---
+REC078 COMPUTERISED PROCESS CONTROL
+COURSE OBJECTIVE: Students undergoing this course are expected to:
+1. Understand Basics of Computer-Aided Process Control.
+2. Analyse Industrial communication System.
+3. Design Process Modelling for computerized Process control.
+4. Design Advanced Strategies For Computerised Process control.
+5. Analyse Computerized Process Control.
+COURSE OUTCOME: After completion of the course student will be able to:
+Understand the Role of computers in process control, Elements of a computer aided Process control
+CO1
+System, Classification of a Computer.
+CO2 Design Phase Locked Local Loop, Mixers. Time Division Multiplexed System – TDM/PAM system
+CO3 Realize Process model, Physical model, Control Model. Modelling Procedure.
+Formulate of Cascade Control, Predictive control, Adaptive Control, Inferential control, Intelligent
+CO4
+Control, Statistical control.
+CO5 Design Electric Oven Temperature Control, Reheat Furnace Temperature control.
+COMPUTERISED PROCESS CONTROL 3 1 0
+Unit Topic Lectures
+Basics of Computer-Aided Process Control: Role of computers in process
+control, Elements of a computer aided Process control System, Classification of
+a Computer –Aided Process Control System Computer Aided Process–control
+I Architecture: Centralized Control Systems, Distributed control Systems, 8
+Hierarchical Computer control Systems. Economics of Computer-Aided Process
+control. Benefits of using Computers in a Process control. Process related Interfaces:
+Analog Interfaces, Digital Interfaces, Pulse Interfaces, Standard Interfaces.
+Industrial communication System: Communication Networking, Industrial
+communication Systems, Data Transfer Techniques, Computer Aided Process
+II control software, Types of Computer control Process Software, Real Time Operating 8
+System
+Process Modelling for computerized Process control: Process model, Physical
+model, Control Model, Process modelling. Modelling Procedure: Goals Definition,
+III 8
+Information Preparation, Model Formulation, Solution Finding, Results Analysis,
+Model Validation
+Advanced Strategies For Computerised Process control: Cascade Control,
+IV Predictive control, Adaptive Control, Inferential control, Intelligent Control, Statistical 8
+control.
+Examples of Computerized Process Control: Electric Oven Temperature Control,
+Reheat Furnace Temperature control, Thickness and Flatness control System for
+V 8
+metal Rolling, Computer-Aided control of Electric Power Generation Plant.
+Text Books:
+1. S. K. Singh, “Computer Aided Process control”, PHI.
+
+--- Page 22 ---
+Reference Books:
+1. C. L. Smith, “Digital computer Process Control”, Ident Educational Publishers.
+2. C. D. Johnson, “Process Control Instrumentation Technology”, PHI.
+3. Krishan Kant, “Computer Based Industrial Control”
+4. Pradeep B. Deshpande & Raymond H. Ash, “ Element of Computer Process Control withAdvance
+Control Applications”, Instrument Society of America, 1981.
+5. C. M. Houpis & G. B. Lamond, “Digital Control System Theory”, Tata McGraw Hill.
+
+--- Page 23 ---
+REC751 OPTICAL COMMUNICATION LAB
+List of Experiments
+1. To establish analog link using Optical Fiber.
+2. To establish digital link using Optical Fiber.
+3. To measure Propagation loss in optical fiber.
+4. To measure bending loss in optical fiber.
+5. To measure Numerical Aperture in optical fiber.
+6. Time Division Multiplexing of signals using optical fiber.
+7. Framimg in Time Division Multiplexing using optical fiber link.
+8. To study the Manchester coding/Decoding used in optical fiber.
+9. To study Voice Digitzation: A Law using optical fiber link.
+10. To compare the effect of Electromagnetic Interference on a copper medium and on
+an optical fiber medium.
+
+--- Page 24 ---
+REC752 ELECTRONICS CIRCUIT DESIGN LAB
+COURSE OBJECTIVE: Students undergoing this course are expected:
+1. To understand the concept ofuniversal op-amp based biquad.
+2. To analyseamplitude control or stabilization applied to any sinusoidal oscillators and Op-amp/ OTA
+based function generator.
+3. To design log/antilog circuits and find applications of analog multiplier/ divider.
+4. To learn digital system design and its hardware implementation using TTL/ CMOS ICs and Any
+circuit idea using 555 Timer.
+5. To design the circuit, Make hardware and measure various parameters and Simulation in Spice of the
+designed circuit.
+COURSE OUTCOME: After completion of the course student will be able to:
+CO1 Understand Universal op-amp based biquad.
+Identify amplitude control or stabilization applied to any sinusoidal oscillators and Op-amp/ OTA
+CO2
+based function generator.
+CO3 Design log/antilog circuits and identify applications of analog multiplier/ divider.
+Understand digital system design and its hardware implementation using TTL/ CMOS ICs and any
+CO4
+circuit idea (not studied in the course) using 555 Timer in conjunction with any otherICs.
+Design the circuit, Make hardware and measure various parameters and Simulation in Spice of the
+CO5
+designed circuit.
+In this practical course students will carry out a design oriented project work using various analog/ digital
+building blocks which they have already studied in their analog electronic/ digital electronic courses such as
+Electronic circuits, integrated circuits and filter design. The project may include but not restricted to any of
+the following:
+1. Universal op-amp based biquad.
+2. Universal OTA biquad.
+3. Amplitude control or stabilization applied to any sinusoidal oscillators.
+4. Op-amp/ OTA based function generator.
+5. Any application of log/antilog circuits.
+6. Any applications of analog multiplier/ divider.
+7. Any digital system design and its hardware implementation using TTL/ CMOS ICs.
+8. Any circuit idea (not studied in the course) using 555 Timer in conjunction with any otherICs.
+The above must include:
+1. Design the circuit.
+2. Make hardware and measure various parameters.
+3. Simulation in Spice of the designed circuit.
+4. Comparison of measured and simulated results.
+A report is to be made for evaluation.
+
+--- Page 25 ---
+DEPARTMENT ELECTIVES -V
+REC080 ELECTRONIC SWITCHING
+COURSE OBJECTIVE: Student will be able to:
+1. Attain knowledge about analog and digital electronic switching.
+2. Estimate traffic congestion in any telecom network.
+3. Learn about call processing functions and various signalling schemes.
+4. Gain the knowledge of packet switching, ATM and Banyan network switch.
+COURSE OUTCOMES:
+CO1 Describe and apply fundamentals of telecommunication systems and associated technologies.
+CO2 Solve problems and design simple systems related to tele-traffic and trunking efficiency.
+Understand and explain the reasons for switching, and the relative merits of the possible switching
+CO3
+modes, e.g. packet and circuit switching.
+Understand the principles of the internal design and operation of telecommunication switches, and
+CO4
+the essence of the key signalling systems that are used in telecommunication networks.
+ELECTRONIC SWITCHING 3 1 0
+Units Topic Lectures
+I Evolution of switching systems: Introduction, Message switching, Circuits 8
+switching, Functions of a switching system, Register-transistor-senders,
+Distribution frames, Crossbar switch, A general trucking, Electronic switching,
+Reed- electronic system, Digital switching systems.
+II Digital Switching: Switching functions, Space Division Switching, Time Division 8
+Switching, Two-Dimensional Switching, Digital Cross-Connect Systems , Digital
+Switching in an Analog Environment
+III Telecom Engineering: Network Traffic Load and Parameters, Grade of Service and 8
+Blocking Probability, Modeling Switching Systems, Incoming Traffic and Service
+Time Characterization, Blocking models and Loss Estimates, Delay Systems
+IV Control of switching systems: Introduction, Call-processing functions, Common 8
+control, Reliability, availability and security; Stored-program control.
+Signalling: Introduction, Customer line signalling, Audio-frequency junctions and
+trunk circuits, FDM carrier systems, PCM signalling, Inter-register signalling,
+Common-channel signalling principles, CCITT signalling system no. 6 and 7,
+Digital customer line signalling.
+
+--- Page 26 ---
+V Packet Switching: Packet Switching, Statistical Multiplexing, Routing Control 8
+(dynamic routing, virtual circuit routing and fixed-path routing), Flow Control,
+X.25, Frame Relay, TCP/IP
+ATM Cells, ATM Service Categories, ATM Switching (ATM Memory Switch,
+Space-Memory Switch, Memory-Space Switch, Memory-Space-Memory switch,
+Banyan Network Switch).
+Text Books:
+1. Thiagarajan Viswanathan & Manav Bhatnagar, “Telecommunication Switching Systems
+andNetworks”, PHI.
+2. J.E. Flood, “Telecommunication Switching, Traffic and Networks”, Pearson Education.
+3. John C. Bellamy, “Digital Telephony”, John Wiley, 3rd Ed.
+
+--- Page 27 ---
+REC081 ANALYTICAL INSTRUMENTATION
+COURSE OBJECTIVE: Students undergoing this course are expected to:
+1. Understand UV – Visible Spectroscopy.
+2. Understand Infrared Spectroscopy.
+3. Learn working of flame photometers.
+4. Interpret working of mass Spectrometers.
+5. Be aware of Nuclear Magnetic Resonance (NMR) Spectroscopy.
+COURSE OUTCOME: After completion of the course student will be able to:
+Understand the Electromagnetic Radiation, Laws relating to absorption radiation, Absorption
+CO1 Instruments, Ultraviolet and visible absorption spectroscopy, Calorimeters.
+Design basic components of IR Spectrophotometers, Type of Infrared Spectrophotometers, Sample
+CO2
+Handling Techniques.
+Learnprinciple, constructional details of flame photometers, types of flame photometers, types
+CO3
+of flame photometers.
+Be aware of Basic Mass Spectrometer, Principle of operation, Type of Mass Spectrometers,
+CO4
+components of Mass Spectrometers, inductively coupled plasma-mass spectrometer.
+Understand the Principle of NMR, types of NMR spectrometers, constructional details of NMR
+CO5
+spectrometer
+ANALYTICAL INSTRUMENTATION 3 1 0
+Unit Topics Lectures
+I UV – Visible Spectroscopy: Introduction, Electromagnetic Radiation, Laws 8
+relating to absorption radiation, Absorption Instruments, Ultraviolet and visible
+absorption spectroscopy, Calorimeters, Double Beam spectrophotometer (Optical
+Diagram & Block Diagram) Microprocessor based Spectrophotometer (Block
+Diagram)
+II Infrared Spectroscopy, Basic Components of IR Spectrophotometers, Type of 8
+Infrared Spectrophotometers, Sample Handling Techniques
+III Flame photometers: principle, constructional details of flame photometers, 8
+types of flame photometers, types of flame photometers, clinical flame
+photometers, accessories for flame photometer, expression for concentration,
+interferences in flame photometry, procedure for determinations. Atomic
+Absorption Spectrometers: Atomic Absorption Spectroscopy, Atomic
+Absorption Instrumentation, Sources of interferences, meter scale.
+IV Mass Spectrometers: Basic Mass Spectrometer, Principle of operation, Type of 8
+Mass Spectrometers, components of Mass Spectrometers, inductively coupled
+plasma-mass spectrometer, trapped ion analyzers, ion cyclotron resonance (ICR)
+mass spectrometer, quadruple ion trap mass spectrometer, applications of mass
+spectrometry, gas chromatograph-mass spectrometer, liquid chromatograph-mass
+spectrometer, tandem mass spectrometry (MS/MS)
+
+--- Page 28 ---
+V Nuclear Magnetic Resonance (NMR) Spectroscopy, Principle of NMR, types of 8
+NMR spectrometers, constructional details of NMR spectrometer, variation T-60A
+NMR spectrometer, sensitivity enhancement for analytical NMR-spectroscopy,
+Fourier transform NMR spectroscopy.
+Text Books:
+1. DA Skoog, “Principles of Instrumental Analysis,” 6th Ed. Cengage
+2. R. S. Kandpur, “Handbook Of Analytical Instruments”, Mc Graw Hill 3rdEdition,
+3. Willard, Merritt, Dean and Settle, “Instrumental Methods of Analysis”, 7thEdition, CBS
+Publishers.
+
+--- Page 29 ---
+REC082 ADVANCED DISPLAY TECHNOLOGIES & SYSTEMS
+COURSE OBJECTIVE: Students undergoing this course are expected:
+1. To understandproperties of light.
+2. To analyseDisplay Glasses, Inorganic Semiconductor TFT Technology.
+3. To compare Inorganic Phosphors, Cathode Ray Tubes, Vacuum Florescent Displays.
+4. To differentiate between Paper like and Low Power Displays.
+5. To analyseMicro-display Technologies.
+COURSE OUTCOME : After completion of the course student will be able to:
+Understand Anatomy of Eye, Light Detection and Sensitivity, Spatial Vision and Pattern
+CO1
+Perception, Binocular Vision and Depth Perception.
+CO2 Understand Photolithography for Thin Film LCD, Wet Etching, Dry Etching; Flexible Displays.
+Understand Thin Film Electroluminescent Displays, AC Powder Electroluminescent Displays;
+CO3
+Organic Electroluminescent Displays: OLEDs, Active Matrix for OLED Displays
+Be aware ofColorant Transposition Displays, MEMs Based Displays, 3-D Displays, 3-D
+CO4
+Cinema Technology, Autostereoscopic 3-D Technology
+Understand Liquid Crystals on Silicon Reflective Micro-display, Trans missive Liquid Crystal
+CO5
+Micro-display, MEMs Micro-display, DLP Projection Technology.
+ADVANCED DISPLAY TECHNOLOGIES & SYSTEMS 3 1 0
+Unit Topic Lectures
+I Properties of Light, Geometric Optics, Optical Modulation; Vision and 8
+Perception: Anatomy of Eye, Light Detection and Sensitivity, Spatial
+Vision and Pattern Perception, Binocular Vision and Depth Perception;
+Driving Displays: Direct Drive, Multiplex and Passive Matrix, Active
+Matrix Driving, Panel Interfaces, Graphic Controllers, Signal Processing
+Mechanism; Power Supply: Fundamentals, Power Supply Sequencing.
+II Display Glasses, Inorganic Semiconductor TFT Technology, Organic TFT 8
+Technology; Transparent Conductors, Patterning Processes:
+Photolithography for Thin Film LCD, Wet Etching, Dry Etching; Flexible
+Displays: Attributes, Technologies Compatible with Flexible Substrate and
+Applications, TFT Signal Processing Techniques; Touch Screen
+Technologies: Introduction, Coatings, Adhesive, Interfaces with Computer
+Mechanism.
+III Inorganic Phosphors, Cathode Ray Tubes, Vacuum Florescent Displays, 8
+Filed Emission Displays; Plasma Display Panels, LED Display Panels;
+Inorganic Electroluminescent Displays: Thin Film Electroluminescent
+Displays, AC Powder Electroluminescent Displays; Organic
+Electroluminescent Displays: OLEDs, Active Matrix for OLED Displays;
+Liquid Crystal Displays: Fundamentals and Materials, Properties of Liquid
+
+--- Page 30 ---
+Crystals, Optics and Modeling of Liquid Crystals; LCD Device
+Technology: Twisted Numeric and Super twisted Numeric Displays,
+Smectic LCD Modes, In-Plane Switching Technology, Vertical Aligned
+Nematic LCD Technology, Bi-stable LCDs, Cholesteric Reflective
+Displays; LCD Addressing, LCD Backlight and Films, LCD Production,
+Flexoelectro-Optic LCDs.
+IV Paper like and Low Power Displays: Colorant Transposition Displays, 8
+MEMs Based Displays, 3-D Displays, 3-D Cinema Technology, Auto-
+stereoscopic 3-D Technology, Volumetric and 3-D Volumetric Display
+Technology, Holographic 3-D Technology; Mobile Displays: Trans-
+reflective Displays for Mobile Devices, Liquid Crystal Optics for Mobile
+Displays, Energy Aspects of Mobile Display Technology.
+V Micro display Technologies: Liquid Crystals on Silicon Reflective Micro- 8
+display, Trans missive Liquid Crystal Micro-display, MEMs Micro-
+display, DLP Projection Technology; Micro-display Applications:
+Projection Systems, Head Worn Displays; Electronic View Finders, Multi-
+focus Displays, Occlusion Displays, Cognitive Engineering and
+Information Displays; Display Metrology, Standard Measurement
+Procedures, Advanced Measurement Procedures: Spatial Effects, Temporal
+Effects, Viewing Angle, Ambient Light; Display Technology Dependent
+Issues, Standards and Patterns, Green Technologies in Display
+Engineering.
+Text Book:
+1. Janglin Chen, Wayne Cranton, Mark Fihn , “Handbook of Visual Display Technology”,Springer
+Publication.
+
+--- Page 31 ---
+REC083 SATELLITE & RADAR SYSTEMS
+COURSE OBJECTIVE: After completion of the course student will be able to:
+1. Become familiar with satellites and satellite services.
+2. Understand satellite orbits and launching.
+3. Identify earth segment and space segment components.
+4. Identify satellite access by various users.
+5. Study DTH and compression standards.
+COURSE OUTCOME: After completion of the course student will be able to:
+CO1 Understand the orbital and functional principles of satellite communication systems
+Architect, interpret, and select appropriate technologies for implementation of specified
+CO2
+satellite communication systems
+Analyse and evaluate a satellite link and suggest enhancements to improve the link
+CO3
+performance.
+Select an appropriate modulation, multiplexing, coding and multiple access schemes for a given
+CO4
+satellite communication link.
+Specify, design, prototype and test analog and digital satellite communication systems as per
+CO5
+given specifications.
+SATELLITE & RADAR SYSTEMS 3 1 0
+Unit Topics Lectures
+I Elements of Satellite Communication, Orbital mechanics, look angle and orbit 8
+determination, launches and lauch vehicle, orbital effects, Introduction to geo-
+synchronous and geo-stationary satellites.
+II Satellite sub-systems: Attitude and Orbit control systems, Telemetry, 8
+Tracking and command control system, Power supply system, Introduction to
+satellite link design, basic transmission theory, system noise temperature and G/T
+ratio, design of down link and uplink, design of satellite links for specified C/N,
+satellite data communication protocols.
+III Direct broadcast satellite television and radio, satellite navigation and the 8
+global positioning systems, GPS position location principle, GPS receivers and
+codes, Satellite Signal Acquisition, GPS navigation Message, GPS Signal
+Levels, Timing Accuracy, GPS Receiver Operation.
+IV Introduction to radar, radar block diagram and operation, radar frequencies, 8
+Applications of radar, The Radar Equation: Detection of signals in noise , Receiver noise
+and the signal to noise ratio, Probabilities of detection and false alarm, Integration of Radar
+Pulses, Radar cross section of targets, Radar cross section fluctuations, Transmitter Power,
+Pulse Reception Frequency , Antenna Parameters, System Losses.
+V Tracking Radar: sequential lobbing, conical scan, mono-pulse Tracking, low angle 8
+tracking, tracking in range. MTI and Pulse Doppler Radar: Introduction to
+Doppler and MTI Radar, Delay Line cancellers, Staggered Pulse Reception
+Frequencies, Doppler Filter Banks, Digital MTI Processing, Moving Target
+Detector, Limitations to MTI Performance.
+Text / Reference Books:
+1. Merrill I. Skolnik “Introduction to Radar Systems”, Mc Graw- Hill.
+2. J.C.Toomay, Paul J. Hannen “Principles of Radar”, PHI Learning.
+3. B.Pratt, A.Bostian, “Satellite Communications”, Wiley India.
+4. D. Roddy, “Satellite Communications”, McGrawhill Education.
+
+--- Page 32 ---
+DEPARTMENT ELECTIVES –VI
+REC085 WIRELESS & MOBILE COMMUNICATION
+COURSE OBJECTIVES:
+1. To make students familiar with fundamentals of mobile communication systems.
+2. To choose system (TDMA/FDMA/CDMA) according to the complexity, installation cost, speed of
+transmission, channel properties etc.
+3. To identify the requirements of mobile communication as compared to static communication.
+4. To identify the limitations of 2G and 2.5G wireless mobile communication and use design of 3G and
+beyond mobile communication systems.
+5. To identify various modern wireless technologies.
+COURSE OUTCOME: After completion of the course student will be able to
+CO1 Familiarize with various generations of mobile communications.
+CO2 Understand the concept of cellular communication.
+CO3 Understand the basics of wireless communication.
+Understand GSM mobile communication standard, its architecture, logical channels, advantages
+CO4
+and limitations.
+Gain knowledge of IS-95 CDMA mobile communication standard, its architecture, logical
+CO5
+channels, advantages and limitations.
+CO6 Gain knowledge of 3G mobile standards and their comparison with 2G technologies.
+Wireless & Mobile Communication 3 0 0
+Unit Topic Lectures
+I Evolution of mobile radio communication fundamentals. General Model of 8
+Wireless Communication Link, Types of Signals, Cellular Infrastructure,
+Cellular System Components, Antennas for Cellular Systems, Operation of
+Cellular Systems, Channel Assignment, Frequency reuse, Channel Assignment
+strategies, Handoff Strategies Cellular Interferences, Sectorization; Wireless
+Channel and Radio Communication, Free Space Propagation Model, Channel
+Noise and Losses, Fading in Land Mobile Systems, Multipath Fading, Fading
+Effects on Signal and Frequency, Shadowing.
+II Wireless Channel Modeling: AWGN Channel, Rayleigh Channel, Rician 8
+Fading Channel, Nakagami Fading Channel, Ocumura and Hata Path Loss
+Model; Channel Modelling: Stochastic, Flat Fading, Wideband Time-
+Dispersive Channel Modelling.
+.
+III Theory of Vocoders, Types of Vocoders; Spread Spectrum Modulation, 8
+Pseudo-Noise Codes with Properties and Code Generation Mechanisms, DSSS
+and FHSS Systems, Time Hopping and Hybrid Spread Systems; Multicarrier
+Modulation Techniques. Zero Inter Symbol Interference Communication
+Techniques, Detection Strategies, Diversity Combining Techniques: Selection
+Combining, Threshold Combining, Equal Gain Combining, Maximum Ratio
+
+--- Page 33 ---
+Combining; Spatial Diversity and Multiplexing in MIMO Systems, Channel
+Estimation.
+Equalization Techniques: Transversal Filters, Adaptive Equalizers, Zero
+Forcing Equalizers, Decision Feedback Equalizers, and related algorithms.
+IV Multiplexing and Multiple Access: FDMA, TDMA, CDMA, OFDMA, SC- 8
+FDMA, IDMA Schemes and Hybrid Method of Multiple Access Schemes,
+RAKE Receiver; Multiple Access for Radio Packet Systems: Pure ALOHA,
+Slotted ALOHA, CSMA and their versions; Packet and Pooling Reservation
+Based Multiple Access Schemes.
+V GSM system for mobile Telecommunication, General Packet Radio Service, 8
+Edge Technology; CDMA 2000, Wireless Local Loop, IMT 2000 and UMTS,
+Long Term Evolution (LTE), Mobile Satellite Communication, Introduction to
+Mobile Adhoc Networks, Li-Fi Communication, Ultra-Wideband
+Communication, Mobile data networks, Wireless Standards IMT 2000,
+Introduction to 4G and concept of NGN.
+Text Book:
+1. T.S. Rappaport, “Wireless Communication-Principles and practice”, Pearson
+Publications,Second Edition.
+2. Misra, Wireless Communication & Network: 3G & Beyond, McGraw Hill Education
+3. Jaganathan, Principles of Modern Wireless Communication System, McGraw Hill Education
+4. Upena Dalal, “Wireless Communication and Networks”, Oxford Press Publications.
+5. T L Singal ,“Wireless Communications ”, McGraw Hill Education.
+Reference Books:
+1. Andrea Goldsmith, “Wireless Communications”, Cambridge University Press.
+2. S. Haykin & M. Moher, “Modern wireless communication”, Pearson, 2005.
+
+--- Page 34 ---
+REC086 VOICE OVER IP
+COURSE OBJECTIVE: Students undergoing this course are expected to :
+1. Understand the basic principle of VoIP.
+2. Understand the different signalling protocols.
+3. Learn about how to improve the quality of service (VoIP).
+COURSE OUTCOME: After completion of the course student will be able to:
+CO1 Understand the characteristics of the Call signalling systems.
+CO2 Design SIP Architecture.
+CO3 Model and estimate media gateways.
+CO4 Understand the network synchronization and management.
+CO5 Evaluate the quality of service that need for QoS.
+VOICE OVER IP 3 0 0
+Unit Topics Lectures
+I Introduction: Carrier-Grade, VoIP, VoIP Challenges, Overview of the IP Protocol 8
+Suite, The Internet Protocol, IP Version 6, IP Multicast, The Transmission Control
+Protocol, The User Datagram Protocol, The Stream Control Transmission Protocol, The
+Real-Time Transport Protocol, The RTP Control Protocol, Security and Performance
+Optimization
+Speech-Coding Techniques
+A Little about Speech, Audio, and Music, Voice Sampling, Voice Quality, Types of
+Speech Coders, Waveform Coders, Analysis-by-Synthesis Codes, G.722–Wideband
+Audio
+II Signaling Protocols: 8
+H.323: Multimedia Conferencing over IP The H.323 Architecture, RAS Signaling, Call
+Signaling, Call Scenarios, H.245 Control Signaling, Conference Calls, Securing an
+H.323 Network.
+The Session Initiation Protocol The SIP Architecture, Overview of SIP Messaging
+Syntax, Examples of SIP Message Sequences, Redirect and Proxy Servers, The Session
+Description Protocol, Usage of SDP with SIP, SIP Extensions and Enhancements,
+Usage of SIP for Features and Services, Interworking
+III Distributed Gateways and the Softswitch Architecture 8
+Separation of Media and Call Control, Softswitch Architecture, Protocol Requirements
+for Controlling Media Gateways, Protocols for Controlling Media Gateways, MGCP,
+MEGACOP/H.248.1.
+IV VoIP and SS7 8
+The SS7 Protocol Suite, SS7 Network Architecture, ISUP, Performance Requirements
+for SS7, SIGTRAN, Interworking SS7 and VoIP Architectures
+V Quality of Service 8
+The Need for QoS, Overview of QoS Solutions, The Resource Reservation Protocol,
+DiffServ, Multiprotocol Label Switching, Combining QoS Solutions
+Text Books:
+1. Richard Swale, Daniel Collins,“ Carrier-Grade VoIP”, McGraw-Hill Education 3rdEdition,2014.
+2. Olivier Hersent, Jean Pierre Petit, David Gurle, “IP Telephony – Deploying Voice Over-IPProtocols”, John Wiley &
+Sons Ltd, 2005
+
+--- Page 35 ---
+REC087 SPEECH PROCESSING
+COURSE OBJECTIVE: Students undergoing this course are expected:
+1. To understand digital models for speech signals.
+2. To analyse time domain methods of speech sampling.
+3. To evaluate short time Fourier analysis.
+4. To learn homomorphic speech processing.
+5. To understand Linear Predictive Coding of Speech.
+COURSE OUTCOME: After completion of the course student will be able to:
+Understand the mechanism of speech production & acoustic phonetics, the acoustic theory of speech
+CO1 production, lossless tube models.
+Understand time dependent processing of speech, short time energy and average magnitude, short time
+CO2
+average zero crossing rate.
+CO3 Design of filter banks, implementation of filter bank summation method using FFT.
+Evaluate homomorphic system for convolution, complex cepstrum of speech, pitch detection using
+CO4
+Homomorphic processing.
+Understand basic principles of linear predictive analysis, the autocorrelation method, computation of the
+CO5
+gain for the model, solution of LPC equations.
+SPEECH PROCESSING 3 0 0
+Unit Topics Lectures
+Digital models for speech signals: Mechanism of speech production & acoustic 6
+I
+phonetics, the acoustic theory of speech production, lossless tube models, and digital
+models for speech signals.
+Time Domain methods of speech sampling: Time dependent processing of speech, 10
+short time energy and average magnitude, short time average zero crossing rate,
+discrimination between speech& silence, pitch period estimation using parallel
+II
+processing, short time autocorrelation function & AMDF, pitch period estimation
+using autocorrelation function
+Short time Fourier Analysis: Definition and properties, design of filter banks, 8
+III implementation of filter bank summation method using FFT, spectrographic
+displays, pitch detection, analysis by synthesis phase, vocoder and channel vocoder.
+Homomorphic speech processing: Homomorphic system for convolution, complex 6
+IV
+cepstrum of speech, pitch detection using Homomorphic processing, formant
+estimation, Homomorphic vocoder
+Linear Predictive Coding of Speech: Basic principles of linear predictive analysis, 10
+the autocorrelation method, computation of the gain for the model, solution of LPC
+equations for auto correlation method, prediction error and normalized mean square
+error, frequency domain interpretation of mean squared prediction error relation of
+V linear predictive analysis to lossless tube models, relation between various speech
+parameters, synthesis of speech from linear predictive parameters, application of
+LPC parameters.
+Text Book:
+1. R. L. Rabiner & R.W. Schafer, “Digital Processing of speech signals”, Pearson Education.
+2. B. Gold and Nelson Morgon, “Speech and audio signal processing”, Wiley India Edition,2006.
+
+--- Page 36 ---
+REC088 MICRO AND SMART SYSTEMS
+COURSE OBJECTIVE: Students undergoing this course are expected to:
+1. Understand Microsystems versus MEMS
+2. Analyse micro sensors, actuators, systems and smart materials.
+3. Evaluate Micromachining technologies.
+4. To learn Modeling of solids in Microsystems.
+5. Analysis Integration of micro and smart systems.
+6.
+COURSE OUTCOME : After completion of the course student will be able to:
+Understand the Why miniaturization?, Microsystems versus MEMS, Why micro fabrication.
+CO1
+Design Silicon capacitive accelerometer, piezo-resistive pressure sensor, conductometric gas
+CO2
+sensor.
+Realizesilicon as a material for micro machining, thin film deposition, lithography, etching,
+CO3
+silicon micromachining.
+Understand bar, beam, energy methods for elastic bodies, heterogeneous layered beams,
+CO4 bimorph effect, residual stress and stress gradients, poisson effect and the anticlastic curvature
+of beams
+Understand integration of Microsystems and microelectronics, microsystems packaging, case
+CO5
+studies of integrated Microsystems
+MICRO AND SMART SYSTEMS 3 0 0
+Unit Topics Lectures
+I Introduction, Why miniaturization?, Microsystems versus MEMS, Why micro 8
+fabrication?, smart materials, structures and systems, integrated Microsystems,
+applications of smart materials and Microsystems,.
+II Micro sensors, actuators, systems and smart materials: Silicon capacitive 8
+accelerometer, piezo-resistive pressure sensor, conductometric gas sensor, an
+electrostatic combo -drive, a magnetic micro-relay, portable blood analyzer,
+piezoelectric inkjet print head, micro-mirror array for video projection, smart
+materials and systems.
+III Micromachining technologies: silicon as a material for micro machining, thin film 8
+deposition, lithography, etching, silicon micromachining, specialized materials for
+Microsystems, advanced processes for micro fabrication.
+IV Modeling of solids in Microsystems: Bar, beam, energy methods for elastic 8
+bodies, heterogeneous layered beams, bimorph effect, residual stress and stress
+gradients, poisson effect and the anticlastic curvature of beams, torsion of
+beams and shear stresses, dealing with large displacements, In-plane stresses.
+Modelling of coupled electromechanical systems: electrostatics, Coupled
+Electro-mechanics: statics, stability and pull-in phenomenon, dynamics.
+Squeezed film effects in electro-mechanics.
+V Integration of micro and smart systems: integration of Microsystems and 8
+
+--- Page 37 ---
+microelectronics, microsystems packaging, case studies of integrated
+Microsystems, case study of a smart-structure in vibration control. Scaling effects
+in Microsystems: scaling in: mechanical domain, electrostatic domain,
+magnetic domain, diffusion, effects in the optical domain, biochemical
+phenomena.
+Text book:
+1. G. K. Ananthasuresh, K. J. Vinoy, S. Gopalakrishnan, K. N. Bhat and V. K. Atre, “Micro and smart
+systems”, Wiley India, 2010.

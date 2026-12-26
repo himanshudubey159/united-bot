@@ -1,0 +1,98 @@
+Source URL: https://www.united.ac.in/ucer/download/2025/me/M-Faculty-Publications.pdf
+==================================================
+
+--- Page 1 ---
+UNITED COLLEGE OF ENGINEERING AND RESEARCH, NAINI, PRAYAGRAJ
+DEPARTMENT OF MECHANICAL ENGINEERING
+Name of Journal/ SCI/ESCI/
+S.No. Faculty Name Title of Paper Year DOI/ISSN
+Conference Scopus Indexed
+International Journal
+Analyzing the Energy Efficiency and Sustainability of Information
+1 Dr. Rakesh Kumar Yadav Scopus 2025 10.5815/ijieeb.2025.01.03
+Implications of IoT Tools in Smart Homes Engineering and
+Electronic Business
+Investigation of Stress and Wear Analysis for
+Recent Patents on
+Aluminum-based Metal Matrix Composite 10.2174/0122127976334635240904
+2 Dr. Rakesh Kumar Yadav Mechanical Scopus 2025
+Reinforced Silicon Carbide using ANSYS Software 114812
+Engineering
+Package
+Lecture Notes in
+Mechanical and Tribological Properties of
+3 Dr. Rakesh Kumar Yadav Mechanical Scopus 2025 10.1007/978-981-97-4947-8_13
+Aluminum Metal Matrix Composites—A Review
+Engineering
+Ansys Analysis and Investigation of Mechanical
+Aip Conference
+4 Dr. Rakesh Kumar Yadav Properties of Aluminum-based Metal Matrix Scopus 2025 10.1063/5.0242162
+Proceedings
+Composite reinforced by Silicon Carbide
+Investigation of Properties of Aluminium Metal
+10.1109/ICCCCM61016.2024.11039
+5 Dr. Rakesh Kumar Yadav matrix composite reinforced by Aluminium Oxide IEEE Scopus 2024
+947
+using ANSYS
+Improvement in luminescence of Dy3+ doped Journal of
+6 Dr. Mohan Gupta ZnMoO4 single ingredient white light emitting Optoelectronic and ESCI WOS 2025 10.15251/jobm.2025.172.41
+phosphor Biomedical Materials
+Optimizing Friction Stir Processing for Al-Fe Journal of Materials
+7 Dr. Vivek Kumar Composites: Enhancing Mechanical Properties Engineering and SCIE 2025 10.1007/s11665-025-11486-x
+through Statistical Analysis Performance, 2025
+Utilization of LPG gas in the construction of a
+8 Dr. Dinesh Kumar AIP Conf. Proc SCOPUS 2025 10.1063/5.0240627
+refrigerator
+Cyclic oxidation of 304L and 316L stainless steel
+Materials Science-
+9 Dr. Naveen Kumar coated and uncoated with Cr3C2–NiCr at elevated SCIE 2025 10.2478/msp-2025-0010
+Poland
+temperatures
+Utilization of LPG gas in the construction of a
+10 Dr. Naveen Kumar AIP Conf. Proc SCOPUS 2025 https://doi.org/10.1063/5.0240627
+refrigerator
+
+--- Page 2 ---
+Name of Journal/ SCI/ESCI/
+S.No. Faculty Name Title of Paper Year DOI/ISSN
+Conference Scopus Indexed
+Evaluation of microstructural and mechanical Materials Science-
+11 Dr. Naveen Kumar SCIE 2024 10.2478/msp-2024-0051
+qualities in optimised TIG-welded SDSS 2507 joints Poland
+Analysis of microstructure and microhardness of Journal of Materials
+12 Dr. Naveen Kumar aluminum alloy melt for grain refinement by twin- Science: Materials in ESCI/SCOPUS 2025 10.1186/s40712-025-00211-0
+roll casting Engineering
+An extensive analysis of GTAW process and its Journal of Materials
+13 Dr. Naveen Kumar influence on the microstructure and mechanical Research and SCIE 2024 10.1016/j.jmrt.2024.11.157
+properties of SDSS 2507 Technology
+Evolution of Surface Morphology and Mechanical
+Results in Surfaces
+14 Dr. Naveen Kumar Characterization of GTAW Welded SDSS Thin Scopus 2025 10.1016/j.rsurfi.2024.100412
+and Interfaces
+Sheets
+Investigation of stress and wear analysis for
+Recent Patents on
+Aluminum-based Metal Matrix Composite 10.2174/0122127976334635240904
+15 Dr. Naveen Kumar Mechanical Scopus 2025
+Reinforced Silicon Carbide using ANSYS software 114812
+Engineering
+package
+J. Electrochem. Sci.
+Zirconia based hydrophobic coatings exhibiting
+16 Mr. Sanjay Awasthi Eng. 00(0) (2024) ESCI 2024 10.5599/jese.2259
+excellent durability for versatile use
+000-000
+Journal of Polymer
+An Overview of Surface Coating Methodologies and
+17 Mr. Sanjay Awasthi & Composites-STM ESCI WOS 2024 ISSN :2321-2810
+Their Use in Technical Materials
+journals
+Preparation of transparent and thermal resistant Journal of Polymer
+18 Mr. Sanjay Awasthi zirconia reinforced epoxy based polymer matrix & Composites - STM ESCI WOS 2025 ISSN :2321-2810
+composite coatings journals
+Utilization of LPG gas in the construction of a conferance,
+19 Mr. Gaurav Verma AIP Conf. Proc 2025 10.1063/5.0240627
+refrigerator Scopus
+Aluminum Based Types of Hydrophobic Coatings
+20 Mr. Gaurav Verma JOPC ESCI 2024 10.37591/JoPC
+for Engineering Materials: A Review

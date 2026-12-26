@@ -1,0 +1,478 @@
+Source URL: https://united.ac.in/i4cm2024
+Page Title: 3rd International Conference On Control, Computing, Communication and Materials 2024
+==================================================
+
+## 3 rd INTERNATIONAL CONFERENCE ON CONTROL, COMPUTING, COMMUNICATION AND MATERIALS 2024
+
+## IEEE Conference Record No. :61016
+
+[PDF LINK] Conference Schedule -> download/Conference-Schedule-1.pdf
+
+## ABOUT THE CONFERENCE
+
+3rd Interntational conference on Control, Computing, Communication and Materials 2024
+The objective of ICCCCM-2024 is to encourage sharing research and development works describing original work on theories, methodologies, abstractions, algorithms, industry applications and case studies. Conference aims to enhance the health of the research enterprise, foster integrity in science and engineering and promote the researcher's understanding of science for the purpose of improving technology. These include advancement in methods of modeling, simulation, design and control of engineering systems, new technological development, advance devices, energy efficiency, computational systems, etc. with the aim of promoting technological growth as per current needs. The conference also provides a common platform for the exchange of ideas, sharing of knowledge and experience among the participants and experts from academia and industries, to benefit the budding engineers and researchers. Featured with invited speeches, oral presentations, and poster presentations, ICCCCM-2024 welcomes the participation of anyone who is interested in the related fields.
+
+## ABOUT UNITED COLLEGE OF ENGINEERING AND RESEARCH
+
+United College of Engineering and Research Naini Prayagraj (UCER), situated in the bank of two holy rivers named as Ganga and Yamuna. It is famously named as Sangam in the world. This college has proven to be "avant-grade' in the field of science, research and technology over past few decades in this region. It holds an exemplary placement record by consistently placing students in good companies. It has international linkages which provide ample opportunities for students and faculty to gain global exposure. Alumni’s of UCER, spread across the world, are serving the most advanced as well as the most deprived societies. It is well connected with Mumbai, Delhi and all metro cities by regular flights and is on the Howrah-Mumbai railway route. The institute is about 15 km from the Prayagraj railways station and 23 km from Prayagraj airport.
+
+## ABOUT PRAYAGRAJ THE SANGAM CITY
+
+Prayagraj, formerly known as Allahabad, is a major city in the Indian state of Uttar Pradesh. It is headquarter of the Prayagraj district and is a major pilgrimage center for Hindus. Its ancient name was Prayag. Prayagraj is a renowned spiritual city where Kumbh Mela is held every twelve years in which crores of devotees from different corners of the world come to take a dip of faith in the holy Triveni Sangam of Ganga, Yamuna and Saraswati. 
+							Discover its cultural, historical, and religious attractions, including the majestic Allahabad Fort and serene Khusro Bagh!
+Immerse yourself in the vibrant local markets and experience the essence of India's heritage. Come! explore the spiritual and diverse wonders of Prayagraj!
+
+## KEYNOTE SPEAKERS /PANELISTS
+
+### Prof (Dr) S. N. Singh
+
+Director ABV-IIITM, Gwalior
+
+### Prof (Dr) Domenec Puig
+
+Professor, URV Spain
+
+### Prof (Dr) R. C. Bansal
+
+Professor, University of Sharjah
+
+### Dr. Jay Govind Singh
+
+AIT Bangkok
+
+### Prof (Dr). J. Ramkumar
+
+Professor, IIT Kanpur
+
+### Prof (Dr). Asheesh K. Singh
+
+Professor, MNNIT Prayagraj
+
+### Dr. Rajeev Kumar Singh
+
+IIT BHU, Varanasi
+
+### Prof (Dr.) Sunil Maharaj
+
+University of Pretoria, South Africa
+
+### Dr. Prabhakar Tiwari
+
+MMMUT, Gorakhpur
+
+### Prof (Dr). Chiranjeev Kumar
+
+IIT (ISM) Dhanbad
+
+## PAPER POLICY
+
+## Guidelines for Paper Submission
+
+Paper Submission link is active from 18 th August, 2023
+All submissions must be in English only.
+Authors are invited to submit full paper as a PDF using the IEEE templates. Paper drafts must be prepared in English with a maximum of six (6) printed pages in IEEE format (10-point font, double-column and A4) including figures, tables and references. The conference reserves the right to refrain from reviewing papers that are significantly longer than 6 pages.
+Prospective authors are kindly invited to submit papers electronically to ICCCCM 2024 through Microsoft CMT. For submission of paper, at least one of the Authors of the paper should be a registered user of Microsoft CMT. Unregistered authors should first create an account on Microsoft CMT.
+Review process for this conference is double-peer review. The identity of reviewers will not be disclosed.
+The maximum no. of words allowed in abstract is 250 words and at least 5 keywords are also required.
+The authors are advised to select only one (i.e. the most suitable) track out of 04 mentioned tracks in submission page for their submission at the time of submitting the manuscript through Microsoft CMT.
+All papers submitted to ICCCCM24 will be checked for plagiarism according to IEEE guidelines. If found free of plagiarism, it will be peer reviewed and evaluated based on NOVELTY, Presentation, Correctness and Relevance to the conference. In case of minor plagiarism, the authors will be asked to rewrite the paper. In other cases, the paper will be immediately rejected.
+The acceptance of papers along with referees’ comments will be communicated to authors by email. Authors are required to incorporate the comments received in the CAMERA-READY PAPER before final submission.
+The accepted conference papers will be scheduled for presentation either in offline or online mode. The total time alotted for presentation at technical session will be 15 min including Q&A. Presentation of an accepted paper at the conference is a requirement of publication in the conference proceedings.The presented paper would be processed for indexing in IEEE xplore for publication compliance
+
+### DOWNLOAD TEMPLATE
+
+Paper Template
+The IEEE word and LATEX format can be accessed from the link: IEEE Publishing Template
+Link for paper submission : Microsoft CMT
+Please note: The link is active only from 18th August, 2023 till the closing date of submissions. Duly fill-in details of authors, affiliations and other particulars.
+
+## CHIEF PATRONS
+
+### Prof. (Dr) S. N. Singh
+
+ABV-IIITM, Gwalior
+
+### Shri. G.G. Gulati
+
+United Group of Institutions Prayagraj
+
+## PATRONS
+
+### Dr. Jagdish Gulati
+
+United Group of Institutions, Naini Prayagraj
+
+### Prof. (Dr) A. K. Mishra
+
+United Group of Institutions, Naini Prayagraj
+
+### Prof (Dr). J. Ramkumar
+
+IIT Kanpur
+
+### Prof (Dr). Asheesh K. Singh
+
+MNNIT Prayagraj
+
+## GENERAL CHAIR(S)
+
+### Dr. Satish Singh
+
+### Dr. H.P. Shukla
+
+## CONFERENCE CHAIR
+
+### Dr. Prabhakar Tiwari
+
+### Dr. Akhilesh Tiwari
+
+### Dr. Rajat Kumar Singh
+
+## ORGANIZING CHAIR
+
+### Dr. Swapnil Srivastava
+
+### Dr. Vijay Kumar Dwivedi
+
+## PUBLICATION CHAIR(S)
+
+### Prof (Dr) Nandita Pradhan
+
+Publication Chair
+
+### Dr. Deepak Kumar
+
+Publication Chair
+
+### Dr. Varun Kumar Kakar
+
+Publication Chair
+
+## TECHNICAL CHAIR(S)
+
+### Dr. Sanjay Maurya
+
+Technical Chair
+
+### Dr. Ashutosh Singh
+
+Technical Chair
+
+### Dr. Venktesh Mishra
+
+Technical Chair
+
+### Dr. Chetan Swaroop
+
+Technical Chair
+
+## TECHNICAL CO-CHAIRS
+
+### Dr. Snehlata
+
+### Dr. Brijendra Pratap Singh
+
+## ORGANIZING SECRETARY
+
+### Mr. Abdul Zeeshan
+
+Organising Secretary
+
+## INTERNATIONAL ADVISORY COMMITTEE
+
+- Prof. R. C. Bansal, University of Sharjah, UAE
+- Dr. Y. K. Mishra, MCI, Denmark
+- Dr. Jai Govind Singh, AIT Thailand
+- Prof J Ramkumar, IIT, Kanpur
+- Prof. K. Palaniappan, Univ. of Missouri-Columbia
+- Prof. Domenec Puig Valls, Universitat Rovira, Spain
+- Prof. Arlene L. Gonzales, MMSU, Philippines
+- Prof. M. Shamsuzzaman, University of Sharjah, UAE
+- Prof. K. Vasudevan, IIT Kanpur
+- Prof. M. M. Gore, MNNIT, Prayagraj
+- Prof. Shekhar Verma, IIIT, Allahabad
+- Prof. A.K. Tripathi, IIT, BHU
+- Prof  A.B. Samaddar, NIT Sikkim
+- Prof. Anil Kumar Singh, MNNIT, Prayagraj
+- Prof. R. S. Yadav, MNNIT, Prayagraj
+- Prof. Asheesh Kumar Singh, MNNIT, Prayagraj
+- Prof. Rakesh Kumar Mishra, IIT, BHU, Varanasi
+- Prof. Ram Bilas Pachori, IIT, Indore
+- Prof. Vrijendra Singh, IIIT, Allahabad
+- Prof. Krishna Bihari Yadav, NIT Jamshedpur
+- Prof. Renu Dheer, NIT Jalandhar
+- Prof. Dileep Kumar, NIT, Jamshedpur
+- Prof. Lillie Dewan, NIT, Kurukshetra
+- Prof. A. S. Pandey, KNIT Sultanpur
+- Prof. G. N. Pillai, IIT, Roorkee
+- Prof. Md Atiqur Rahman Ahad, University of East London, UK
+- Dr. Yogesh Singh Chauhan, IIT, Kanpur
+- Dr. M.A. Chaudhary, VNIT, Nagpur
+- Dr. M.P. Singh, NIT, Patna
+- Dr. Sonali Agrawal, IIIT, Allahabad
+- Dr Abhinoy Kumar Singh, IIT, Patna
+- Dr. Saurabh Chandana, NIT, Kurukshetra
+- Dr Kailash Chandra Ray, IIT, Patna
+- Dr. Om Jee Pandey, IIT BHU, Varanasi
+- Dr S.C. Gupta, MANIT, Bhopal
+- Dr. Monika Mittal, NIT, Kurukshetra
+- Prof. Nitin Tripathi, AIT Bangkok
+- Dr. Malek Masmoudi, University of Sharjah, UAE
+- Prof. K M Liyanage, University of Peradeniya, Srilanka
+- Prof. Rajeev Tripathi, MNNIT, Allahabad
+- Prof. V.S Tripathi, MNNIT Prayagraj
+- Prof Dishala Uduwawala, University of Peradeniya, Srilanka
+- Dr. Waqar Ahmed Khan, University of Sharjah, UAE
+- Prof. Pawan Chakravarti, IIIT, Allahabad
+- Prof. Lini Mathew, NITTTR Chandigarh
+- Prof. R. Mahanti, IIT BHU, Varanasi
+- Prof. Chiranjeev Kumar, IIT(ISM) Dhanbad
+- Prof. Mayank Pandey, MNNIT Prayagraj
+- Prof. Rajesh Kumar Verma, HBTU, Kanpur
+- Prof.  Jawar Singh, IIT, Patna
+- Prof M K Verma, IIT BHU, Varanasi
+- Dr Zafar Said, University of Sharjah, UAE
+- Dr R N Mahanti, NIT, Jamshedpur
+- Dr Mushtaq Ahmed, MNIT, Jaipur
+- Dr. Arun Prakash, MNNIT, Allahabad
+- Dr. Tapan K Gandhi, IIT Delhi
+- Dr. Naveen Singh Rajpoot, IIT, BHU, Varanasi
+- Prof. Choosak Nithikethkul, MSU Thailand
+- Dr Satthakarn Chuenkomol, MSU Thailand
+- Prof. Vipin Saxena, BRAU Lucknow
+- Prof Satendra Pal Singh, Lucknow University
+- Dr. Ritula Thakur, NITTTR Chandigarh
+- Prof Shiv Govind Singh, IIT, Hyderabad
+- Prof Asheesh Khare, JK Institute, Prayagraj
+- Dr. Dushyant Kumar Singh, MNNIT Prayagraj
+- Dr. Jyoti Ohri, NIT, Kurukshetra
+- Dr. Kalpana Chaudhary, IIT BHU, Varanasi
+- Dr. S. Ghosh, NIT, Raipur
+- Dr. Sanjoy Kumar Parida, IIT, Patna
+- Mr Sushil Singh, Defence Research and Development Organisation (DRDO)
+- Prof. Huynh Trung Luong, AIT Thailand
+- Dr. Antoni Martínez Ballesté, Universitat Rovira, Spain
+- Prof. Rajnish Srivastava, JK Institute, Prayagraj
+- Prof. Ir. Dr. Sevia M. Idrush, Univesiti Teknologi, Malayasia
+- Dr. Salah Haridy, University of Sharjah, UAE
+- Dr. Muhammad Zubair, University of Sharjah, UAE
+- Prof R.K. Srivastava, IIT, BHU, Varanasi
+- Teo Tee Hui, SUTD, Singapore
+- Prof Santosh Kumar Singh, IIT BHU, Varanasi
+- Prof Narendra Londhe, NIT, Raipur
+- Prof. Niranjan Kumar, NIT, Jamshedpur
+- Prof. Trapti Jain, IIT, Indore
+- Prof. S. Gupta, NIT, Raipur
+- Prof. Danish Ali Khan, NIT, Jamshedpur
+- Prof Nischal K Verma, IIT, Kanpur
+- Dr. Sanjay Agrawal, REC Ambedkarnagar
+- Dr. Meenakshi Tripathi, MNIT, Jaipur
+- Dr. Yogesh Vijay Hote, IIT, Roorkee
+- Dr. Sujan Piya, University of Sharjah, UAE
+- Dr. Ratna Dahiya, NIT, Kurukshetra
+- Dr. Saumya Ranjan Mohanti, IIT BHU, Varanasi
+- Dr. Shelly Vadhera, NIT, Kurukshetra
+- Dr. Rajesh Kumar, MNIT, Jaipur
+- Dr. Maloth Naresh, GNU, Hyderabad
+- Dr. Awadhesh Gupta, MMMUT Gorakhpur
+- Dr. Nitin Singh, MNNIT Prayagraj
+- Mr. Sachin Singh, Hindustan Aeronautical Limited (HAL)
+- Dr Sudeb Das Gupta, IIT, Roorkee
+- Dr. Navdeep Singh, MMMUT Gorakhpur
+- Dr. Avanish Kr. Dubey, MNNIT, Prayagraj
+- Dr. Ajaya Bharti, MNNIT, Prayagraj
+- Dr. Vijay Raj Singh, CUSB, Gaya
+- Dr. Awadh Pati, NIT Silchar
+- Dr Rajesh Prasad, AUST, Nigeria
+- Dr Jai Singh, GL Bajaj Institute, Gr Noida
+
+## TECHNICAL PROGRAM COMMITTEE
+
+- Prof. Rajeev Tripathi, MNNIT Allahabad
+- Prof. Shekhar Verma, IIIT Allahabad
+- Prof. Vrijendra Singh , IIIT Allahabad
+- Dr. Anshul Verma, IIT BHU, Varanasi
+- Prof Chiranjeev Kumar, ISM, IIT, Dhanbad
+- Dr. Shashwati Banerji, HBTI, Kanpur
+- Dr. Saravana Prakash P , MNIT Jaipur
+- Dr. Monalisa Biswal , NIT Raipur
+- Dr. Ritesh Kumar Keshri , VNIT Nagpur
+- Dr. Sachin Singh , NIT Delhi
+- Dr. Lalit Kumar Sahu , NIT Raipur
+- Dr. Nitesh Bhardwaj, NIT, Raipur
+- Dr. Roopesh Dewang, NITTTR,, Bhopal
+- Dr. Naveen Gupta, NIT, Jalandhar
+- Prof Vipin Saxena, BBA, University, Lucknow
+- Dr. Pankaj Srivastava, JIIT Noida
+- Dr. Atanu Manna, IICT Bhadohi
+- Dr. K.P. Singh, IIIT, Allahabad
+- Dr. Pavan Chakravarti, IIIT, Allahabad
+- Dr. S Kanungo, BIT Mesra
+- Dr. Ajit Keshri, BIT Mesra
+- Dr. Manish Kumar, IIIT, Allahabad
+- Dr. Manish Gupta, MNNIT Prayagraj
+- Dr. Arun Kumar Verma , IIT Jammu
+- Dr. Anil Kumar Yadav, UCER, Greater Noida
+- Dr. Divya Kumar, MNNIT Prayagraj
+- Dr. N.K. Yadav, DCRUST, Murthal
+- Dr. Shambhu Shankar , LNJPIT Chhapra, Bihar
+- Dr. Vivek Srivastava,Associate Professor & Coordinator, MMICTBM MMDU, Ambala
+- Dr. Raghav Yadav, SHUATS, Prayagraj
+- Dr. Brijesh Singh, KIET Ghaziabad
+- Dr. Vaibhav Malviya, NIT, Mizoram
+- Dr. Mohit Kumar, NIT, Jalandhar
+- Dr. Mona Sharma Trivedi, Marwells Industries Ltd
+- Dr. Sudhir Agrawal, ITM, Gorakhpur
+- Dr Nitesh Tiwari, KIPM, Gorakhpur
+- Dr. Md Zuhaib, GLA University, Mathura
+- Dr. Mohit, Kumar, NIT, Jalandhar
+- Dr. Shailendra Shukla, MNNIT, Prayagraj
+- Dr. Nitin Gupta , MNIT Jaipur
+- Dr. Lalatendu Behera , NIT Jalandhar
+- Dr. Anmol Ratna Saxena , NIT Delhi
+- Dr K Chandrasekaran , NIT Raipur
+- Dr. Kailash Chand Sharma , BRANIT Jalandhar
+- Dr. Prakash Dwivedi , NIT Uttarakhand
+- Dr. Sohom Chakrabarty , IIT Roorkee
+- Dr. Aseem Chandel, REC Mainpuri
+- Dr. Upendra Kumar Upadhyay, IET, Lucknow
+- Dr. Shyam Kamal , IIT BHU Varanasi
+- Dr. Swapnajit Pattnaik , NIT Raipur
+- Dr. O.H. Gupta , NIT Jamshedpur
+- Dr. Rajive Tiwari , MNIT Jaipur
+- Dr. K. N. Mishra, BIT Mesra
+- Dr. Md Khursheed Siddiqui, Integral University, Lucknow
+- Dr. Asheesh Singhal, Vice Chair (SAC), IEEE, MP Section
+- Dr. Subhash Chandra Pandey, BIT Mesra
+- Dr. Mohammad Aneesh, VBSPU Jaunpur
+- Dr. Kanojiasindhuben Babulal, CUJ Ranchi
+- Dr. Anshul Agarwal, NIT Delhi
+- Dr. Rishabh Dev Shukla, BBIT Kolkata
+- Dr. Vivek Srivastava, Govt Polytechnique, Sonebhadra
+- Dr. Ratnesh Srivastava, GBPUAT Pantnagar
+- Dr. Navjot Singh, IIIT, Allahabad
+- Dr. Mahendra Tiwari, Univ. of Allahabad
+- Dr. Sonali Agrawal, IIIT, Allahabad
+- Dr. Ajay Kumar Dubey,Govt Polytechnique, Kaushambi
+- Dr. A K Singh, MNNIT, Prayagraj
+- Dr. Pushpa Chaudhary, Galgotia University, Gr. Noida
+- Dr. Dinesh Singh, GL Bajaj, Gr. Noida
+- Dr. Rishi Asthana, GITM Lucknow
+- Dr. Naveen Kumar, NIT, Surat
+- Dr. Anurag Chauhan, REC, Banda
+- Dr. Arvind Pandey, ITM, Gorakhpur
+- Dr. B.D. Mazumdar, Bennet University, Greater Noida
+- Dr. Akhilesh Mathur , MNIT Jaipur
+- Dr. Mayank Pandey, MNNIT Prayagraj
+- Dr. Kapil Shukla , MNIT Jaipur
+- Dr. Jyoti Grover , MNIT Jaipur
+- Dr. (Mrs). Aakanksha Sharaff , NIT Raipur
+- Dr. Jitendra Kumar , NIT Jamshedpur
+- Dr. Amit Kaul , NIT Hamirpur
+- Dr. Supriya Jaiswal , NIT Hamirpur
+- Dr. Ebha Koley , NIT Raipur
+- Dr. Ramsha Karampuri , VNIT Nagpur
+- Dr. Brijendra Pratap Singh, Bennet University
+- Dr. Mayank Pandey, MNNIT Prayagraj
+- Dr. Shashank Srivastava, MNNIT Prayagraj
+- Dr. Rohit Kumar, IERT Allahabad
+- Dr. Chintan Mandal, Jadhavpur University
+- Dr. Nitin Shukla, Thapar University
+- Dr. P. C. Srivastava, BIT Mesra
+- Dr. Amrendra SIngh Yadav, ABV-IITM Gwalior
+- Dr. Rohit Sachan, Bennet University
+- Dr. Nitin Pandey, FGIET Rai Bareli
+- Dr. Tarun Kumar, Central University, Rajasthan
+- Dr. Yogesh Gupta, JIIT Noida
+- Dr. Dushyant Kumar Singh, MNNNIT Prayagraj
+- Dr. Ranvijay, MNNIT Prayagraj
+- Dr. Pragati Agrawal, MANIT, Bhopal
+- Dr. Mahendra Pratap Yadav, IIIT Pune
+- Dr. Saurabh Mishra, IIIT, Allahabad
+- Dr. Ranjeet Singh, IIIT, Allahabad
+- Dr. R. S. Yadav, MNNIT Prayagraj
+- Dr. Ravishankar Pandey, BIT Mesra
+- Dr. Ankita Vaish, IIT BHU, Varanasi
+- Prof Manish Gupta, MIT, Moradabad
+- Dr. Anil Dahiya, NIT Kurukshetra
+- Dr. Varun Kumar, KNIT Sultanpur
+- Dr. Kalka Dubey, RGPIT, Amethi
+- Dr. Rajeev Chauhan, GGITS, Jabalpur
+- Dr. Satya Prakash Awashti, Poornima University, Jaipur
+- Dr. Chetan Vyas, United University, Prayaraj
+
+## CONFERENCE THEMES
+
+The conference will be focused on addressing research challenges in the field of “Control, Computing Communication and Materials” but not limited to the following are the technical tracks and topics for the technical papers to be submitted in the conference.
+
+## TRACK 01 : CONTROL
+
+Hybrid Learning Systems, AI based Control system, Software Agents for Intelligent Control Systems, Knowledge-based Systems & Applications, Intelligent Fault Detection and Identification, Mathematical Modeling and system design, Expert Systems for Industry, Fuzzy and Genetic Algorithm based Control, Evolutionary Computation and Control, optimization and adaptive techniques, Power system and analysis, Renewable energy, Smart Grid, Energy Sciences, electrical machine and drives, hybrid and electric vehicle, advanced power electronic, Robotic Systems Control application in Engineering.
+
+## TRACK 02 : COMPUTING
+
+Advance Database Management System, Artificial Intelligence, Big Data Analytics, Block Chain Issues and Trends, Advances Computing techniques, Cluster Computing, Computational Biology and Bioinformatics, , Computer and Network Performance, Network Security and applications, Computing Architectures and Security, Cyber security, Data analytics techniques, GIS and Remote Sensing, Image Processing, Information Theory & Retrieval, Intelligent systems, Internet Computing and Data Mining, Internet of Things (IoT) and its applications, Issues in Sentiment Analysis & NLP, Machine learning, Machine Learning and its applications, Parallel Computing and Architecture, Pattern Recognition, Quantum Computing, Security Aspects In Modern Computing Technologies, Soft Computing, Software-Defined Network (SDN) , Video Technologies, Web of Things, Wireless Sensor Networks (WSN).
+
+## TRACK 03 : COMMUNICATION
+
+Computer and Communication Networks, Advanced Communication Technologies, Communication Securities in 5 G, Solid-state Circuits, Components and Packaging Technologies, Antennas and Wireless Propagation, Optical Communication, Electromagnetic, Signal Processing, Digital electronics ,Speech and Language Processing, Electronic Materials, Microwave and Mobile Computing, Photonics and Plasma Science, Quantum Electronics, Biomedical Instrumentation, VLSI ,Integration of AI with other technologies.
+
+## TRACK 04 : MATERIALS
+
+Advanced Energy Materials, Materials Testing and Evaluation, Computational Materials, Composite and Hybrid Materials, Soft & Smart Materials, Materials for Photo catalysis and Photo electro catalysis, Materials for Dye-sensitized Solar Cells, Electro active Materials, Nano engineering and its Applications, Biosensor and Bio-electronic Materials, Emerging Areas of Materials Science. Damage mechanics, Design of materials and components Environmental effects, Metal-matrix composites, Processing and Manufacturing, Reinforcement Materials.
+
+## IMPORTANT DATES
+
+Paper Submission Start Dates | 18 th August 2023
+Paper Submission Deadline [CLOSED] | 25 th April 2024 30 th May 2024
+Acceptance Notification | 15 th April 2024 Onwards
+Registration Starts From | 1 st May 2024
+Registration Deadline | 15 th June 2024 15 th July 2024
+Camera Ready Submission | 20 th July 2024 31 st July 2024
+Conference Dates | 10 th & 11 th August 2024
+
+## REGISTRATION FEES
+
+Participant Category | IEEE Members | Non IEEE Members
+Industry | ₹ 6000 | ₹ 7500
+Academics | ₹ 6000 | ₹ 7500
+Students | ₹ 4500 | ₹ 5500
+Foreign | $ 125(USD) | $ 150(USD)
+Listener / Additional (Academics / Industry) | ₹ 1200 | ₹ 2000
+Listener / Additional (Students) | ₹ 700 | ₹ 1000
+Early Bird Discount of 20 % in each category  (If registered before 31.05.2024)
+
+## REGISTRATION DETAILS
+
+Please follow the steps mentioned to complete the Registration process for ICCCCM 2024:
+Step 1: Deposit the required fee as per the category in following account using UPI/NEFT/IMPS.
+Indian  Authors
+Account No: | 0269013188817
+Account holder name: | UNITED COLLEGE OF ENGG & RESEARCH
+Bank Name: | PUNJAB NATIONAL BANK
+Branch: | ALLAHABAD – LEADER ROAD  (PRAYAGRAJ)
+IFSC: | PUNB0026920
+Foreign  Authors
+Account No: | 0269013188817
+Account holder name: | UNITED COLLEGE OF ENGG & RESEARCH
+Bank Name: | PUNJAB NATIONAL BANK
+Branch: | ALLAHABAD – LEADER ROAD  (PRAYAGRAJ)
+IFSC: | PUNB0026920
+SWIFT code: | PUNBINBBVMG
+Step 2 :-Fill the Registration form on following link: https://forms.gle/4YJEsMoYGuTf9aqs6
+Note :- Receipt of the payment would be sent to registered author after verification of payment.
+
+## CONTACT US
+
+##### Call Us
+
+#### Mr. Abdul Zeeshan Mobile : +91-8953348856
+
+##### Address
+
+#### United College of Engineering and Research (UCER) A-31, UPSIDC Industrial Area, Naini, Prayagraj
+
+##### Email Us
+
+#### i4cm2024@united.ac.in

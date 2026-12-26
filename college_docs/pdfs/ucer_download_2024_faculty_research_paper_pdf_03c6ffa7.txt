@@ -1,0 +1,469 @@
+Source URL: https://www.united.ac.in/ucer/download/2024/Faculty-Research-Paper.pdf
+==================================================
+
+--- Page 1 ---
+List of Published Research Papers in Prestigious Peer Reviewed International Journals and in International Conferences
+Faculty Research and Development
+Acedemic Research
+S. No. Faculty Name Title of the paper Name of Conference Name of Journal Publisher Year
+International Conference on Advances in Computer Engineering and
+Secure Electronic Polling Process Utilizing Smart
+1 Communication Systems (ICACECS-2022), Springer Nature, (Scopus Indexed SCOPUS 2022
+Contracts
+Conference) [In Press]
+Confluence of Artificial Intelligence and Blockchain3rd IEEE 2022 International Conference on Computing, Communication, and
+2 IEEE, SCOPUS 2022
+Powered Smart Contract in Finance System Intelligent Systems (ICCCIS) , Scopus Indexed ,2023. (Published)
+Breast Cancer Modeling and Prediction Combining
+3rd IEEE 2022 International Conference on Computing, Communication, and
+3 Machine Learning and Artificial Neural Network IEEE, SCOPUS 2022
+Intelligent Systems (ICCCIS), Scopus Indexed, 2023. (Published)
+Approaches
+Prediction of Bitcoin Price using Optimized Genetic3rd International Conference on Smart Data Intelligence (ICSMDI-2023),
+4 IEEE 2023
+ARIMA Model and Analysis IEEE,2023. (Published)
+APrivacy-OrientedNeuralCollaborativeFiltering-Based Lecture Notes on Network System, Scopus
+5 SCOPUS 2023
+Framework for Recommender System Indexed, Journal ,2023.
+International Journal of Information Security,
+A Survey and Classification on Insider Threats and its
+6 Springer Nature (SCI Indexed Journal),2023. SCI 2023
+Prevention Strategies”
+(Published)
+4th International Conference on Advances and Applications of Artificial
+7 Network Intrusion Detection using LSTM-based Models Intelligence and Machine Learning (ICAAAIML), Springer Nature (Scopus SCOPUS 2023
+Indexed Conference), 2023. (Published)
+3rd International Conference on Power Electronics & IoT Applications in
+Anomaly Detection Model for Convolutional Image
+8 Renewable Energy and its Control (PARC 2024), IEEE, 2024, (Scopus IEEE, SCOPUS 2024
+Transformation Networks
+Indexed Conference). (Published)
+AnIntelligentBlockchainOrientedDigitalVotingSystem SN Computer Science, Springer Nature, Scopus
+9 SCOPUS 2023
+using NEAR Protocol Indexed, Journal , 2023. (Published)
+Cryptocurrency Price Prediction using Enhanced PSO Cybernetics and Information Technologies, ESCI, WoS,
+10 2023
+with Extreme Gradient Boosting Algorithm Bulgarian Academy of Sciences, 2023. (Published) Scopus
+International Conference on Artificial Intelligence, Blockchain, Computing and
+ASurveyandClassificationofLung,Breast,Thyroid,and
+11 Security, Taylor and Francis, Scopus Indexed, International conference, 2023. SCOPUS 2023
+Prostate Cancer Detection”,
+(Published)
+Vijay Kumar Dwivedi
+Blockchain based Prophecy of Cardiovascular Disease International Conference on Artificial Intelligence, Blockchain, Computing and SCOPUS
+12 2023
+using Modified XGBoost Security, Taylor and Francis, Scopus Indexed, International, 2023. (Published) ( Book Chapter)
+International Conference on Artificial Intelligence, Blockchain, Computing and
+Modified Attention based Cryptocurrency PricePresage
+13 Security, Taylor and Francis, Scopus Indexed, International conference, 2023. SCOPUS 2023
+with Convolutional Bi-LSTM
+(In Press)
+Multimedia Tools and Applications, Springer
+ATSA: Audio Text Sentiment Analyser-A Sentiment
+14 Link, SCIE Indexed, Journal, 2023. (Under SCIE 2023
+Analysis Tool based on Deep Learning Methods
+Review)
+International Journal of System Assurance
+Applying Machine Learning Models on Blockchain
+15 Engineering and Management, Springer Nature, SCOPUS 2023
+Platform Selection
+Scopus Indexed, Journal, 2023. (Published)
+Knowledge Information Systems, Springer
+Topical Reviews and Recent Research Advances in
+16 Nature, SCI Indexed, Journal, 2023. (Under SCI 2023
+Privacy Oriented Recommender Systems: At a Glance
+Review)
+
+--- Page 2 ---
+AI-Based Advanced Optimization
+A LSTM Oriented Approach for Next World Prediction Wiley , Scopus,
+17 Techniques for Edge Computing, Wiley, 2023
+using Deep Learning (Book Chapter)
+Scopus Indexed, 2023. (Published)
+18 Prediction Of Employee Attrition ICCCCM 2024 (Accepted) IEEE 2024
+An Optimized Anomly Detection for Bitcoin Prices using Computers and Electrical Engineering (Under
+19 SCI 2024
+LSTM and DBSCAN Method Review)
+Comparative Study of Pre Trained Transformers based International Conference on Intelligent Computing and Communication
+20 IEEE 2024
+Models for Automatic Title Generation Techniques at JNU New Delhi, India (Accepted)
+International Conference on Intelligent Computing and Communication
+21 Cerebrathropy IEEE 2024
+Techniques at JNU New Delhi, India (Accepted)
+Pattern Recognition of Threats in Cybersecurity and its Frontiers of Computer Science. SCIE. [Under
+22 SCIE 2024
+Prevention Strategies: A Review and Research Directions Review]
+Research on Biomedical Engineering, Springer
+Electrocardiogram: A Burgeoning Biometric Modality for Research on Biomedical Engineering, Springer Nature (Scopus Indexed
+23 Nature (Scopus Indexed Journal), 2022 [Under SCOPUS 2022
+Automated Gender Recognition Journal), 2022 [Under Review].
+Review].
+Mr. Sanjay Pandey
+Code Reuse and Sustainable Testing-A Comparative International Conference on Artificial Intelligence and Smart Communication
+24 SCOPUS 2023
+Survey and Study (AISC), Scopus Indexed, Conference, 2023. (Published)
+An optimal and secure resource searching algorithm for
+Applied Intelligence, Springer Nature (SCI
+25 unstructured mobile peer-to-peer network using particle SCI 2022
+Indexed Journal), 2022.
+swarm optimization
+An optimal load balancing strategy for P2P network using Peer-to-Peer Networking and Applications (SCI
+26 SCI 2022
+chicken swarm optimization Indexed Journal), 2022.
+Time and Position Aware Resource Search (TPARS) International Journal of Communication
+27 Algorithm for the Mobile Peer-to-Peer Network using Ant Networks and Distributed Systems, Inderscience, SCOPUS 2022
+Colony Optimization (ACO) Nature (Scopus Indexed Journal), 2022.
+International Conference on Advances in Computer Engineering and
+Secure Electronic Polling Process Utilizing Smart
+28 Communication Systems (ICACECS-2022), Springer Nature, (Scopus Indexed SCOPUS 2022
+Contracts
+Conference) [In Press].
+Dr. Dharmendra Kumar
+Confluence of Artificial Intelligence and Blockchain 3rd IEEE 2022 International Conference on Computing, Communication, and
+29 IEEE, SCOPUS 2023
+Powered Smart Contract in Finance System Intelligent Systems (ICCCIS) , Scopus Indexed ,2023. (Published)
+Breast Cancer Modeling and Prediction Combining
+3rd IEEE 2022 International Conference on Computing, Communication, and
+30 Machine Learning and Artificial Neural Network IEEE, SCOPUS 2023
+Intelligent Systems (ICCCIS), Scopus Indexed, 2023. (Published)
+Approaches
+International Journal of System Assurance
+Applying Machine Learning Models on Blockchain
+31 Engineering and Management, Springer Nature, SCOPUS 2023
+Platform Selection “
+Scopus Indexed, Journal, 2023.(Published)
+Reinforcement imitation learning for reliable and efficient Neural Computing & Application (2024)
+32 SCI 2024
+autonomous navigation in complex environments (Published)
+Object detection in videos using deep learning approaches: 4th International Conference on Computational Methods in Science and
+33 Mr. Sunil Kumar Khare Taylor and Francis 2024
+a survey Technology dated 2nd - 3rd May 2024 (Published)
+A Critical Study of Intrusion Detection Systems for
+34 The Journal of Supercomputing (under review) SCI 2023
+Wireless Sensor Networks
+
+--- Page 3 ---
+Optimizing Intrusion Detection in WSNs: A Data-Driven
+35 Analysis of Signature-Based Intrusion Detection ICCCM-2024 (Accepted) IEEE 2024
+Systems(under review)
+International Journal of INTELLIGENT
+Fuzzy Intrusion Detection Method and Zero-Knowledge
+36 Mr. Vivek Pandey SYSTEMS AND APPLICATIONS IN SCOPUS 2024
+Authentication for Internet of Things Networks
+ENGINEERING (published)
+An Efficient Model for Wireless Sensor Network using
+37 Evolutionary Algorithms and High-Performance Wireless Personal Communications (under review) SCI 2024
+Computing
+An Efficient hybrid Data-Driven framework for Malware
+38 detection in WSN using Machine Learning and High- Neural Computing and Applications (Submitted) SCI 2024
+Performance Computing
+AI-Based Advanced Optimization Techniques for
+A LSTM Oriented Approach for Next World Prediction Wiley , Scopus,
+39 Mr. Jeetesh Srivastava Edge Computing, Wiley, Scopus Indexed, 2023. 2024
+using Deep Learning (Book Chapter)
+(Published)
+Advances in Multimodal Machine Learning: A ACM Computing Surveys, Scopus Indexed,
+40 SCOPUS 2023
+Comprehensive Review Journal ,2023. (Under Review)
+AI-Based Advanced Optimization Techniques for
+Churn Prediction in Social networks using Modified Wiley , Scopus,
+41 Edge Computing, Wiley, Scopus Indexed, 2023. 2024
+BiLSTM-CNN modeL (Book Chapter)
+(Under Review)
+Generative Adversarial Network(GANs): Introduction International Conference of Artifical Intellience, Blockchain, Computing and
+42 Taylor & Fransic 2024
+and Vista”, Security(ICABCS-2023), Taylor & Francis, 2023 (Published)
+Envisioning Revolutionary Technological Changes: The
+43 2nd International Conference on Disruptive Technologies (ICDT) (Published) SCOPUS 2024
+Future Terrain of Fuzzy Logic
+Handbook of Intelligent Automation Systems
+Ms. Jyoti Kesarwani Wiley
+44 Neuroscience and IAS using Computer Vision and AI (IASCVAI 2024) 2024
+(Book Chapter)
+(Under Review)
+Improving the Quality of Indian Celebrity Data for 4th International Conference on Computational Methods in Science &
+45 Taylor & Fransic 2024
+Machine Learning Applications Technology (ICCMST-2024) (Published)
+Advanced model for fake image detection using
+CNN-LSTM model with Histogram, Discrete
+46 Neural Computing and Applications (Submitted) SCOPUS 2024
+Cosine and Discrete Wavelet Transformation based
+feature extractions
+Deepfake assessment for Indian celebrity data using International Conference on Intelligent Computing and Communication
+47 IEEE 2024
+VGGFace modeL Techniques at JNU New Delhi, India.(Accepted)
+48 Mr. Shivendra Singh Top Vulnerabilities in Cloud Computing ECS Transactions (Published) 2022
+International Journal on Recent and Innovation
+49 Enhancing the Lung Cancer detection method Trends in Computing and Communication, Scopus SCOPUS 2023
+Indexed, Journal, 2023. (Accepted)
+Mr. Rajeev Dixit
+A Diagnostic Study of Content-Based Image Retrieval International Journal of Electrical & Electronics
+50 TechniqueForStudyingTheCTImagesOfLungNodules Research, Scopus Indexed, Journal, 2023. SCOPUS 2023
+And Prediction Of Lung Cancer As A Biometric Tool (Provisionally Accepted)
+Detection of heart disease employing Recurrent
+CONVoluted neural networks (Rec-CONVnet) for 4th International Conference on Recent Trends in Computer Science and
+51 SCOPUS 2022
+effectual classification process in smart medical Technology (ICRTCST), (Scopus Indexed Conference), 2022 (Published)
+Mr. Sanjay Goswami application
+Disruptive Technologies Revolting Decentralized
+Machine Learning Techniques in Centralized and IEEE, Scopus,
+52 Finance, IEEE, (Scopus Indexed Book Chapter), 2022
+Decentralized Financial Domain (Book Chapter)
+2022, [Accepted]
+
+--- Page 4 ---
+A Scientific Study for Breast Cancer Detection Using Springer (Communications in Computer and Information Science), Scopus
+53 SCOPUS 2023
+Various Machine Learning Algorithms Indexed, International Conference, 2023.(Published)
+Mr. Prashant Soni Advances in Multimodal Machine Learning: A ACM Computing Surveys, Scopus Indexed,
+54 SCOPUS 2023
+Comprehensive Review Journal ,2023. (Under Review)
+55 Deep Learning Book (Published) 2024
+International Conference on Advances in Computer Engineering and
+Secure Electronic Polling Process Utilizing Smart
+56 Communication Systems (ICACECS-2022), Springer Nature, (Scopus Indexed SCOPUS 2022
+Contracts
+Conference) [In Press]
+Confluence of Artificial Intelligence and Blockchain Powered 3rd IEEE 2022 International Conference on Computing, Communication, and
+57 IEEE, SCOPUS 2023
+Smart Contract in Finance System Intelligent Systems (ICCCIS) , Scopus Indexed ,2023. (Published)
+Breast Cancer Modeling and Prediction Combining Machine 3rd IEEE 2022 International Conference on Computing, Communication, and
+58 IEEE, SCOPUS 2023
+Learning and Artificial Neural Network Approaches Intelligent Systems (ICCCIS), Scopus Indexed, 2023. (Published)
+Journal of ambient intelligence and humanized
+Evaluating heuritic techniques as a solution of controller
+59 computing, Springer Berlin Heiderberg, 2023. Journal 2023
+placement problem in SDN
+(Published)
+A Privacy-Oriented Neural Collaborative Filtering-Based Lecture Notes on Network System, Scopus
+60 SCOPUS 2023
+Framework for Recommender System Indexed, Journal ,2023.
+International Journal of Neuroquantology
+61 Region Wise Rainfall Analysis and prediction using ML SCOPUS 2023
+(Published)
+Journal of East China University of Science and
+Prediction of Software Defect using Feature Extraction
+62 Technology (Scopus Indexed Journal), 2022, SCOPUS 2022
+Technique: A Study
+(Published)
+Prediction of Bitcoin Price using Optimized Genetic ARIMA 3rd International Conference on Smart Data Intelligence (ICSMDI-2023),
+63 IEEE 2023
+Model and Analysis IEEE,2023. (Published)
+AI based Resource Management for 5G Network Slicing: International Journal of Communication Systems,
+64 SCI 2023
+History, Use Cases, and Research Directions Wiley, SCI Indexed, 2023. (Published)
+Navigating Next-Generation Network Architecture: Unleashing AI-Based Advanced Optimization Techniques for
+Wiley , Scopus,
+65 the Power of SDN, NFV, Network Sliceing, and AI Conversion", Edge Computing, Wiley, Scopus Indexed, 2023. 2024
+(Book Chapter)
+under review in (Published)
+AI-Based Advanced Optimization Techniques for
+A LSTM Oriented Approach for Next World Prediction using Wiley , Scopus,
+66 Edge Computing, Wiley, Scopus Indexed, 2023. 2023
+Deep Learning", under review in (Book Chapter)
+(Published)
+International Journal of Information Security,
+A Survey and Classification on Insider Threats and its
+67 Springer Nature (SCI Indexed Journal), 2023. SCI 2023
+Prevention Strategies
+(Published)
+4th International Conference on Advances and Applications of Artificial
+68 Network Intrusion Detection using LSTM-based Models Intelligence and Machine Learning (ICAAAIML), Springer Nature (Scopus SCOPUS 2023
+Indexed Conference), 2023. (Published)
+3rd International Conference on Power Electronics & IoT Applications in
+Anomaly Detection Model for Convolutional Image
+69 Renewable Energy and its Control (PARC 2024), IEEE, 2024, (Scopus Indexed IEEE, SCOPUS 2024
+Transformation Networks
+Conference). (Published)
+3rd International Conference on Power Electronics & IoT Applications in
+Leveraging K-means clustering for enhanced detection of
+70 Renewable Energy and its Control (PARC 2024), IEEE, 2024, (Scopus Indexed IEEE, SCOPUS 2024
+network traffic attacks
+Conference). (Published)
+3rd International Conference on Advanced Network Technologies and
+Detection of Malicious Network Traffic Attacks using Support
+71 Intelligent Computing (ANTIC-2023), Springer Nature (Scopus Indexed SCOPUS 2023
+Vector Machine
+Conference), 2023. (Published)
+An Intelligent Blockchain Oriented Digital Voting System using SN Computer Science, Springer Nature, Scopus
+72 SCOPUS 2023
+NEAR Protocol Indexed, Journal , 2023. (Published)
+Cryptocurrency Price Prediction using Enhanced PSO with ESCI, WoS, Scopus Indexed, Journal, 2023.
+73 ESCI, WoS, Scopus 2023
+Extreme Gradient Boosting Algorithm (Published)
+International Conference on Artificial Intelligence,
+A Survey and Classification of Lung, Breast, Thyroid, and Blockchain, Computing and Security, Taylor and
+74 SCOPUS 2023
+Prostate Cancer Detection Francis, Scopus Indexed, International
+conference, 2023. (In Press)
+Blockchain based Prophecy of Cardiovascular Disease using International Conference on Artificial Intelligence, Blockchain, Computing and SCOPUS
+75 2023
+Modified XGBoost Security, Taylor and Francis, Scopus Indexed, International, 2023. (Published) ( Book Chapter)
+Dr. Ashutosh Kumar Singh
+
+--- Page 5 ---
+International Conference on Artificial Intelligence, Blockchain, Computing and
+Modified Attention based Cryptocurrency Price Presage with
+76 Security, Taylor and Francis, Scopus Indexed, International conference, 2023. SCOPUS 2023
+Convolutional Bi-LSTM
+(In Press)
+A Reliable Technique for Currency Recognition Using Neural Multimedia Tools and Applications, Springer Link,
+77 SCIE 2023
+Network SCIE Indexed, Journal, 2023. (Under Revision).
+ATSA: Audio Text Sentiment Analyser-A Sentiment Analysis Multimedia Tools and Applications, Springer Link,
+78 SCIE 2023
+Tool based on Deep Learning Methods SCIE Indexed, Journal, 2023. (Under Review)
+International Journal of System Assurance
+Applying Machine Learning Models on Blockchain Platform
+79 Engineering and Management, Springer Nature, SCOPUS 2023
+Selection
+Scopus Indexed, Journal, 2023. (Published)
+Knowledge Information Systems, Springer
+Topical Reviews and Recent Research Advances in Privacy
+80 Nature, SCI Indexed, Journal, 2023. (Under SCI 2023
+Oriented Recommender Systems: At a Glance
+Review)
+Object detection in videos using deep learning approaches: a 4th International Conference on Computational Methods in Science and
+81 Taylor and Francis 2024
+survey Technology dated 2nd - 3rd May 2024.(Accepted)
+Features Enhancement of Micro-service Based Cab Booking 4th International Conference on Computational Methods in Science and
+82 Taylor and Francis 2024
+system using Block-chain Technology dated 2nd - 3rd May 2024.(Accepted)
+A Comparative Study of Recommender Systems in Different 4th International Conference on Computational Methods in Science and
+83 Taylor and Francis 2024
+Domains Technology dated 2nd - 3rd May 2024.(Accepted)
+84 Prediction Of Employee Attrition ICCCCM 2024 (Accepted) IEEE 2024
+85 Real-Time Student’s Emotion Recognition ICCCCM 2024 (Accepted) IEEE 2024
+A System for Stock Price Prediction and Trading using Machine International Conference on Intelligent Computing and Communication
+86 IEEE 2024
+Learning Algorithms Techniques at JNU New Delhi, India (Accepted)
+Machine Learning-Driven Network Slicing for Enhanced International Conference on Intelligent Computing and Communication
+87 IEEE 2024
+Resource Allocation Techniques at JNU New Delhi, India (Accepted)
+An Optimized Anomly Detection for Bitcoin Prices using LSTM Computers and Electrical Engineering (Minor
+88 SCI 2024
+and DBSCAN Method Revision)
+AI-Based Advanced Optimization Techniques for Edge
+89 Book Book (Published) Wiley 2024
+Computing, Wiley, Scopus Indexed, 2023. (Published)
+Convergence of AI, Federated Earning, and Blockchain for
+90 Book Book (Accepted) Springer 2024
+Sustainable Development
+Improving Network Security with Gradient Boosting from KDD SN Computer Science, Springer Nature, Scopus
+91 SCOPUS 2024
+Cup Dataset Indexed, Journal , 2024. (Minor Revision)
+Pattern Recognition of Threats in Cybersecurity and its Frontiers of Computer Science. SCIE. [Under
+92 SCIE 2024
+Prevention Strategies: A Review and Research Directions Review]
+International Journal of Modern Education and
+Analyzing Sentiments on Twitter using Deep Learning
+93 Computer Science (IJMECS). Scopus Indexed. [In SCOPUS 2024
+Techniques
+Press]
+3rd International conference on Power Electronics and IoT Applications in
+Unleashing the Potential of IoT Integration for Energy
+94 Renewable Energy and its Control (PARC). IEEE. ISBN: 979-8-3503-0940-9 IEEE 2024
+Optimization in Smart Homes
+[Published].
+Concurrency and Computation: Practice and
+AI based Resource Management for 5G Network Slicing:
+95 Experience (SCIE Indexed), Wiley (IF=2.0) SCIE 2024
+History, Use Cases, and Research Directions
+[In Revision].
+Machine Learning Approaches to Optimize Energy
+Renewable and Sustainable Energy Reviews (SCIE Elsevier (IF=15.9) ,
+96 Efficient Resource Allocation in Edge Computing for IoT 2024
+Indexed) [Under Review]. SCIE
+Devices
+Analysis of Machine Learnig and Deep Leraning Techniques for 4th International Conference on Computational Methods in Science &
+97 Mr. Shyam B. Verma Taylor & Fransic 2024
+Credit Crad Fraud Detection in Class Imbalanced Datasets Technology (ICCMST-2024) (ICCMST-2024), May 02-03, 2024 [In Press].
+SugarChain: Blockchain technology meets Agriculture -- The Computers and Society (arXiv, Cornell University),
+98 JOURNAL 2023
+case study and analysis of the Indian sugarcane farming Journal, 2023. (Published)
+A Scientific Study for Breast Cancer Detection Using Various Springer (Communications in Computer and Information Science), Scopus
+99 Mr. Dilip Kumar SCOPUS 2023
+Machine Learning Algorithms Indexed, International Conference, 2023.(Published)
+Comparative Study for Breast Cancer Detection using Various International Conference on Applied Sciences, Engineering and Technology
+100 _ 2023
+Machine Algorithms (ASET-2022), July 15-16, 2022 [In Press].
+
+--- Page 6 ---
+AI-Based Advanced Optimization Techniques for
+ALSTMOrientedApproachforNextWorldPredictionusing Wiley , Scopus,
+101 Edge Computing, Wiley, Scopus Indexed, 2023. 2024
+Deep Learning (Book Chapter)
+(Published)
+AnIntelligentBlockchainOrientedDigitalVotingSystemusing SN Computer Science, Springer Nature, Scopus
+102 SCOPUS 2023
+NEAR Protocol Indexed, Journal , 2023. (Published)
+Multimedia Tools and Applications, Springer
+103 Ms. Pallavi Shukla ATSA:AudioText SentimentAnalyser-ASentimentAnalysis Link, SCIE Indexed, Journal, 2023. (Under SCIE 2023
+Tool based on Deep Learning Methods
+Review)
+104 A Non Comparison Sorting Algorithm-Bitsort ICCCCM 2024 (Accepted) IEEE 2024
+ComparativeStudyofPreTrainedTransformersbasedModelsInternational Conference on Intelligent Computing and Communication
+105 IEEE 2024
+for Automatic Title Generation Techniques at JNU New Delhi, India (Accepted)
+International Conference on Intelligent Computing and Communication
+106 Cerebrathropy IEEE 2024
+Techniques at JNU New Delhi, India (Accepted)
+AI-Based Advanced Optimization Techniques for
+Navigating Next-Generation Network Architecture: Unleashing Wiley , Scopus,
+107 Edge Computing, Wiley, Scopus Indexed, 2023. 2024
+the Power of SDN, NFV, Network Sliceing, and AI Conversion (Book Chapter)
+(In Press)
+Leveraging K-means clustering for enhanced detection of AI-Based Advanced Optimization Techniques for Edge Computing, Wiley,
+108 IEEE, SCOPUS 2024
+network traffic attacks Scopus Indexed, 2023. (Published)
+3rd International Conference on Power Electronics & IoT Applications in
+Detection of Malicious Network Traffic Attacks using Support
+109 Renewable Energy and its Control (PARC 2024), IEEE, 2024, (Scopus Indexed SCOPUS 2023
+Vector Machine
+Conference). (Published)
+3rd International Conference on Advanced Network Technologies and
+An Intelligent Blockchain Oriented Digital Voting System using
+110 Intelligent Computing (ANTIC-2023), Springer Nature (Scopus Indexed SCOPUS 2023
+NEAR Protocol
+Conference), 2023. (Published)
+A Reliable Technique for Currency Recognition Using Neural Multimedia Tools and Applications, Springer Link,
+111 SCIE 2023
+Network SCIE Indexed, Journal, 2023. (Published)
+Evaluating People’s Awareness of New Indian Currency Security Walailak Journal of Science and Technology
+112 SCOPUS 2024
+Dr. Snehlata Features (Scopus Indexed Journal), 2024, [Under Review].
+Improving Network Security with Gradient Boosting from KDD SN Computer Science, Springer Nature, Scopus
+113 SCOPUS 2024
+Cup Dataset Indexed, Journal , 2024. (Minor Revision)
+International Journal of Modern Education and
+Analyzing Sentiments on Twitter using Deep Learning
+114 Computer Science (IJMECS). Scopus Indexed. [In SCOPUS 2024
+Techniques
+Press]
+Concurrency and Computation: Practice and
+AI based Resource Management for 5G Network Slicing:
+115 Experience (SCIE Indexed), Wiley (IF=2.0) SCIE 2024
+History, Use Cases, and Research Directions
+[In Revision].
+Blockchain Empowering Micro-Economics: Unleashing the 5th IEEE International Conference IN Woman in Technology Conference
+116 IEEE 2024
+Potential of Decentralization (WINTECHCON-2024), Springer Nature , 2024. (Submitted)
+Recent Developments in Machine Learning Predictive Analytics an open Access Journal by MDPI, 2023.
+117 Mr. Avadh Kishore Singh Journal 2023
+for Disaster Resource Allocation (Published)
+Smart phone based audio recognition of vehicular Applied Acoustics (Elsevier's), SCI, Journal, 2023.
+118 SCI 2023
+characteristics using a modified convolutional network (Under Review)
+Dr. Shruti Bhardwaj Reducing Data Requirements for Simple and Effective Noise
+119 Mapping: A Case Study of Noise Mapping Using Computational Journal of Acoustics, Scopus, 2023. (Published) SCOPUS 2023
+Methods and GIS for the Raebareli City Intersection
+GEOSPATIAL ANALYSIS AND MACHINE LEARNING FOR
+In Advances in Computing and Data Sciences.
+VEHICULAR MOBILITY PATTERNS ON INDIAN TWO-WAY
+120 Ms. Akansha Singh ICACDS 2024. Communications in Computer and 2024 Accepted
+ROADS: LEVERAGING GEOTAGGED MICROPHONE DATA
+Information Science (Springer) (Accepted)
+AND MODIFIED CNN CLASSIFIER.
+Data driven modeling and Improved type 1 & type 2
+121 Mr. Gaurav Ojha Computer Methods and Programs in Biomedicine (Accepted) 2024 Under review
+diabetes prediction using hybrid machine learning

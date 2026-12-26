@@ -1,0 +1,949 @@
+Source URL: https://www.united.ac.in/ucer/download/2024/FDP.pdf
+==================================================
+
+--- Page 1 ---
+UNITED COLLEGE OF ENGINEERING & RESEARCH, NAINI RAYAGRAJ
+Deartment of Computer Science and Engineering
+Criteria 5[5.6] Faculty Development Program
+SESSION: 2023-2024
+Sr. Faculty Name Topic Organized by Days Date
+No
+1 Mr. Jeetesh Kumar Innovative Teaching D. Y. Patil College of 5 Days 31 July - 4 August 2023
+Srivastava methodology- A creative Engineering, Akurdi
+pedagogy
+2 Ms. Akansha Singh Innovative Teaching D. Y. Patil College of 5 Days 31 July - 4 August 2023
+methodology- A creative Engineering, Akurdi
+pedagogy
+3 Ms. Akansha Singh Proactive Involvement of Faculty United College of Engineering 3 Days 10-12 August 2023
+Members & Technology, Naini, Prayagraj
+4 Ms. Pallavi Shukla Proactive Involvement of Faculty United College of Engineering 3 Days 10-12 August 2023
+Members & Technology, Naini, Prayagraj
+5 Mr. Sanjay Pandey Proactive Involvement of Faculty United College of Engineering 3 Days 10-12 August 2023
+Members & Technology, Naini, Prayagraj
+6 Ms. Preeti Gupta Proactive Involvement of Faculty United College of Engineering 3 Days 10-12 August 2023
+Members & Technology, Naini, Prayagraj
+7 Dr. Dharmendra Proactive Involvement of Faculty United College of Engineering 3 Days 10-12 August 2023
+Members & Technology, Naini, Prayagraj
+8 Mr. Ganesh Prasad Pal Proactive Involvement of Faculty United College of Engineering 3 Days 10-12 August 2023
+Members & Technology, Naini, Prayagraj
+9 Dr. Vijay Kumar Proactive Involvement of Faculty United College of Engineering 3 Days 10-12 August 2023
+Dwivedi Members & Technology, Naini, Prayagraj
+
+--- Page 2 ---
+10 Mr. Jeetesh Kumar AI for Building Speech and Galgotias College of 5 days 21– 25 Aug 2023
+Srivastava Vision Applications Using Python Engineering and Technology
+(GCET, Gr. Noida)
+11 Ms. Pallavi Shukla AI for Building Speech and Galgotias College of 5 days 21– 25 Aug 2023
+Vision Applications Using Python Engineering and Technology
+(GCET, Gr. Noida)
+12 Mr. Prasant Soni Design Thinking using Full Stack ABES Engineering College, 5 Days 21– 25 Aug 2024
+Development Ghaziabad
+13 MS. Jyoti Kesarwani Cloud Infrastructure (AWS) Brainovision SOlution Pvt. Ltd 5 Days 21-25 Aug 2023
+14 Dr. Snehlata Cloud Infrastructure (AWS) ASIA PACIFIC INSTITUTE 5 Days 21-25 Aug 2023
+OF INFORMATION
+TECHNOLOGY SD INDIA,
+HARYANA
+15 Mr. Sunil Kumar Khare Cloud Infrastructure (AWS) ASIA PACIFIC INSTITUTE 5 Days 21-25 Aug 2023
+OF INFORMATION
+TECHNOLOGY SD INDIA,
+HARYANA
+16 Mr. Saurabh Singh Cloud Infrastructure (AWS) ASIA PACIFIC INSTITUTE 5 Days 21-25 Aug 2023
+Tomar OF INFORMATION
+TECHNOLOGY SD INDIA,
+HARYANA
+17 Mr. Shyam Bahadur Cloud Infrastructure (AWS) ASIA PACIFIC INSTITUTE 5 Days 21-25 Aug 2023
+Verma OF INFORMATION
+TECHNOLOGY SD INDIA,
+HARYANA
+18 Mr Sandeep Mukherji Cloud Infrastructure (AWS) ASIA PACIFIC INSTITUTE 5 Days 21-25 Aug 2023
+OF INFORMATION
+TECHNOLOGY SD INDIA,
+HARYANA
+
+--- Page 3 ---
+19 Ms. Pallavi Shukla Innovative use of eductaion NITTTR Chennai 1 Day Monday, August 28,
+Media and Technology in Higher 2023
+Education
+20 Mr. Jeetesh Kumar Innovative use of eductaion NITTTR Chennai 1 Day Monday, August 28,
+Srivastava Media and Technology in Higher 2023
+Education
+21 Mr Sandeep Mukherji Artificial Intelligence for Next Dr B R Ambedkar National 5 Days 11-15 September 2023.
+Generation IoT Networks Institute of Technology
+Jalandhar
+22 Ms. Preeti Gupta Artificial Intelligence for Next Dr B R Ambedkar National 5 Day 11-15 Sep 2023
+Generation IoT Networks Institute of Technology
+Jalandhar
+23 Mr. Jeetesh Kumar AI Evolution: From Foundations MICROSOFT, SAP, 5 Days 22- 27 January 2024
+Srivastava to Generative AI under
+TechSaksham
+24 Mr. Ajay Kumar Maurya Pratical Demonstration of spring UGI, pragraj 3 Days 05-07 Feb 2024
+boot
+25 Mr. Amit Kumar Roy AI/ML and Data Science for NITTTR Chandigard 5 Days 26-01 March 2024
+Industry 4.0 (Advanced Level)
+26 Mr. Pradeep Kumar “Unlocking Industry Insights in Madanapalle Institute of 5 Days 12 - 16 Feburary 2024
+Mishra Data Science” Technology & Science,
+Madanapalle-517325
+27 Mr. Dhananjay Kumar “Unlocking Industry Insights in Madanapalle Institute of 5 Days 12 - 16 Feburary 2024
+Singh Data Science” Technology & Science,
+Madanapalle-517325
+
+--- Page 4 ---
+28 Mr. Gaurav Dwivedi “Unlocking Industry Insights in Madanapalle Institute of 5 Days 12 - 16 Feburary 2024
+Data Science” Technology & Science,
+Madanapalle-517325
+29 Mr. Monika Dubey “Unlocking Industry Insights in Madanapalle Institute of 5 Days 12 - 16 Feburary 2024
+Data Science” Technology & Science,
+Madanapalle-517325
+30 Mr. Zia Akbar “Unlocking Industry Insights in Madanapalle Institute of 5 Days 12 - 16 Feburary 2024
+Data Science” Technology & Science,
+Madanapalle-517325
+31 Mr. Brijesh Kumar “Unlocking Industry Insights in Madanapalle Institute of 5 Days 13 - 16 Feburary 2024
+Data Science” Technology & Science,
+Madanapalle-517326
+32 Mr. Mukesh Kumar “Unlocking Industry Insights in Madanapalle Institute of 5 Days 12 - 16 Feburary 2024
+Data Science” Technology & Science,
+Madanapalle-517325
+33 Mr. Anil Singh “Unlocking Industry Insights in Madanapalle Institute of 5 Days 12 - 16 Feburary 2024
+Data Science” Technology & Science,
+Madanapalle-517325
+34 Mr. Jeetesh Kumar “Unlocking Industry Insights in Madanapalle Institute of 5 Days 12 - 16 Feburary 2024
+Srivastava Data Science” Technology & Science,
+Madanapalle-517325
+35 Mr. Gaurav Ojha “Unlocking Industry Insights in Madanapalle Institute of 5 Days 12 - 16 Feburary 2024
+Data Science” Technology & Science,
+Madanapalle-517325
+36 Dr. Pooja Sharma “Unlocking Industry Insights in Madanapalle Institute of 5 Days 12 - 16 Feburary 2024
+Data Science” Technology & Science,
+Madanapalle-517325
+
+--- Page 5 ---
+37 MR. Rajendra Kumar “Unlocking Industry Insights in Madanapalle Institute of 5 Days 12 - 16 Feburary 2024
+Rajouriya Data Science” Technology & Science,
+Madanapalle-517325
+38 Mr. Raras Nath Singh “Unlocking Industry Insights in Madanapalle Institute of 5 Days 12 - 16 Feburary 2024
+Data Science” Technology & Science,
+Madanapalle-517325
+39 Mr. Jeetesh Kumar Unleadhing innovation in inpods 1 Day ####################
+Srivastava curriculum Design with Outcome- #
+Based Education
+40 Mr. Avadh Kishor SIngh Understanding the importance of Manipur University Jaipur, 1 Day Saturday, March 9, 2024
+Metrices in Scientific Research Jaipur
+41 Ms. Preeti Gupta Aspect of e-Content Development Electronice & ICT Academy, 7 Days 15-21 March 2024
+IIT Roorkee
+42 Ms. Akansha Singh Challenges of higher education in Greater Noida instrutute of 5 Days 16-21 March 2024
+context to industry 4.0 technology
+43 Mr. Vipul kuamr Verma Emerging techniques in AI, Data Deaprtement of Computer 5 Days 18-22 March, 2024
+Science and Cyber Security Science & Engineering
+44 Mr. Rajeev Dixit Effective of Generative AI and Sister Nivedita University, 5 Days 29 April - 3 May 2024
+Modern Reserach & Industry kolkata University
+45 Mr. Ganesh Prasad Pal Effective of Generative AI and Sister Nivedita University, 5 Days 29 April - 3 May 2024
+Modern Reserach & Industry kolkata University
+
+--- Page 6 ---
+46 Mr. Vivek Kumar Effective of Generative AI and Sister Nivedita University, 5 Days 29 April - 3 May 2024
+Pandey Modern Reserach & Industry kolkata University
+47 Mr. Shesh Kumar Orientation & Senstization Teaching Learning Center 10 19-28 February 2024
+programme under malaviya Indian Institute of Technology Days
+Mission Tecaher Training (BHU), Varanasi
+Programme(MM_TTP)
+48 Mr. Ajay Kumar Maurya Effective of Generative AI and Sister Nivedita University, 5 Days 29 April - 3 May 2024
+Modern Reserach & Industry kolkata University
+49 Mr. Shesh Kumar Effective of Generative AI and Sister Nivedita University, 5 Days 29 April - 3 May 2024
+Modern Reserach & Industry kolkata University
+50 Mr. Sanjay Goswami Effective of Generative AI and Sister Nivedita University, 5 Days 29 April - 3 May 2024
+Modern Reserach & Industry kolkata University
+51 Mr. Avadh Kishor SIngh Effective of Generative AI and Sister Nivedita University, 5 Days 29 April - 3 May 2024
+Modern Reserach & Industry kolkata University
+52 Mr. Jeetesh Kumar Effective of Generative AI and Sister Nivedita University, 5 Days 29 April - 3 May 2024
+Srivastava Modern Reserach & Industry kolkata University
+53 Ms. Kumkum Dubey Effective of Generative AI and Sister Nivedita University, 5 Days 29 April - 3 May 2024
+Modern Reserach & Industry kolkata University
+54 Mrs. kshama Tiwari Effective of Generative AI and Sister Nivedita University, 5 Days 29 April - 3 May 2024
+Modern Reserach & Industry kolkata University
+
+--- Page 7 ---
+55 Mr. Jai Shankar Effective of Generative AI and Sister Nivedita University, 5 Days 29 April - 3 May 2024
+Modern Reserach & Industry kolkata University
+56 Mr. Sharad Nigam Effective of Generative AI and Sister Nivedita University, 5 Days 29 April - 3 May 2024
+Modern Reserach & Industry kolkata University
+57 Dr. Ashutosh Kumar Effective of Generative AI and Sister Nivedita University, 5 Days 29 April - 3 May 2024
+Sharm Modern Reserach & Industry kolkata University
+58 Dr. Chetan Vyas Effective of Generative AI and Sister Nivedita University, 5 Days 29 April - 3 May 2024
+Modern Reserach & Industry kolkata University
+59 Dr. Shipli Singh Effective of Generative AI and Sister Nivedita University, 5 Days 29 April - 3 May 2024
+Modern Reserach & Industry kolkata University
+60 Mr. Ayush Shukla Effective of Generative AI and Sister Nivedita University, 5 Days 29 April - 3 May 2024
+Modern Reserach & Industry kolkata University
+61 Mr. Dhananjay Kumar Effective of Generative AI and Sister Nivedita University, 5 Days 29 April - 3 May 2024
+Singh Modern Reserach & Industry kolkata University
+62 Mr. Ramesh Singh Effective of Generative AI and Sister Nivedita University, 5 Days 29 April - 3 May 2024
+Modern Reserach & Industry kolkata University
+63 Mr. Videh Jaiswal Effective of Generative AI and Sister Nivedita University, 5 Days 29 April - 3 May 2024
+Modern Reserach & Industry kolkata University
+
+--- Page 8 ---
+64 Mr. Vivek Kumar Basic MATLAB for Beginners Shri Phanishwar Nath Renu 2 Days May 08-09, 2024
+Pandey Engineering College, Araria,
+Bihar
+65 MS. Jyoti Kesarwani Generative Artificial Intelligence Computer Engineering 5 Days 20 - 25 May 2024
+and Machine Learning Department, Sandip Institute of
+Engineering and Management,
+Nashik
+66 Ms. Akansha Singh Generative Artificial Intelligence Computer Engineering 5 Days 21 - 25 May 2024
+and Machine Learning Department, Sandip Institute of
+Engineering and Management,
+Nashik
+67 Ms. Pallavi Shukla Designing Course Outcomes and Inpods Ed-Tech 1 Days Friday, August 4, 2023
+Outcome-Focused Question
+
+--- Page 9 ---
+UNITED COLLEGE OF ENGINEERING & RESEARCH, NAINI RAYAGRAJ
+Deartment of Computer Science and Engineering
+Criteria 5[5.6] Faculty Development Program
+SESSION: 2022-2023
+Sr. Faculty Da
+No Name Topic Organized by ys Date
+5
+Designing and Modelling
+1 Mr. Prasant Soni AICTE Day 1-5 August 2022
+of IoT, AI & ML Systems
+s
+Reaseach Directions in 5
+29-02
+2 Mr. Prasant Soni Machine Learning and Big UCER, Prayagraj Day
+September 2022
+Data Analytics s
+Webinar on Designing
+Mr. Jeetesh
+Course Outcomes and 1 Saturday,
+3 Kumar InPods Ed-tech
+Outcomes-focused Day January 7, 2023
+Srivastava
+questions
+Mr. Jeetesh 5
+Advanced Excel with Data 13 - 17 Feburary
+4 Kumar E & ICT Academy, IIT Kanpur Day
+Visualization 2023
+Srivastava s
+5
+Ms. Pallavi Advanced Excel with Data 13 - 17 Feburary
+5 E & ICT Academy, IIT Kanpur Day
+Shukla Visualization 2023
+s
+Mr. Jeetesh 3rd one week International 7
+30 March -5
+6 Kumar Workshop on Techinal SENSE-VIT AP University Day
+April 2023.
+Srivastava Writing using LaTex s
+
+--- Page 10 ---
+5
+Mr. Sanjay Dr. B R Ambedkar NIT,
+7 Bigdata and Analytics Day 3-7 April 2023
+Goswami Jalandhar
+s
+Caacity Building rogram
+in Cyber Security & Its
+10
+Dr. Shruti Investigation(Cyber Research Foundation of india &
+8 Day 1-10 May 2023
+Bhardwaj Security/Information RFI-CARE
+s
+Security/Network
+Security)
+Capacity Building
+Program In Cyber Security
+10
+& its Investigation (Cyber Research Foundation of India &
+9 Mr. Dilip Kumar Day 1-10 May 2023
+Security/Information RFI-CARE
+s
+Security/Network
+Security)
+5
+10 Dr. Shilpi Singh IT Vertical Inuture Day 22-26 May 2023
+s
+5
+Dr. Pooja
+11 IT Vertical Inuture Day 22-26 May 2023
+Sharma
+s
+5
+12 Mr. Rajeev Dixit IT Vertical Inuture Day 22-26 May 2023
+s
+5
+Mr. Paras Nath
+13 IT Vertical Inuture Day 22-26 May 2023
+Singh
+s
+
+--- Page 11 ---
+5
+Mr. Pradeep
+14 IT Vertical Inuture Day 22-26 May 2023
+Kumar Mishra
+s
+5
+Mr. Vinay
+15 IT Vertical Inuture Day 22-26 May 2023
+Tiwari
+s
+5
+16 Mr. Anil Singh IT Vertical Inuture Day 22-26 May 2023
+s
+5
+Mr. Anjeneya
+17 IT Vertical Inuture Day 22-26 May 2023
+Awasthi
+s
+5
+Mr. Ayush
+18 IT Vertical Inuture Day 22-26 May 2023
+Shukla
+s
+5
+Mr. Brijesh
+19 IT Vertical Inuture Day 22-26 May 2023
+Kumar Singh
+s
+5
+Mr. Dhananjay
+20 IT Vertical Inuture Day 22-26 May 2023
+Kumar Singh
+s
+5
+Mr. Ramesh
+21 IT Vertical Inuture Day 22-26 May 2023
+Singh
+s
+5
+Mr. Videh
+22 IT Vertical Inuture Day 22-26 May 2023
+Jaiswal
+s
+
+--- Page 12 ---
+5
+Mrs. Kshama
+23 IT Vertical Inuture Day 22-26 May 2023
+Tiwari
+s
+5
+Ms. Kumkum
+24 IT Vertical Inuture Day 22-26 May 2023
+Dubey
+s
+5
+Ms. Vibha
+25 IT Vertical Inuture Day 22-26 May 2023
+Srivastava
+s
+5
+Mr. Taukeef
+26 IT Vertical Inuture Day 22-26 May 2023
+Ahmad
+s
+1 Sunday, May
+27 Dr. Snehlata Digital Creativity Skills Adobe Academic Essentials
+Day 28, 2023
+Ms. Jyoti 1 Sunday, May
+28 Digital Creativity Skills Adobe Academic Essentials
+Kesarwani Day 28, 2023
+Mr. Sandeep 1 Sunday, May
+29 Digital Creativity Skills Adobe Academic Essentials
+Mukherji Day 28, 2023
+Mr. Vivek 1 Sunday, May
+30 Digital Creativity Skills Adobe Academic Essentials
+Kumar Pandey Day 28, 2023
+Mr. Jeetesh
+1 Sunday, May
+31 Kumar Digital Creativity Skills Adobe Academic Essentials
+Day 28, 2023
+Srivastava
+
+--- Page 13 ---
+Electronics & ICT Academy, 10
+Dr. Shruti Randomised and 20 - 30 May
+32 National Institute of technology Day
+Bhardwaj Approximation Algorithms 2023
+Warangal, India s
+Train the Trainers on 5
+Mr. Vivek INURTURE EDUCATION 22 - 26 May
+33 Cloud, Security, and Day
+Kumar Pandey SOLUTIONS (IT VERTICAL) 2023
+Artificial Intelligence s
+5
+Mr. Vivek Scientific Communication B.M.S. College of Engineering, 29 May - 2 June
+34 Day
+Kumar Pandey for Researchers Bengaluru. 2023
+s
+Artificial Intelligence & Greater Noida Institute of 5
+05 - 09 June
+35 Dr. Snehlata Cyber Security with Hand Technology(Engg. Institute), Day
+2023
+on Training NATIVEBYTE s
+Artificial Intelligence & Greater Noida Institute of 5
+Ms. Jyoti
+36 Cyber Security with Hands Technology(Engg. Institute), Day 5 - 9 June 2023
+Kesarwani
+on Training NATIVEBYTE s
+Mr. Jeetesh Artificial Intelligence & Greater Noida Institute of 5
+37 Kumar Cyber Security with Technology(Engg. Institute), Day 5 - 9 June 2023
+Srivastava Hands-on Training NATIVEBYTE s
+PDPM Indian Institute of
+10
+Ms. Pallavi Blockchain Technology Information Technology, Design 15 - 24 June
+38 Day
+Shukla and Application and Manufacturing, Jabalpur, 2023
+s
+India
+Department of computer
+Advancements in next applications and sciences,
+5
+Mr. Vivek generation computing and Institute of Engineering and 19 - 23 June
+39 Day
+Kumar Pandey communications in the Management, Kolkata and 2023
+s
+IOT age tehnically sponsored by CSI,
+Kolkata Chapter
+
+--- Page 14 ---
+Advancements in Next Institute of Engineering &
+5
+Generation Computing and Management, Kolkata Sponsored 19 - 23 June
+40 Mr. Dilip Kumar Day
+Communications in the by "Computer Society of India 2023
+s
+IoT age (CSI), Kolkata Chapter
+Advancement of artificial 5
+Mr. Vivek Ajay Kumar Garg Engineering 19 - 23 June
+41 intelligence in cyber Day
+Kumar Pandey College, Ghaziabad 2023.
+security s
+"I.T.S Engineering College,
+14
+Dr. Shruti “Entrepreneurship Greater Noida" and sponsored by 19 June - 2nd
+42 Day
+Bhardwaj Development” the Department of Science & July 2023
+s
+Technology, Govt. of India
+Recent Advances in
+5
+Computer Science and 26 June - 1 July
+43 Mr. Dilip Kumar Sharda University Day
+Allied Domains 2023
+s
+(RACSAD-2023)
+Recent Advances in
+6
+Ms. Jyoti Computer Science and 26 June-01 July
+44 Sharda University Day
+Kesarwani Allied Domains 2023
+s
+(RACSAD-2023)
+Ms. Pallavi Department of Mathematics & 1 Thursday, July
+45 Application of MATLAB
+Shukla Statistics Day 13, 2023
+Recent
+Advanced,Innovavation
+5
+Mr. Sandeep Future Trends in Emerging 17 - 21 July
+46 Amity University Day
+Mukherji Technologies & Their 2023
+s
+Impact on Higher
+Education
+
+--- Page 15 ---
+Student centric and Providence College for Women,
+5
+Mr. Sanjay interactive teaching PG & Resaerch Department of 17 - 21 July
+47 Day
+Kumar Pandey strategies using Computer Science and 2023
+s
+technological tools Application
+Student centric and Providence College for Women,
+5
+interactive teaching PG & Resaerch Department of 17 - 21 July
+48 Dr. Chetan Vyas Day
+strategies using Computer Science and 2023
+s
+technological tools Application
+Student centric and Providence College for Women,
+5
+Mr. Anshu interactive teaching PG & Resaerch Department of 17 - 21 July
+49 Day
+Tiwari strategies using Computer Science and 2023
+s
+technological tools Application
+Student centric and Providence College for Women,
+5
+Dr. Vijay Kumar interactive teaching PG & Resaerch Department of 17 - 21 July
+50 Day
+Dwivedi strategies using Computer Science and 2023
+s
+technological tools Application
+Student centric and Providence College for Women,
+5
+Mr. Shyam interactive teaching PG & Resaerch Department of 17 - 21 July
+51 Day
+Bahadur Verma strategies using Computer Science and 2023
+s
+technological tools Application
+Student centric and Providence College for Women,
+5
+Mr. Saurabh interactive teaching PG & Resaerch Department of 17 - 21 July
+52 Day
+Singh Tomar strategies using Computer Science and 2023
+s
+technological tools Application
+Student centric and Providence College for Women,
+5
+interactive teaching PG & Resaerch Department of 17 - 21 July
+53 Mr. Zia Akbar Day
+strategies using Computer Science and 2023
+s
+technological tools Application
+
+--- Page 16 ---
+Student centric and Providence College for Women,
+5
+interactive teaching PG & Resaerch Department of 17 - 21 July
+54 Dr. Jai Shankar Day
+strategies using Computer Science and 2023
+s
+technological tools Application
+Student centric and Providence College for Women,
+5
+Dr. Shruti interactive teaching PG & Resaerch Department of 17 - 21 July
+55 Day
+Bhardwaj strategies using Computer Science and 2023
+s
+technological tools Application
+SNJB's Shri Hiralal 2
+Mr. Dharmendra Python Programming & its 18 - 19 July
+56 Hastimal(Jain Brothers, Jalgaon), Day
+Kumar Application 2023
+Polytecnic, Chandwad s
+Mr. SNJB's Shri Hiralal 2
+Python Programming & its 18 - 19 July
+57 Bireshwardass Hastimal(Jain Brothers, Jalgaon), Day
+Application 2023
+Muzumdar Polytecnic, Chandwad s
+SNJB's Shri Hiralal 2
+Python Programming & its 18 - 19 July
+58 Mr. Sunil Khare Hastimal(Jain Brothers, Jalgaon), Day
+Application 2023
+Polytecnic, Chandwad s
+SNJB's Shri Hiralal 2
+Mr. Shivendra Python Programming & its 18 - 19 July
+59 Hastimal(Jain Brothers, Jalgaon), Day
+Singh Application 2023
+Polytecnic, Chandwad s
+SNJB's Shri Hiralal 2
+Mr. Amit Kumar Python Programming & its 18 - 19 July
+60 Hastimal(Jain Brothers, Jalgaon), Day
+Roy Application 2023
+Polytecnic, Chandwad s
+SNJB's Shri Hiralal 2
+Python Programming & its 18 - 19 July
+61 Mr. Prasant Soni Hastimal(Jain Brothers, Jalgaon), Day
+Application 2023
+Polytecnic, Chandwad s
+
+--- Page 17 ---
+SNJB's Shri Hiralal 2
+Ms. Monika Python Programming & its 18 - 19 July
+62 Hastimal(Jain Brothers, Jalgaon), Day
+Dubey Application 2023
+Polytecnic, Chandwad s
+SNJB's Shri Hiralal 2
+Mr. Manoj Python Programming & its 18 - 19 July
+63 Hastimal(Jain Brothers, Jalgaon), Day
+Kumar Pal Application 2023
+Polytecnic, Chandwad s
+SNJB's Shri Hiralal 2
+Python Programming & its 18 - 19 July
+64 Dr.Pooja Sharma Hastimal(Jain Brothers, Jalgaon), Day
+Application 2023
+Polytecnic, Chandwad s
+SNJB's Shri Hiralal 2
+Python Programming & its 18 - 19 July
+65 Mr. Rajeev Dixit Hastimal(Jain Brothers, Jalgaon), Day
+Application 2023
+Polytecnic, Chandwad s
+SNJB's Shri Hiralal 2
+Mr. Paras Nath Python Programming & its 18 - 19 July
+66 Hastimal(Jain Brothers, Jalgaon), Day
+Singh Application 2023
+Polytecnic, Chandwad s
+SNJB's Shri Hiralal 2
+Mr. Anjaneya Python Programming & its 18 - 19 July
+67 Hastimal(Jain Brothers, Jalgaon), Day
+Awasthi Application 2023
+Polytecnic, Chandwad s
+SNJB's Shri Hiralal 2
+Mr. Ayush Python Programming & its 18 - 19 July
+68 Hastimal(Jain Brothers, Jalgaon), Day
+Shukla Application 2023
+Polytecnic, Chandwad s
+SNJB's Shri Hiralal 2
+Mr. Brijesh Python Programming & its 18 - 19 July
+69 Hastimal(Jain Brothers, Jalgaon), Day
+Kumar Singh Application 2023
+Polytecnic, Chandwad s
+SNJB's Shri Hiralal 2
+Mr. Dhananjay Python Programming & its 18 - 19 July
+70 Hastimal(Jain Brothers, Jalgaon), Day
+Kumar Singh Application 2023
+Polytecnic, Chandwad s
+
+--- Page 18 ---
+SNJB's Shri Hiralal 2
+Ms. Vibha Python Programming & its 18 - 19 July
+71 Hastimal(Jain Brothers, Jalgaon), Day
+Srivastava Application 2023
+Polytecnic, Chandwad s
+SNJB's Shri Hiralal 2
+Mr. Taukeef Python Programming & its 18 - 19 July
+72 Hastimal(Jain Brothers, Jalgaon), Day
+Ahmad Application 2023
+Polytecnic, Chandwad s
+
+--- Page 19 ---
+UNITED COLLEGE OF ENGINEERING & RESEARCH, NAINI RAYAGRAJ
+Deartment of Computer Science and Engineering
+Faculty Development Program
+SESSION: 2021-2022
+Sr. Faculty
+No Name Topic Organized by Days Date
+Fairness & Trust in Machine 20 - 24
+1 Mr. Ranjee Dixit Learning and Feature United University, Prayagraj 5 Days December
+Engineering (FTMLFE’21) 2021
+Fairness & Trust in Machine 20 - 24
+Mr. Sanjay
+2 Learning and Feature United University, Prayagraj 5 Days December
+Goswami
+Engineering (FTMLFE’21) 2021
+Fairness & Trust in Machine 20 - 24
+3 Mr. Vinay Tiwari Learning and Feature United University, Prayagraj 5 Days December
+Engineering (FTMLFE’21) 2021
+Fairness & Trust in Machine 20 - 24
+4 Mr. Dilip Kumar Learning and Feature United University, Prayagraj 5 Days December
+Engineering (FTMLFE’21) 2021
+Fairness & Trust in Machine 20 - 24
+Mrs. Kshama
+5 Learning and Feature United University, Prayagraj 5 Days December
+Tiwari
+Engineering (FTMLFE’21) 2021
+Fairness & Trust in Machine 20 - 24
+MS. VIBHA
+6 Learning and Feature United University, Prayagraj 5 Days December
+SRIVASTAVA
+Engineering (FTMLFE’21) 2021
+Fairness & Trust in Machine 20 - 24
+7 Mr. Man Singh United University, Prayagraj 5 Days
+Learning and Feature December
+
+--- Page 20 ---
+Engineering (FTMLFE’21) 2021
+Fairness & Trust in Machine 20 - 24
+MR. RAMJEE
+8 Learning and Feature United University, Prayagraj 5 Days December
+DIXIT
+Engineering (FTMLFE’21) 2021
+Fairness & Trust in Machine 20 - 24
+MS. MONIKA
+9 Learning and Feature United University, Prayagraj 5 Days December
+DUBEY
+Engineering (FTMLFE’21) 2021
+Fairness & Trust in Machine 20 - 24
+Ms. Jyoti
+10 Learning and Feature United University, Prayagraj 5 Days December
+Kesarwani
+Engineering (FTMLFE’21) 2021
+07 -11
+Mr. Vivek Kumar Advance Computing
+11 CSE, MNNIT, Allahabad 5 Days February
+Pandey Technologies
+2022
+Artificial Intelligence for IoT Dr B R Ambedkar National
+Ms. Jyoti 28 Feb - 4
+12 Services in Cloud: Techniques Institute of Technology, 5 Days
+Kesarwani March, 2022.
+& Applications Jalandhar
+Artificial Intelligence for IoT Dr B R Ambedkar National
+Dr. Vijay Kumar 28 Feb - 4
+13 Services in Cloud: Techniques Institute of Technology, 5 Days
+Dwevedi March, 2022.
+& Applications Jalandhar
+Artificial Intelligence for IoT Dr B R Ambedkar National
+Mr. Dharmendra 28 Feb - 4
+14 Services in Cloud: Techniques Institute of Technology, 5 Days
+Kumar March, 2022.
+& Applications Jalandhar
+Artificial Intelligence for IoT Dr B R Ambedkar National
+28 Feb - 4
+15 Dr. Shilpi Singh Services in Cloud: Techniques Institute of Technology, 5 Days
+March, 2022.
+& Applications Jalandhar
+
+--- Page 21 ---
+Artificial Intelligence for IoT Dr B R Ambedkar National
+Mr. Sanjay Kumar 28 Feb - 4
+16 Services in Cloud: Techniques Institute of Technology, 5 Days
+Pandey March, 2022.
+& Applications Jalandhar
+Artificial Intelligence for IoT Dr B R Ambedkar National
+Mr. Jeetesh 28 Feb - 4
+17 Services in Cloud: Techniques Institute of Technology, 5 Days
+Srivastava March, 2022.
+& Applications Jalandhar
+Artificial Intelligence for IoT Dr B R Ambedkar National
+Mr. Shivendra 28 Feb - 4
+18 Services in Cloud: Techniques Institute of Technology, 5 Days
+Singh March, 2022.
+& Applications Jalandhar
+Artificial Intelligence for IoT Dr B R Ambedkar National
+Mr. Ramesh 28 Feb - 4
+19 Services in Cloud: Techniques Institute of Technology, 5 Days
+Singh March, 2022.
+& Applications Jalandhar
+Artificial Intelligence for IoT Dr B R Ambedkar National
+Mr. Dhananjay 28 Feb - 4
+20 Services in Cloud: Techniques Institute of Technology, 5 Days
+Kumar Sharma March, 2022.
+& Applications Jalandhar
+Meerut Institute of
+Quantum Computing: 28 Feb- 05
+21 DR. Pooja Sharma Engineering & Technology, 6 Days
+Challenges and Opportunties March 2022
+Meerut, Uttar Pradesh
+Meerut Institute of
+Quantum Computing: 28 Feb- 05
+22 Mr. Manish Gupta Engineering & Technology, 6 Days
+Challenges and Opportunties March 2022
+Meerut, Uttar Pradesh
+Meerut Institute of
+MRS. SUMAN Quantum Computing: 28 Feb- 05
+23 Engineering & Technology, 6 Days
+LATA JOSHI Challenges and Opportunties March 2022
+Meerut, Uttar Pradesh
+Meerut Institute of
+Mr. Ashish Quantum Computing: 28 Feb- 05
+24 Engineering & Technology, 6 Days
+Dwivedi Challenges and Opportunties March 2022
+Meerut, Uttar Pradesh
+
+--- Page 22 ---
+Meerut Institute of
+Mr. Abhishek Quantum Computing: 28 Feb- 05
+25 Engineering & Technology, 6 Days
+Kesarwani Challenges and Opportunties March 2022
+Meerut, Uttar Pradesh
+Ms. Jyoti Data Sciences and Its National Institute of 10 7 -16 March
+26
+Kesarwani applications Warangal Days 2022
+Blockchain assisted Federated Dr B R Ambedkar National
+Ms. Jyoti 8 -12 April,
+27 Machine Learning for Securing Institute of Technology, 5 Days
+Kesarwani 2022.
+Big Data Analytics and IoT Jalandhar
+Blockchain assisted Federated Dr B R Ambedkar National
+Dr. Manoj Kumar 8 -12 April,
+28 Machine Learning for Securing Institute of Technology, 5 Days
+Pal 2022.
+Big Data Analytics and IoT Jalandhar
+Blockchain assisted Federated Dr B R Ambedkar National
+8 -12 April,
+29 Dr. Jai Shankar Machine Learning for Securing Institute of Technology, 5 Days
+2022.
+Big Data Analytics and IoT Jalandhar
+Blockchain assisted Federated Dr B R Ambedkar National
+8 -12 April,
+30 Mr. Prasant Soni Machine Learning for Securing Institute of Technology, 5 Days
+2022.
+Big Data Analytics and IoT Jalandhar
+Blockchain assisted Federated Dr B R Ambedkar National
+8 -12 April,
+31 Mr. Zia Akbar Machine Learning for Securing Institute of Technology, 5 Days
+2022.
+Big Data Analytics and IoT Jalandhar
+Blockchain assisted Federated Dr B R Ambedkar National
+8 -12 April,
+32 Mr. Anshu Tiwari Machine Learning for Securing Institute of Technology, 5 Days
+2022.
+Big Data Analytics and IoT Jalandhar
+Teaching Methodology for
+Mr. Sunil Kumar Comuter Science & 5-11 April
+33 Contemorary Engineering 7 Days
+Khare Endinnering, UIT , Naini 2022
+Education
+
+--- Page 23 ---
+Teaching Methodology for
+Comuter Science & 5-11 April
+34 Dr. Jai Shankar Contemorary Engineering 7 Days
+Endinnering, UIT , Naini 2022
+Education
+Teaching Methodology for
+Mr. Paras Nath Comuter Science & 5-11 April
+35 Contemorary Engineering 7 Days
+Singh Endinnering, UIT , Naini 2022
+Education
+Teaching Methodology for
+Dr. Bireshwardass Comuter Science & 5-11 April
+36 Contemorary Engineering 7 Days
+Mazumdar Endinnering, UIT , Naini 2022
+Education
+Teaching Methodology for
+Mr. Shyam Comuter Science & 5-11 April
+37 Contemorary Engineering 7 Days
+Bahadur Verma Endinnering, UIT , Naini 2022
+Education
+Teaching Methodology for
+Mrs. Pallavi Comuter Science & 5-11 April
+38 Contemorary Engineering 7 Days
+Shukla Endinnering, UIT , Naini 2022
+Education
+Teaching Methodology for
+Comuter Science & 5-11 April
+39 Dr. Chetan Vyas Contemorary Engineering 7 Days
+Endinnering, UIT , Naini 2022
+Education
+Teaching Methodology for
+Dr. Manoj Kumar Comuter Science & 5-11 April
+40 Contemorary Engineering 7 Days
+Pal Endinnering, UIT , Naini 2022
+Education
+Teaching Methodology for
+Mr. Anjaneya Comuter Science & 5-11 April
+41 Contemorary Engineering 7 Days
+Awasthi Endinnering, UIT , Naini 2022
+Education
+Teaching Methodology for
+Comuter Science & 5-11 April
+42 Mr. Amit Roy Contemorary Engineering 7 Days
+Endinnering, UIT , Naini 2022
+Education
+
+--- Page 24 ---
+Teaching Methodology for
+Mr. Sanjay Kumar Comuter Science & 5-11 April
+43 Contemorary Engineering 7 Days
+Pandey Endinnering, UIT , Naini 2022
+Education
+Ms. Jyoti Recent Advances in Computer 26 June -1
+44 Sharda University 5 Days
+Kesarwani Science and Allied Domains July, 2022
+
+--- Page 25 ---
+UNITED COLLEGE OF ENGINEERING & RESEARCH, NAINI RAYAGRAJ
+Deartment of Computer Science and Engineering
+Faculty Development Program
+SESSION: 2020-2021
+Sr. Faculty
+No Name Topic Organized by Days Date
+Ms. Pallavi Unraveling National
+1 United University, Prayagraj 1 Days 25-Aug-20
+Shukla Education Policy-2020
+Ms. Pallavi Preparing NEP Aligned 07-10 October
+2 Ourja Energizing Lives 4 Days
+Shukla Teachers 2020
+Preparing NEP Aligned 07-10 October
+3 Dr. Chetan Vyas Ourja Energizing Lives 4 Days
+Teachers 2020
+Preparing NEP Aligned 07-10 October
+4 Dr. Jaishankar Ourja Energizing Lives 4 Days
+Teachers 2020
+Dr.
+Preparing NEP Aligned 07-10 October
+5 Bireshwardass Ourja Energizing Lives 4 Days
+Teachers 2020
+Mazumdar
+Mr. Sanjay Preparing NEP Aligned 07-10 October
+6 Ourja Energizing Lives 4 Days
+Kumar Pandey Teachers 2020
+Mr. Amit Kumar Preparing NEP Aligned 07-10 October
+7 Ourja Energizing Lives 4 Days
+Roy Teachers 2020
+
+--- Page 26 ---
+Mr. Abhishek Preparing NEP Aligned 07-10 October
+8 Ourja Energizing Lives 4 Days
+Kesharwani Teachers 2020
+Mr. Vivek Preparing NEP Aligned 07-10 October
+9 Ourja Energizing Lives 4 Days
+Pandey Teachers 2020
+Mr. Paras Nath Preparing NEP Aligned 07-10 October
+10 Ourja Energizing Lives 4 Days
+Singh Teachers 2020
+Preparing NEP Aligned 07-10 October
+11 Mr. Rajeev Dixit Ourja Energizing Lives 4 Days
+Teachers 2020
+Preparing NEP Aligned 07-10 October
+12 Mr. Anil Singh Ourja Energizing Lives 4 Days
+Teachers 2020
+Mr. Anjaneya Preparing NEP Aligned 07-10 October
+13 Ourja Energizing Lives 4 Days
+Awasthi Teachers 2020
+Preparing NEP Aligned 07-10 October
+14 Mr. Zia Akbar Ourja Energizing Lives 4 Days
+Teachers 2020
+Higher Education
+Mr. Prashant Mastersoft ERP Solutions Pvt.
+15 Conclave on NBA & 1 Days 9-Jan-21
+Soni Ltd.
+ABET
+Mr. Prashant 3rd May - 8 May
+16 Cyber Security E&ICT Academy, IIIT Kanpur 6 Days
+Soni 2021
+
+--- Page 27 ---
+Mr. Prashant 10 May - 15
+17 Cloud Computing E&ICT Academy, IIIT Kanpur 6 Days
+Soni May 2021
+Mr. Prashant Advanced Excel with 11 May - 16
+18 E&ICT Academy, IIIT Kanpur 6 Days
+Soni Data Visualization May 2021
+Ms. Pallavi Rabindranath Tagore
+19 SDG 9:- Ind 1 Days 5-Jun-21
+Shukla university, Bhopal
+Mr. Vivek Kumar 19 - 20 July
+20 Research Orientation UIT 2 Days
+Pandey 2021
+Mr. Abhishek 19 - 20 July
+21 Research Orientation UIT 2 Days
+Kesharwani 2021
+Ms. Pallavi 19 - 20 July
+22 Research Orientation UIT 2 Days
+Shukla 2021
+19 - 20 July
+23 Mr. Zia Akbar Research Orientation UIT 2 Days
+2021
+Mr. Anjaneya 19 - 20 July
+24 Research Orientation UIT 2 Days
+Awasthi 2021
+19 - 20 July
+25 Mr. Anil Singh Research Orientation UIT 2 Days
+2021
+
+--- Page 28 ---
+Mr. Sunil Kumar 19 - 20 July
+26 Research Orientation UIT 2 Days
+Khare 2021
+19 - 20 July
+27 Mr. Rajeev Dixit Research Orientation UIT 2 Days
+2021
+Mr. Sanjay 19 - 20 July
+28 Research Orientation UIT 2 Days
+Kumar Pandey 2021
+Mr. Manoj 19 - 20 July
+29 Research Orientation UIT 2 Days
+Kumar Pal 2021
+Mr. Paras Nath 19 - 20 July
+30 Research Orientation UIT 2 Days
+Singh 2021
+Mr. Shyam 19 - 20 July
+31 Research Orientation UIT 2 Days
+Bhadur Verma 2021

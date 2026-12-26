@@ -1,0 +1,177 @@
+Source URL: https://www.united.ac.in/ucer/download/2024/ICT.pdf
+==================================================
+
+--- Page 1 ---
+Subject wise Video Lecture prepared by the faculty members of
+United College of Engineering & research
+SR. NO SUBJECT/TOPIC PREPARED BY VIDEO LINK
+1 C LANGUAGE
+1.1 Loop Introduction MR. https://www.youtube.com/watch?v=0-
+DHANANJAY mmllm9dyu&t=13s
+1.2 Loop With Examples SHARMA https://www.youtube.com/watch?v=zjXvdUl
+Soj8
+1.3 Introduction of Array. https://www.youtube.com/watch?v=lNp8-
+smKmAI&t=79s
+1.4 Linear Search https://www.youtube.com/watch?v=DvXyL
+LsAr1A
+1.5 Selection Sort https://www.youtube.com/watch?v=33dE4q
+gvlTU
+1.6 Double Dimensional Array https://www.youtube.com/watch?v=Yitq_t3
+Wg6A&t=
+79s
+1.7 String Part-1 https://www.youtube.com/watch?v=unzHOL
+BSA-
+g&t=133s
+2 AUTOMTA(PDA)
+2.1 PUSHDOWN AUTOMTA(PDA) MR. https://www.youtube.com/watch?v=yqnRMzj_8
+LECTURE-2 DHARMEND Uw
+2.2 PUSHDOWN AUTOMTA(PDA) RA KUMMAR https://www.youtube.com/watch?v=W4b-
+LECTURE-3 0K3KIsg
+2.3 PUSHDOWN AUTOMTA(PDA) https://www.youtube.com/watch?v=l1_-PyotIk0
+LECTURE-4
+2.4 PUSHDOWN AUTOMTA(PDA) https://www.youtube.com/watch?v=XULrkwfB
+LECTURE-5 wq8
+2.5 PUSHDOWN AUTOMTA(PDA) https://www.youtube.com/watch?v=woY9RBfP
+LECTURE-6 8sc
+2.6 TURING MACHINE(TM) https://www.youtube.com/watch?v=x_dLBRUh
+LECTURE-1 6tQ
+2.7 TURING MACHINE(TM) https://www.youtube.com/watch?v=vUj-
+LECTURE-4 M7AZa74
+2.8 TURING MACHINE(TM) https://www.youtube.com/watch?v=K7J1Tdjb1
+LECTURE-5 Gs
+2.9 TURING MACHINE(TM) https://www.youtube.com/watch?v=jmU-
+LECTURE-7 dXlC4ZI
+2.10 TURING MACHINE(TM) https://www.youtube.com/watch?v=WxJMimZQ
+LECTURE-8 4PM
+3 COMPUTER NETWORKS
+3.1 Sub netting Part 1 DR. CHETAN https://www.youtube.com/watch?v=etOYywlH-
+VYAS Mk
+3.2 Sub netting Part 2 https://www.youtube.com/watch?v=mlgLaRq01
+KI
+
+--- Page 2 ---
+3.3 Classless Addressing https://www.youtube.com/watch?v=LCa9HvwY
+UjY
+3.4 CIDR/Classless addressing part - 2 https://www.youtube.com/watch?v=gujKtlUOkL
+4
+3.5 CIDR/Classless addressing part - 3 https://www.youtube.com/watch?v=rAmAiS0JZ
+SM
+3.6 Introduction to IPV6 https://www.youtube.com/watch?v=BRQmeRm
+3e10
+3.7 Routing DVR and LSR https://www.youtube.com/watch?v=sLLgiZXgB
+Algorithms(Network) sk
+4 COMPUTER NETWORKS
+4.1 https://www.youtube.com/watch?v=tz9Xa1eWg
+Session Layer | Responsibility of
+18
+Session Layer
+4.2 https://www.youtube.com/watch?v=si4x5hdoDgQ
+Presentation Layer | OSI Reference
+Model
+4.3 https://www.youtube.com/watch?v=vrd827us1Y
+Transport Layer || Part-3 ||
+E
+Cryptography || RSA || CN
+5 Machine Learning
+5.1 Machine Learning: Clustering- MR. SANJAY https://www.youtube.com/watch?v=rqzEcbRHa
+1Intro GOSWAMI LE
+5.2 Machine Learning: Clustering-2 https://www.youtube.com/watch?v=RZOWZLq
+partitioning based,k-mean RRIc
+5.3 Machine Learning: Clustering-3 K- https://www.youtube.com/watch?v=d8dzo6nRh
+mean algo Rk
+5.4 Machine Learning: Clustering-4 K- https://www.youtube.com/watch?v=DHMCCOx
+Medoids by Sanjay Goswami 80UI
+5.5 Machine Learning: Clustering-6 https://www.youtube.com/watch?v=-
+BIRCH ALGORITHM by Sanjay _vUq9H5I1Q
+Goswami
+6 WEB TECH
+6.1 JavaScript Introduction || How to MR. https://www.youtube.com/watch?v=6KLyA8zpu
+start JavaScript Programming ABHISHEK mI
+6.2 JavaScript String Tutorial || KESARWANI https://www.youtube.com/watch?v=2sEXkntIM
+JavaScript String Methods with CY
+Examples
+6.3 JavaScript || How To find the https://www.youtube.com/watch?v=JvFCdqsJ8D
+Password Strength is Good or not 0
+using JavaScript Event
+6.4 JavaScript || How to Validate Email https://www.youtube.com/watch?v=NH-
+Id using Basic JavaScript DKZhKsVg
+6.5 JDBC Tutorial || JDBC Program in https://www.youtube.com/watch?v=D2sSoigUF
+NetBeans to Fetch data from CA
+MySQL using type 4 driver
+6.6 JSP Directives || Page Directive || https://www.youtube.com/watch?v=2PPnRjWvI
+Include Directives || Taglib 54
+Directives
+
+--- Page 3 ---
+JDBC Tutorial || How to Save Data https://www.youtube.com/watch?v=CJHsgSFzp
+6.7 in Database using NetBeans IDE in fo
+MySql
+6.8 JSP Project Development || How to https://www.youtube.com/watch?v=zjWp6gJWr
+Create Registration Page in JSP || T4
+How to save data in JSP
+6.9 DBC Tutorial || How to Update Table https://www.youtube.com/watch?v=oZjCYjzRl
+data using JDBC || Update U8
+Table Data in NetBeans and
+MySQL
+6.10 Servlet Tutorial || What is Servlet || https://www.youtube.com/watch?v=HAAerqH
+Servlet Architecture || Servlet M3E8
+Packages
+6.11 Servlet Tutorial || Generic Servlet || https://www.youtube.com/watch?v=YZKg_OB-
+Servlet Life Cycle Methods ef0
+7 Wed Designing eature=youtu.be
+7.1 Web Hosting Lecture 1 https://www.youtube.com/watch?v=a27RjopXKfk
+&fea
+Mr. Prashant Soni
+ture=youtu.be
+7.2 C-panel Lecture 1 https://www.youtube.com/watch?v=c0lqy2OEjhI
+&feat
+ure=youtu.be
+7.3 Search Engine Optimization https://www.youtube.com/watch?v=EZ-
+TFRGo3O8&feature=youtu.be
+8 COMPILER DESIGN
+8.1 Compiler Design Unit II MR. ANIL https://www.youtube.com/watch?v=FLNqEIu
+SINGH o7Kw
+8.2 Compiler Design Unit II Lecture 4 https://www.youtube.com/watch?v=YfGJMv
+WO1i4
+8.3 Lecture 5 on LR Parsers https://www.youtube.com/watch?v=Ii4in-
+6dbCQ
+
+--- Page 4 ---
+Some other video lecture by other Department faculty
+members that to be considered by Students
+S SUBJECT/TOPIC PREPARED BY VIDEO LINK
+R.
+N
+O
+1 ENGINEERING CHEMISTRY
+1.1 FUELS DR. DIVYA https://www.youtube.com/watch?v=JYTK1W9l
+BARTARIYA pFg&featu
+re=youtu.be
+1.2 CORROSION https://www.youtube.com/watch?v=4cNUC6zy
+lZw
+2 PROFESSIONAL ENGLISH
+2.1 PARALANGUAGE DR. SHWETA https://www.youtube.com/watch?v=qmj1sm2ds
+SINGH le
+2.2 CLICHÃ©AND https://www.youtube.com/watch?v=apq9eo3uld
+REDUNDANCIES w
+2.3 COMMUNICATION AT https://www.youtube.com/watch?v=cfto-d-h0vc
+WORKPLACE
+3 ENGINEERING MATHEMATICS
+3.1 COMPLEX INTEGRATION (LEC DR. https://www.youtube.com/watch?v=e4nhtq4pc0
+1.B : EXAMPLE) ABHISHEK u
+3.2 COMPLEX INTEGRATION SINGH https://www.youtube.com/watch?v=D7JMp_18
+(LECTURE-1 : LINE INTEGRAL) icQ&featur
+e=youtu.be
+
+--- Page 5 ---
+Some other video lectures by UGI faculties included by
+APJ Abdul Kalam Technical University Digital
+Education Lucknow
+SR. SUBJECT/TOPIC PREPARED BY VIDEO LINK
+NO
+1 Noun: Countable & MR. JOHN https://www.youtube.com/watch?v=UCRT6-
+Uncountable | AKTU HAIDER RIZVI S5EIk
+Digital Education
+2 Chemical Bonding DR. DIVYA https://www.youtube.com/watch?v=bkgqnBYCljY
+Part-4 | AKTU Digital BARTARIA
+Education

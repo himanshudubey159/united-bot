@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>United bot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #0d0d0e;
+      color: #e3e3e3;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* Ambient Background Blur Effect (Glassmorphism blobs) */
+    .bg-blobs {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: -1;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .blob {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(90px);
+      opacity: 0.35;
+      animation: float 12s infinite alternate ease-in-out;
+    }
+
+    .blob-1 {
+      width: 400px;
+      height: 400px;
+      background: #4285f4;
+      top: -100px;
+      left: -100px;
+    }
+
+    .blob-2 {
+      width: 500px;
+      height: 500px;
+      background: #9b51e0;
+      bottom: -150px;
+      right: -100px;
+      animation-delay: -6s;
+    }
+
+    @keyframes float {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(60px, 40px) scale(1.1); }
+    }
+
+    /* Top Header */
+    header {
+      width: 100%;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(13, 13, 14, 0.6);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      z-index: 10;
+    }
+
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 600;
+      background: linear-gradient(135deg, #a8c7fa, #d0bcff, #f2b8b5);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: -0.5px;
+    }
+
+    /* Chat Container */
+    #chat-container {
+      width: 100%;
+      max-width: 760px;
+      flex: 1;
+      overflow-y: auto;
+      padding: 30px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      scroll-behavior: smooth;
+      z-index: 5;
+    }
+
+    #chat-container::-webkit-scrollbar {
+      display: none;
+    }
+    #chat-container {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Welcome Empty State */
+    .welcome-state {
+      margin: auto;
+      text-align: center;
+      color: #8e918f;
+      animation: fadeIn 0.8s ease-out;
+    }
+
+    .welcome-state h1 {
+      font-size: 3rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      background: linear-gradient(90deg, #a8c7fa, #d0bcff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: -1px;
+    }
+
+    /* Message Styling */
+    .message {
+      display: flex;
+      flex-direction: column;
+      max-width: 100%;
+      line-height: 1.6;
+      font-size: 1.05rem;
+      animation: slideUp 0.3s ease-out forwards;
+      opacity: 0;
+      transform: translateY(10px);
+    }
+
+    @keyframes slideUp {
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .message.user {
+      align-self: flex-end;
+      background: rgba(40, 42, 44, 0.7);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 14px 20px;
+      border-radius: 24px 24px 6px 24px;
+      color: #e3e3e3;
+      max-width: 80%;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+
+    .message.assistant {
+      align-self: flex-start;
+      color: #e3e3e3;
+      width: 100%;
+      padding: 4px 0;
+    }
+
+    .message.assistant .sender {
+      font-size: 0.85rem;
+      font-weight: 600;
+      background: linear-gradient(135deg, #a8c7fa, #d0bcff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 8px;
+      display: inline-block;
+    }
+
+    .message-content {
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
+    /* Dynamic Loading Animation */
+    .loading-text {
+      font-style: italic;
+      color: #a8c7fa;
+      animation: pulse 1.5s infinite ease-in-out;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 0.5; }
+      50% { opacity: 1; }
+    }
+
+    /* Input Dock */
+    .input-wrapper {
+      width: 100%;
+      max-width: 760px;
+      padding: 0 20px 30px 20px;
+      z-index: 10;
+    }
+
+    .input-box {
+      background: rgba(30, 31, 32, 0.45);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 32px;
+      padding: 14px 16px 14px 24px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      transition: border-color 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    }
+
+    .input-box:focus-within {
+      border-color: rgba(168, 199, 250, 0.4);
+      background: rgba(40, 42, 44, 0.6);
+      box-shadow: 0 8px 32px rgba(168, 199, 250, 0.1);
+    }
+
+    textarea {
+      flex: 1;
+      background: transparent;
+      border: none;
+      outline: none;
+      color: #e3e3e3;
+      font-family: inherit;
+      font-size: 1.05rem;
+      resize: none;
+      max-height: 150px;
+      height: 26px;
+      line-height: 1.5;
+    }
+
+    textarea::placeholder {
+      color: #8e918f;
+    }
+
+    button {
+      background: #a8c7fa;
+      border: none;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: opacity 0.2s ease, transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+      flex-shrink: 0;
+    }
+
+    button:disabled {
+      background: rgba(255, 255, 255, 0.1);
+      cursor: not-allowed;
+      opacity: 0.6;
+    }
+
+    button:not(:disabled):hover {
+      transform: scale(1.08);
+      background: #b6d0fd;
+    }
+
+    button svg {
+      fill: #040e15;
+      width: 20px;
+      height: 20px;
+      margin-left: 2px; /* slight visual center offset for the send arrow */
+    }
+    button:disabled svg {
+      fill: #8e918f;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background Ambient Lights -->
+  <div class="bg-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+  </div>
+
+  <header>
+    <div class="brand">United bot</div>
+  </header>
+
+  <main id="chat-container">
+    <div class="welcome-state" id="welcome">
+      <h1>Hello</h1>
+      <p>How can United bot assist you today?</p>
+    </div>
+  </main>
+
+  <div class="input-wrapper">
+    <div class="input-box">
+      <textarea id="prompt-input" placeholder="Inquire about college insights..." rows="1"></textarea>
+      <button id="send-btn" disabled>
+        <svg viewBox="0 0 24 24">
+          <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <script>
+    const chatContainer = document.getElementById('chat-container');
+    const promptInput = document.getElementById('prompt-input');
+    const sendBtn = document.getElementById('send-btn');
+    const welcomeState = document.getElementById('welcome');
+
+    // Sophisticated dynamic loading phrases
+    const sophisticatedPhrases = [
+      "Contemplating the archives...",
+      "Synthesizing institutional data...",
+      "Perusing the college database...",
+      "Analyzing queried parameters...",
+      "Retrieving collegiate records...",
+      "Consulting the knowledge base...",
+      "Cross-referencing United indices...",
+      "Deciphering contextual fragments...",
+      "Evaluating academic repositories..."
+    ];
+
+    function getRandomPhrase() {
+      return sophisticatedPhrases[Math.floor(Math.random() * sophisticatedPhrases.length)];
+    }
+
+    // Auto-resize textarea
+    promptInput.addEventListener('input', () => {
+      promptInput.style.height = 'auto';
+      promptInput.style.height = Math.min(promptInput.scrollHeight, 150) + 'px';
+      sendBtn.disabled = promptInput.value.trim() === '';
+    });
+
+    // Enter key submits (Shift+Enter for newline)
+    promptInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' && !e.shiftKey) {
+        e.preventDefault();
+        if (promptInput.value.trim()) sendMessage();
+      }
+    });
+
+    sendBtn.addEventListener('click', sendMessage);
+
+    async function sendMessage() {
+      const text = promptInput.value.trim();
+      if (!text) return;
+
+      // Remove welcome message on first prompt
+      if (welcomeState) welcomeState.remove();
+
+      // Render User Message
+      appendMessage('user', text);
+
+      // Reset input UI
+      promptInput.value = '';
+      promptInput.style.height = '26px';
+      sendBtn.disabled = true;
+
+      // Generate dynamic loading phrase
+      const loadingPhrase = getRandomPhrase();
+      
+      // Create Assistant Loading Placeholder
+      const assistantMessageEl = appendMessage('assistant', `<span class="loading-text">${loadingPhrase}</span>`, true);
+      const contentEl = assistantMessageEl.querySelector('.message-content');
+
+      try {
+        // Send request to Flask RAG Backend (server.py)
+        const response = await fetch('http://localhost:5000/api/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ query: text })
+        });
+
+        if (!response.ok) {
+          throw new Error(`Server returned status: ${response.status}`);
+        }
+
+        const data = await response.json();
+
+        // Remove loading state and set actual response
+        if (data.error) {
+          contentEl.innerHTML = `Error: ${data.error}`;
+          contentEl.style.color = '#f2b8b5';
+        } else {
+          contentEl.innerHTML = formatText(data.response);
+          contentEl.style.color = '#e3e3e3';
+        }
+
+      } catch (err) {
+        contentEl.innerHTML = 'Unable to establish a connection with the United bot server. Ensure `python server.py` is operational.';
+        contentEl.style.color = '#f2b8b5';
+      }
+
+      chatContainer.scrollTop = chatContainer.scrollHeight;
+    }
+
+    // Simple text formatter to handle basic markdown (optional enhancement for readability)
+    function formatText(text) {
+      return text
+        .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>') // Bold
+        .replace(/\n/g, '<br>'); // Newlines
+    }
+
+    function appendMessage(role, htmlContent, isRawHtml = false) {
+      const msg = document.createElement('div');
+      msg.classList.add('message', role);
+
+      if (role === 'assistant') {
+        msg.innerHTML = `
+          <div class="sender">United bot</div>
+          <div class="message-content">${isRawHtml ? htmlContent : escapeHTML(htmlContent)}</div>
+        `;
+      } else {
+        msg.innerHTML = `<div class="message-content">${escapeHTML(htmlContent)}</div>`;
+      }
+
+      chatContainer.appendChild(msg);
+      chatContainer.scrollTop = chatContainer.scrollHeight;
+      return msg;
+    }
+
+    // Security helper to prevent XSS in user input
+    function escapeHTML(str) {
+      return str.replace(/[&<>'"]/g, 
+        tag => ({
+            '&': '&amp;',
+            '<': '&lt;',
+            '>': '&gt;',
+            "'": '&#39;',
+            '"': '&quot;'
+          }[tag] || tag)
+      );
+    }
+  </script>
+</body>
+</html>

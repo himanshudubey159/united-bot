@@ -1,0 +1,1008 @@
+Source URL: https://www.united.ac.in/ucer/btech-cs.php
+Page Title: United College of Engineering & Research, Prayagraj
+==================================================
+
+## Academics
+
+Computer Science and Engineering
+
+##### The Department Of Computer Science And Engineering
+
+The Department of Computer Science & Engineering and Information Technology is a lively and invigorating academic center for higher education, research, and innovation in key areas of computing. The vision of the department is to be a center of excellence that provides high-quality education to develop future leaders in all aspects of computing, including education and entrepreneurship, contributes practically relevant and cutting-edge research, and catalyzes IT entrepreneurship.
+The department attracts talented students and faculty from all over India. The main Endeavour of the department is to develop students’ technical competence as well as creative and critical thinking ability. The department provides the students with a platform to develop insight to face real-life challenges and to come out with innovative technical solutions. They are frequently evaluated with multiple assignments, hands-on exercises, mini projects, surprise tests and presentations as they progress through the different programs in the department. The department uses a diversified set of pedagogical approaches that includes interactive lectures and practical hands-on exercises, etc.
+The team has dedicated and well-qualified faculty members to facilitate a high standard of teaching & learning process. These faculty members are also involved in research work, attaining research publications in repute international conferences and journals.
+
+### Glism about CSE Departments !
+
+Explore our cutting-edge labs, innovative classrooms, and vibrant campus life from anywhere.
+
+#### ENGINEERING
+
+- Computer Science & Engineering
+- Electronics & Communication Engineering
+- Electrical Engineering
+- Mechanical Engineering
+- Civil Engineering
+
+#### Vision & Mission
+
+Nurturing Professionals for their “Career” and “Life” through Deep Knowledge in Computer Science, Research & Ethical Values.
+- M1 : To impart theoretical foundation and practical skills for the design & development of software systems and solution of engineering problems.
+- M2 : To prepare students for emerging trends in computer and related areas.
+- M3 : To cultivate entrepreneurial skills, leadership qualities, and ethical values among the students.
+- M4 : To develop research interest amongst faculty and students by providing the desired environment.
+
+#### PEOs
+
+- PEO1  : To design, analyze and synthesize information in the field of computer science relating to IT industrial applications and research.
+- PEO2  : To produce entrepreneurs and professionals by meeting-out future technological needs.
+- PEO3  : To nurture professional & ethical attitudes for addressing the needs of society.
+
+#### Program Outcomes(POs)
+
+- PO - 1. Engineering Knowledge : Apply the knowledge of mathematics, science, engineering fundamentals, and an engineering specialization to the solution of complex engineering problems.
+- PO - 2. Problem Analysis : Identify, formulate, review research literature, and analyse complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences and engineering sciences.
+- PO - 3. Design/Development of Solutions : Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for the public health and safety, and the cultural, societal, and environmental considerations.
+- PO - 4. Conduct Investigations of Complex Problems : Use research-based knowledge and research methods including design of experiments, analysis and interpretation of data, and synthesis of the information to provide valid conclusions for complex problems: That cannot be solved by straightforward application of knowledge, theories and techniques applicable to the engineering discipline as against problems given at the end of chapters in a typical text book that can be solved using simple engineering theories and techniques That may not have a unique solution. For example, a design problem can be solved in many ways and lead to multiple possible solutions That require consideration of appropriate constraints / requirements not explicitly given in the problem statement such as cost, power requirement, durability, product life, etc. Which need to be defined (modelled) within appropriate mathematical framework and. That often require use of modern computational concepts and tools, for example, in the design of an antenna or a DSP filter.
+That cannot be solved by straightforward application of knowledge, theories and techniques applicable to the engineering discipline as against problems given at the end of chapters in a typical text book that can be solved using simple engineering theories and techniques
+That may not have a unique solution. For example, a design problem can be solved in many ways and lead to multiple possible solutions
+That require consideration of appropriate constraints / requirements not explicitly given in the problem statement such as cost, power requirement, durability, product life, etc.
+Which need to be defined (modelled) within appropriate mathematical framework and.
+That often require use of modern computational concepts and tools, for example, in the design of an antenna or a DSP filter.
+- PO - 5. Modern Tool Usage : Create, select, and apply appropriate techniques, resources, and modern engineering and IT tools including prediction and modelling to complex engineering activities with an understanding of the limitations.
+- PO - 6. The Engineer and Society: Apply reasoning informed by the contextual knowledge to assess societal, health, safety, legal and cultural issues and the consequent responsibilities relevant to the professional engineering practice.
+- PO - 7. Environment and Sustainability: Understand the impact of the professional engineering solutions in societal and environmental contexts, and demonstrate the knowledge of, and need for sustainable development.
+- PO - 8. Ethics : Apply ethical principles and commit to professional ethics and responsibilities and norms of the engineering practice.
+- PO - 9. Individual and Team Work : Function effectively as an individual, and as a member or leader in diverse teams, and in multidisciplinary settings.
+- PO - 10. Communication : Communicate effectively on complex engineering activities with the engineering community and with society at large, such as, being able to comprehend and write effective reports and design documentation, make effective presentations, and give and receive clear instructions.
+- PO - 11. Project Management & Finance : Demonstrate knowledge and understanding of the engineering and management principles and apply these to one’s own work, as a member and leader in a team, to manage projects and in multidisciplinary environments.
+- PO - 12. Life-Long Learning : Recognize the need for, and have the preparation and ability to engage in independent and lifelong learning in the broadest context of technological change.
+
+#### Program Specific Outcomes (PSOs)
+
+- PSO - 1 : An Ability to apply their Skills in the field of Web Designing, Cloud Computing, Machine Learning, Artificial Intelligence, IOT and Data Analytics.
+- PSO - 2 : An Ability to Demonstrate Basic Knowledge of Database Systems, Software Engineering, Computer Hardware, Networking and Operating System.
+- PSO - 3 : An Ability to Design & Develop Programs, Algorithms and Projects using Efficient Data Structures.
+
+#### Head OF Deparment
+
+# Dr. Vijay Kumar Dwivedi
+
+# Designation : Associate Professor
+
+# Qualification : M. Tech and Ph.D
+
+# Working Experience : 22 Year
+
+# Areas of Specialization : Machine Learning, Data Mining, Big Data Analytics, Distributed Systems
+
+Welcome to the department of Computer Science and Engineering at United College of Engineering and Research. The department works with the objective of addressing critical challenges faced by the Industry, society and the academia. Perhaps even more important is our unceasing commitment to our students, helping them to learn, grow, develop, and achieve their goals in their pursuit to excel in their professional career.
+Today, we have our students serving all big giants of the software industry TCS, INFOSYS, Cognizant, Accenture, Wipro, IBM and list is very long, which is a priceless asset for our department.
+The Department of Computer Science & Engineering is committed to developing a strong academic foundation for our students. The department’s graduate programs continue to draw from a very strong application pool. The department was established in the year 1998 and since its inception the department has evolved to pioneering the state of Computer science and engineering education in Uttar Pradesh.
+The department faculty work with excellent team spirit in different technical teams which lead to key research publications  in these areas. The department strives to provide a conducive environment for the students to develop analytical and practical skills and apply them to real world problems.. To motivate the students the department organizes regular training in state of art software & hardware, arranges workshop, technical events, seminars & industrial visits. The faculty and staff members of our department sincerely believe that teaching is a noble profession even today and this profession is very important in molding the young minds to become the responsible citizens of the future. Hence, we always put our consistent efforts to provide a learning environment in which students of our department can enjoy the greatest possible opportunity for academic excellence, intellectual development, and personal growth.
+I am confident that the members of our department will never be complacent and always strive to attain more perfection in teaching-learning approach in order to equip our students to smoothly face the challenges posed by the software industry as well as by the reputed institutions like IITs, NITs, and IIMs during their higher studies.
+Best Wishes Dr. Vijay Kumar Dwivedi Head Computer Science and Engineering
+
+#### Faculty
+
+#### Syllabus
+
+CSE Syllabus - I st year | View
+CSE Syllabus - II nd year | View
+CSE Syllabus - III rd year | View
+CSE Syllabus - IV th year | View
+CSE Syllabus Non-Credits - 2 nd year | View
+CSE Syllabus Open Electives - 3 rd year | View
+CSE Syllabus Open Electives - 4 th year | View
+[PDF LINK] View -> download/2020-21-1st-year.pdf
+View
+[PDF LINK] View -> download/2020-21-2nd-year.pdf
+View
+[PDF LINK] View -> download/2020-21-3rd-year.pdf
+View
+[PDF LINK] View -> download/2020-21-4th-year.pdf
+View
+[PDF LINK] View -> download/B.Tech-Non-Credit-2nd-year.pdf
+View
+[PDF LINK] View -> download/B.Tech-Open-Electives-3rd-year.pdf
+View
+[PDF LINK] View -> download/B.Tech-Open-Electives-4th-year.pdf
+View
+
+#### Newsletter
+
+CS News Letter 2018-19 Even | View
+CS News Letter 2018-19 odd | View
+CS News Letter 2017-18 even | View
+CS News Letter 2017-18 odd | View
+CS News Letter 2016-17 even | View
+CS News Letter 2016-17 odd | View
+CS News Letter 2015-16 even | View
+View
+View
+View
+View
+View
+View
+View
+
+#### Academic Books
+
+#### Departmental Achievements
+
+Faculty members of the department have published many patents.
+The Department has UG program Computer Science & Engineering, which is accredited by NBA, a government agency under the control of AICTE.
+Good numbers of research articles(paper) have been published by students and faculty.
+Consultancy grant from government agency like DST.
+Students are participating and being recognized by various national and international organizations.
+More than 90% of students have been placed in reputed MNCs.
+Alumni are working for big giants of the software industry i.e. IBM, Oracle, Wipro, Infosys, TCS etc.
+With the guidance provided by the faculty members of department, the students are being selected and pursuing higher studies in IITs, IIMs and in reputed foreign Universities.
+
+#### Departmental Society
+
+#### Faculty Research Publication
+
+#### Industry Academia Interaction
+
+Industry Involvement In Program Design And Partial Delivery Of Any Regular Course For Students.
+The Board of Studies for Computer Science and Engineering comprises of people from renowned industries like IBM, TCS, NIC etc. This committee is mainly responsible for designing the syllabus for the branch.
+To attain the POs and PSOs that are slightly covered by the curriculum and content beyond syllabus, webinars and workshops are organized. Details of the same are given below:
+2018-19
+S.No | Gap | Action Taken | Date | Relevance to POs, PSOs
+1 | Communication    skill | Special classes    in Time Table for Verbal Ability | 1/8/2018 | PO-10
+2 | Technical    Communication | Technical    Communication | 18/08/2018 | PO-10
+3 | Web Development | Python with    Django Training | 1/9/2018 | PO-2 PO-3 PO-5    PO-6 PO-3 PO-9 PO-11 PSO-3
+4 | New Technology | Cloud Computing | 13/10/2018 | PO-2 PO-3 PO-5    PO-11 PSO-3
+5 | Security | Cyber Security    Session | 11/10/2018 | PO-2 PO-3 PO-5    PO-11 PSO-3
+6 | Big Data | Big Data    Analysis & Hadoop | 20/01/2019 | PO-2 PO-3 PO-5    PO-11 PSO-3
+7 | Coding Skill | Pseudo Coding    Session | 3/2/2019 | PO-4 PSO-2
+8 | Advance    Knowledge | Deep Learning    Session | 15/02/2019 | PO-5 PO-11 PSO-3
+9 | Competition    Ability | CRT Classes | 1/8/2018 | PO-2
+10 | Presentation    Improvement | PPP Classes | 18/02/2019 | PO-10
+11 | Quantitative    Knowledge | Quantitative    Classes | 1/8/2018 | PO-10
+12 | Programming    language | R Language    Session | 29/01/2019 | PO-5 PO-11 PSO-3
+13 | Firmware skills | IOT Training | 18/02/2019 | PO-1 PO-5 PO-6    PSO-1 PSO-3
+14 | Web development | Training on PHP | 12/3/2019 | PO-2 PO-3 PO-5    PO-6 PO-3 PO-9 PO-11 PSO-3
+15 | Mobile App    development | Workshop on    Android | 25/03/2019 | PO5 PO-6 PSO-3
+16 | Machine Learning | Machine Learning | 20/08/2018 | PO-5 PO-11 PSO-3
+17 | Artificial    Intelligence | Artificial    Intelligence | 15/09/2018 | PO-5 PO-11 PSO-3
+18 | Competitive    coding | Coding    Competition | 20/09/2018 | PO-2 PSO-2
+19 | Cloud Computing | Cloud    Infrastructure Services | 5/11/2018 | PO-2 PO-3 PO-5    PO-11 PSO-3
+20 | Security | Network Security | 1/2/2019 | PO-5 PO-6 PSO-1
+21 | Human Values | Human Value    workshop | 5/3/2019 | PO-8
+22 | Project and    Finance | Workshop on    Project and Finance | 13/03/2019 | PO-11
+S.No
+Gap
+Action Taken
+Date
+Relevance to POs, PSOs
+1
+Communication    skill
+Special classes    in Time Table for Verbal Ability
+1/8/2018
+PO-10
+2
+Technical    Communication
+Technical    Communication
+18/08/2018
+PO-10
+3
+Web Development
+Python with    Django Training
+1/9/2018
+PO-2 PO-3 PO-5    PO-6 PO-3 PO-9 PO-11 PSO-3
+4
+New Technology
+Cloud Computing
+13/10/2018
+PO-2 PO-3 PO-5    PO-11 PSO-3
+5
+Security
+Cyber Security    Session
+11/10/2018
+PO-2 PO-3 PO-5    PO-11 PSO-3
+6
+Big Data
+Big Data    Analysis & Hadoop
+20/01/2019
+PO-2 PO-3 PO-5    PO-11 PSO-3
+7
+Coding Skill
+Pseudo Coding    Session
+3/2/2019
+PO-4 PSO-2
+8
+Advance    Knowledge
+Deep Learning    Session
+15/02/2019
+PO-5 PO-11 PSO-3
+9
+Competition    Ability
+CRT Classes
+1/8/2018
+PO-2
+10
+Presentation    Improvement
+PPP Classes
+18/02/2019
+PO-10
+11
+Quantitative    Knowledge
+Quantitative    Classes
+1/8/2018
+PO-10
+12
+Programming    language
+R Language    Session
+29/01/2019
+PO-5 PO-11 PSO-3
+13
+Firmware skills
+IOT Training
+18/02/2019
+PO-1 PO-5 PO-6    PSO-1 PSO-3
+14
+Web development
+Training on PHP
+12/3/2019
+PO-2 PO-3 PO-5    PO-6 PO-3 PO-9 PO-11 PSO-3
+15
+Mobile App    development
+Workshop on    Android
+25/03/2019
+PO5 PO-6 PSO-3
+16
+Machine Learning
+Machine Learning
+20/08/2018
+PO-5 PO-11 PSO-3
+17
+Artificial    Intelligence
+Artificial    Intelligence
+15/09/2018
+PO-5 PO-11 PSO-3
+18
+Competitive    coding
+Coding    Competition
+20/09/2018
+PO-2 PSO-2
+19
+Cloud Computing
+Cloud    Infrastructure Services
+5/11/2018
+PO-2 PO-3 PO-5    PO-11 PSO-3
+20
+Security
+Network Security
+1/2/2019
+PO-5 PO-6 PSO-1
+21
+Human Values
+Human Value    workshop
+5/3/2019
+PO-8
+22
+Project and    Finance
+Workshop on    Project and Finance
+13/03/2019
+PO-11
+2017-18
+S.No | Gap | Action Taken | Date | Relevance to  POs, PSOs
+1 | Communication skill | Special classes in Time Table for Verbal | 1/8/2017 | PO-10
+2 | Technical Communication | Technical Communication Session | 31/08/2017 | PO-10
+3 | Web Development | Python with    Django Training | 17/10/2017 | PO-2 PO-3 PO-5    PO-6 PO-9 PO-11 PSO-3
+4 | New Technology | Big Data    Training | 10/9/2017 | PO-2 PO-3 PO-5    PO-11 PSO-3
+5 | Security | Cyber Security    Training | 24/10/2017 | PO-2 PO-3 PO-5    PO-11 PSO-3
+6 | Big Data | Workshop on Big    Data Analysis & Hadoop | 27/11/2017 | PO-2 PO-3 PO-5    PO-11 PSO-3
+7 | Coding | Pseudo Coding    Session | 28/01/2018 | PO-4 PSO-2
+8 | Advance    Knowledge | Machine Learning    Session | 27/03/2018 | PO-5 PO-11 PSO-3
+9 | Competition    AbilityCRT Classes | CRT Classes | 1/8/2017 | PO2 PO-10
+10 | Presentation    Improvement | PPP Classes | 18/03/2018 | PO-10
+11 | Quantitative    Knowledge | Quantitative    Classes | 1/8/2017 | PO-2
+12 | Firmware skills | IOT Training | 18/02/2018 | PO-1 PO-5 PO-6    PSO-1 PSO-3
+13 | Software    development | Workshop on    Android | 25/03/2018 | PO5 PO-6 PSO-3
+14 | Web Development | PHP Training | 16/10/2018 | PO-2 PO-3 PO-5    PO-6 PO-3 PO-9 PO-11 PSO-3
+15 | Competitive    Ability | Technical Quiz    Competition | 15/09/2017 | PO-2
+16 | Advance    Knowledge | Artificial    Intelligence | 25/09/2017 | PO-5 PO-11 PSO-3
+17 | Cloud computing | Cloud    Infrastructure Services | 2/11/2017 | PO-2 PO-3 PO-5    PO-11 PSO-3
+18 | Competitive    coding | Coding    Competition | 23/08/2017 | PO-2 PSO-2
+19 | Security | Network Security | 5/2/2018 | PO-5 PO-6 PSO-1
+20 | Human Value | Human Values    workshop | 7/3/2018 | PO-8
+21 | Project and    Finance | Workshop on    Project & Finance | 2/4/2018 | PO-11
+S.No
+Gap
+Action Taken
+Date
+Relevance to  POs, PSOs
+1
+Communication skill
+Special classes in Time Table for Verbal
+1/8/2017
+PO-10
+2
+Technical Communication
+Technical Communication Session
+31/08/2017
+PO-10
+3
+Web Development
+Python with    Django Training
+17/10/2017
+PO-2 PO-3 PO-5    PO-6 PO-9 PO-11 PSO-3
+4
+New Technology
+Big Data    Training
+10/9/2017
+PO-2 PO-3 PO-5    PO-11 PSO-3
+5
+Security
+Cyber Security    Training
+24/10/2017
+PO-2 PO-3 PO-5    PO-11 PSO-3
+6
+Big Data
+Workshop on Big    Data Analysis & Hadoop
+27/11/2017
+PO-2 PO-3 PO-5    PO-11 PSO-3
+7
+Coding
+Pseudo Coding    Session
+28/01/2018
+PO-4 PSO-2
+8
+Advance    Knowledge
+Machine Learning    Session
+27/03/2018
+PO-5 PO-11 PSO-3
+9
+Competition    AbilityCRT Classes
+CRT Classes
+1/8/2017
+PO2 PO-10
+10
+Presentation    Improvement
+PPP Classes
+18/03/2018
+PO-10
+11
+Quantitative    Knowledge
+Quantitative    Classes
+1/8/2017
+PO-2
+12
+Firmware skills
+IOT Training
+18/02/2018
+PO-1 PO-5 PO-6    PSO-1 PSO-3
+13
+Software    development
+Workshop on    Android
+25/03/2018
+PO5 PO-6 PSO-3
+14
+Web Development
+PHP Training
+16/10/2018
+PO-2 PO-3 PO-5    PO-6 PO-3 PO-9 PO-11 PSO-3
+15
+Competitive    Ability
+Technical Quiz    Competition
+15/09/2017
+PO-2
+16
+Advance    Knowledge
+Artificial    Intelligence
+25/09/2017
+PO-5 PO-11 PSO-3
+17
+Cloud computing
+Cloud    Infrastructure Services
+2/11/2017
+PO-2 PO-3 PO-5    PO-11 PSO-3
+18
+Competitive    coding
+Coding    Competition
+23/08/2017
+PO-2 PSO-2
+19
+Security
+Network Security
+5/2/2018
+PO-5 PO-6 PSO-1
+20
+Human Value
+Human Values    workshop
+7/3/2018
+PO-8
+21
+Project and    Finance
+Workshop on    Project & Finance
+2/4/2018
+PO-11
+2016-17
+S.No | Gap | Action Taken | Date-Month-Year | Relevance to POs, PSOs
+1 | Competition    Ability | GATE Classes | 2/5/2016 | PO-1 PO-2 PO-12
+2 | Big Data | Big Data    Analysis | 10/6/2016 | PO-2 PO-3 PO-5    PO-11 PSO-3
+3 | Dot net Training | Dot net Training | 10/6/2016 | PO-2 PO-3 PO-5    PO-6 PO-3 PO-9 PO-11 PSO-3
+4 | Ethical Hacking | Ethical Hacking    Workshop | 21/06/2016 | PO-6 PO-8 PSO-3
+5 | Presentation    Improvement | PPP Classes | 29/06/2016 | PO-10
+6 | Communication    skill | Special classes    in Time Table for Verbal Ability | 1/8/2016 | PO-10
+7 | Security | Cyber Security    Session | 18/08/2016 | PO-2 PO-3 PO-5    PO-11 PSO-3
+8 | Technical    Communication | Technical    Communication Session | 6/9/2016 | PO-10
+9 | Quantitative    Knowledge | Quantitative    Classes | 31/08/2016 | PO-2
+10 | Corporate    Culture | Interactive    Programme on Organizational Behaviour | 22/09/2016 | PO-9 PO-10 PO-11
+11 | Web Development | PHP Training | 1/10/2016 | PO-2 PO-3 PO-5    PO-6 PO-3 PO-9 PO-11 PSO-3
+12 | Advance    Knowledge | Expert Lecture    in Career in Engineering with Startups | 11/10/2016 | PO-6 PO-8 PSO-3
+13 | Modern    Techniques | Python training | 4/11/2016 | PO-2 PO-3 PO-6    PO-9 PO-11 PSO-3
+14 | Software    development | Workshop on    Android | 17/01/2017 | PO5 PO-6 PSO-3
+15 | Advance    Knowledge | Machine Learning | 7/2/2017 | PO-5 PO-11 PSO-3
+16 | Human Values | Workshop on    Human Values | 28/02/2017 | PO-8
+17 | Project &    Finance | Workshop on    project and finance management | 14/03/2017 | PO-11
+18 | Security | Network Security | 27/03/2017 | PO-5 PO-6 PSO-1
+19 | Competitive    coding | Coding    competition | 5/4/2017 | PO-2 PSO-2
+S.No
+Gap
+Action Taken
+Date-Month-Year
+Relevance to POs, PSOs
+1
+Competition    Ability
+GATE Classes
+2/5/2016
+PO-1 PO-2 PO-12
+2
+Big Data
+Big Data    Analysis
+10/6/2016
+PO-2 PO-3 PO-5    PO-11 PSO-3
+3
+Dot net Training
+Dot net Training
+10/6/2016
+PO-2 PO-3 PO-5    PO-6 PO-3 PO-9 PO-11 PSO-3
+4
+Ethical Hacking
+Ethical Hacking    Workshop
+21/06/2016
+PO-6 PO-8 PSO-3
+5
+Presentation    Improvement
+PPP Classes
+29/06/2016
+PO-10
+6
+Communication    skill
+Special classes    in Time Table for Verbal Ability
+1/8/2016
+PO-10
+7
+Security
+Cyber Security    Session
+18/08/2016
+PO-2 PO-3 PO-5    PO-11 PSO-3
+8
+Technical    Communication
+Technical    Communication Session
+6/9/2016
+PO-10
+9
+Quantitative    Knowledge
+Quantitative    Classes
+31/08/2016
+PO-2
+10
+Corporate    Culture
+Interactive    Programme on Organizational Behaviour
+22/09/2016
+PO-9 PO-10 PO-11
+11
+Web Development
+PHP Training
+1/10/2016
+PO-2 PO-3 PO-5    PO-6 PO-3 PO-9 PO-11 PSO-3
+12
+Advance    Knowledge
+Expert Lecture    in Career in Engineering with Startups
+11/10/2016
+PO-6 PO-8 PSO-3
+13
+Modern    Techniques
+Python training
+4/11/2016
+PO-2 PO-3 PO-6    PO-9 PO-11 PSO-3
+14
+Software    development
+Workshop on    Android
+17/01/2017
+PO5 PO-6 PSO-3
+15
+Advance    Knowledge
+Machine Learning
+7/2/2017
+PO-5 PO-11 PSO-3
+16
+Human Values
+Workshop on    Human Values
+28/02/2017
+PO-8
+17
+Project &    Finance
+Workshop on    project and finance management
+14/03/2017
+PO-11
+18
+Security
+Network Security
+27/03/2017
+PO-5 PO-6 PSO-1
+19
+Competitive    coding
+Coding    competition
+5/4/2017
+PO-2 PSO-2
+
+#### PLACEMENTS
+
+##### B.Tech (CSE) Batch 2016-2020
+
+SR.No. | Student Name | Roll No. | Employer Name
+1 | Aayushi Shukla | 1601010002 | Infosys
+2 | Abhishek    Kesarwani | 1601010003 | COGNIZANT,
+GINGERWEBS
+3 | Abhishek    Kesarwani | 1601010004 | MIND
+4 | Abhishek Kumar Kushwaha | 1601010009 | TCS
+5 | Abhishek Kumar Srivastava | 1601010010 | TO THE NEW
+6 | Abhishek Mishra | 1601010005 | TCS
+7 | Abhishek Singh | 1701010901 | TECH CUBE
+8 | Adarsh Jaisawal | 1601010011 | TCS
+9 | Aditi Agrawal | 1601010012 | Infosys
+10 | Anagha Agrawal | 1601010022 | Infosys
+11 | Ankita Chaurasia | 1601010028 | TCS
+12 | Aparana Jain | 1601010033 | Infosys
+13 | Arpit Kesharwani | 1601010037 | WIPRO
+Infosys
+14 | Ashutosh Chandra | 1601010040 | GINGERWEBS
+TECH CUBE
+15 | Asiya Mushtaq | 1601010043 | Infosys
+16 | Avaniesh Kumar Shukla | 1601010044 | TECH CUBE
+17 | Ayushi Jaiswal | 1601010047 | TCS
+18 | Ayushi Kaushik | 1601010048 | Infosys
+19 | Bhupesh Kumar Singh | 1601010050 | Infosys
+20 | Chandramani Mishra | 1701010903 | MIND
+21 | Dipti Gupta | 1601010054 | Chegg India
+PRATIAN
+22 | Divya Yadav | 1601010055 | TCS
+23 | Ganesh Shankar | 1601010056 | TECH CUBE
+24 | Garima Mishra | 1601010057 | Infosys
+25 | Ishita Srivastava | 1601010061 | Infosys
+26 | Karishma | 1601010063 | Infosys
+27 | Km Yukti Malviya | 1601010065 | TECH CUBE
+28 | Lucky Dwivedi | 1601010069 | MOUNT BLUE TECH
+29 | Lucky Patel | 1601010068 | GEMINI SOLUTION
+COGNIZANT
+30 | Mohammad Adil | 1601010074 | TCS
+31 | Mohit Mishra | 1601010081 | TECH CUBE
+32 | Nainka Srivastava | 1601010082 | NIIT
+33 | Nidhi Singh | 1601010086 | TCS
+34 | Nitin Kumar Upadhyay | 1601010091 | BYJU'S
+35 | Pankaj Soni | 1601010094 | Infosys
+36 | Pooja Kumari | 1601010095 | TECH CUBE
+37 | Pranjal Gupta | 1601010102 | TECH CUBE
+38 | Rachita Keshri | 1601010108 | TCS
+39 | Saiyam Srivastava | 1601010120 | AMAZON
+40 | Sakshi Swarnkar | 1601010121 | Infosys
+41 | Saloni Agrawal | 1601010122 | Infosys
+42 | Sanchita Pandey | 1601010123 | Infosys
+TCS
+43 | Sarika Singh | 1601010126 | EASTERN SOFTWARE
+TECH CUBE
+44 | Satyam Verma | 1601010128 | Infosys
+45 | Saumya Sahu | 1601010129 | Infosys
+46 | Saumya Srivastava | 1601010130 | TECH CUBE
+47 | Saumya Tiwari | 1601010132 | CAPEGEMINI
+TCS
+48 | Seema Yadav | 1601010135 | TECH CUBE
+49 | Shamila Itrat | 1601010136 | VALUE LABS
+TCS
+50 | Shatakshi Rathore | 1601010138 | TCS
+51 | Shikhar Shukla | 1601010139 | Infosys
+52 | Shiv Shankar | 1601010140 | TECH CUBE
+53 | Shivangi | 1601010143 | CEDCOSS
+54 | Shivangi Rai | 1601010145 | NUCLEUS SOFTWARE
+55 | Shresth Srivastava | 1601010149 | TECH CUBE
+56 | Shreya Sinha | 1601010150 | WIPRO
+57 | Shruti Tiwari | 1601010151 | VALUE LABS
+TCS
+58 | Shubhi Mishra | 1601010152 | MIND
+59 | Shushma Prajapati | 1601010153 | NIIT
+60 | Siddhant Bajola | 1601010157 | Infosys
+61 | Snehal | 1601010159 | TCS
+62 | Sonal Jha | 1601010160 | TO THE NEW
+63 | Srishty Sinha | 1601010161 | NIIT
+64 | Sudhanshu Mishra | 1601010162 | TCS
+65 | Sumit Singh | 1601010163 | LIDO LEARNING
+66 | Supriya    Roy | 1601010164 | VALUE LABS
+TCS
+67 | Sushmita Kesari | 1601010165 | TCS
+68 | Tejasvi Srivastava | 1601010166 | TECH CUBE
+TECH BRIDGE
+CAPEGEMINI
+69 | Twinkle Singh | 1601010167 | CEDSOC
+70 | Udit Prakash Kushwaha | 1601010168 | MIND
+71 | Ullash Khare | 1601010170 | WIPRO
+72 | Utkarsh Rai | 1601010171 | EASTERN SOFTWARE
+73 | Varsha Srivastava | 1601010174 | TCS
+WIPRO
+74 | Vartika Agrawal | 1601010175 | WIPRO
+Infosys
+75 | Vibhor Kholi | 1601010177 | LIDO LEARNING
+76 | Abhishek Sahu | 1601010007 | SAVANTIS
+77 | Abhishek Singh | 1601010008 | Chegg India
+78 | Ajay Singh Tiwari | 1701010902 | SHRI MAHAVEER
+79 | Gyanendra Mishra | 1601010058 | Chegg India
+80 | Nitesh Yadav | 1601010089 | Chegg India
+81 | Prakhar Kumar Pandey | 1601010100 | Chegg India
+82 | Prakhar Tripathi | 1601010099 | SHRI MAHAVEER
+83 | Pranshu Kesharwani | 1601010103 | Chegg India
+84 | Rajeev Ranjan Singh | 1601010111 | Chegg India
+85 | Saurabh Chaubey | 1601010134 | Chegg India
+86 | Vanshika Dubey | 1601010173 | Chegg India
+GINGERWEBS
+87 | Mohammad Ais | 1601010075 | Infosys
+88 | Shivam Mishra | 1601010141 | Chegg India
+Infosys
+89 | Aditya Singh | 1601010013 | Infosys
+90 | Aman | 1601010019 | Infosys
+91 | Anshika Srivastava | 1601010030 | Infosys
+92 | Bhagyashree | 1601010049 | Infosys
+93 | Mohd Arshan | 1601010079 | Infosys
+94 | Saumya Srivastava | 1601010131 | Infosys
+95 | Shivani Singh | 1601010146 | Infosys
+96 | Himanshu Ranjan | 1601010060 | MAQ SOFTWARE
+97 | Mohammed Rizwan Khan | 1601010076 | MAQ SOFTWARE
+98 | Rahul Tiwari | 1601010110 | BYJU'S
+99 | Akshay Kumar Shukla | 1601010017 | TCS
+100 | Anas Mateen | 1601010024 | TCS
+101 | Apoorv Jha | 1601010034 | TCS
+102 | Kushagra Srivastava | 1601010067 | TCS
+103 | Nishant Chaddha | 1601010088 | TCS
+104 | Prajawal Srivastava | 1601010098 | TCS
+105 | Prerana Jaiswal | 1601010105 | HARMAN
+106 | Venkteshwar Tripathi | 1601010176 | TCS
+107 | Shivi Srivastava | 1601010148 | TCS
+108 | Ankita    Shah | 1601010029 | Infosys
+109 | Himanshu    Singh | 1601010059 | ACCENTURE
+110 | Pragya Bharati | 1601010097 | COFORGE
+111 | Kajal Mishra | 1601010062 | CAPEGEMINI
+COFORGE
+112 | Satakshi Sahu | 1601010127 | NUCLEUS SOFTWARE
+113 | Shivam Kumar Rai | 1601010142 | MERCER
+114 | Rohit Yadav | 1601010115 | STUDIOGRAPHE
+115 | Saniya Siddiqui | 1601010124 | SUKHMAA SONS & ASSOCIATES
+116 | Ashutosh Sharma | 1601010041 | KSOLVE
+117 | Aakriti Singh | 1601010001 | MOBILOITTE
+118 | Amit Sahu | 1601010021 | COGNIZANT
+119 | Anurag Singh Yadav | 1601010032 | COFORGE
+
+##### B.Tech (CSE) Batch 2014-2018
+
+SR.No. | Student    Name | Enrollment    No. | Employer    Name | Appointment No.
+1 | Abhishek Jaiswal | 140101002262 | Hepdeskcare | Offer Letter Dated- 28/03/2018
+2 | Aditi Sharma | 140101002265 | Infosys Limited | Email    dated: 11th May 2018
+3 | Aditya Mishra | 140101002267 | Shriram | CAN032670
+4 | Adnan Aijaz | 140101002268 | Infosys Limited | HRD/3T/18-19/12052133
+5 | Aishwarya Srivastava | 140101002270 | Wipro | Employeed Id: 20038761
+6 | Ajita Srivastava | 140101002271 | Technosys | Offer    Letter Dated- 05/06/2018
+7 | Akanksha Gupta | 140101002272 | Precision | Offer    Letter Dated- 24/10/2018
+8 | Akanksha Maini | 140101002273 | Infosys Limited | HRD/3T/18-19/12172767
+9 | Akansha Rai | 140101002274 | Infosys Limited | HRD/3T/18-19/12052143
+10 | Aman Kumar | 140101002275 | Hepdeskcare | Offer Letter Dated- 28/03/2018
+11 | Aman Mishra | 140101002277 | Edutech Educational Welfare Trust | Offer Letter Dated-21/08/2018
+12 | Amita | 140101002278 | Nucleus | Email Dated: 3rd Aug 2018
+13 | Amoli Mehrotra | 140101002279 | Technophile Pvt Lted | Offer Letter Dated-06/18/2018
+14 | Ankita | 140101002283 | Bhilware Infotechnology | BIL-NOI/HR/COL/2181
+15 | Anshika Jauhari | 140101002284 | Infosys Limited | HRD/3T/18-19/12052002
+16 | Anshima Singh | 140101002286 | Aircom | HRD:2020:N/OFR 1335
+17 | Anu Sharma | 140101002287 | Edutech Educational Welfare Trust | Offer Letter Dated-21/08/2018
+18 | Anugya Agrawal | 140101002288 | Infosys Limited | HRD/3T/18-19/12052012
+19 | Anupriya Srivastava | 140101002289 | Hepdeskcare | Offer Letter Dated- 28/03/2018
+20 | Anurag Mishra | 140101002290 | Digital Dream | Offer Letter Dated-11/04/2018
+21 | Anurag Singh | 140101002291 | Edutech Educational Welfare Trust | Offer Letter Dated-21/08/2018
+22 | Ashif Ali Ansari | 140101002293 | Hepdeskcare | Offer Letter Dated- 28/03/2018
+23 | Ayush Raj | 140101002296 | Technosys | Offer Letter Dated- 21/05/2018
+24 | Ayushi Pandey | 140101002297 | Net 2 Source | Email dated: 13th Dec 2018
+25 | Damini Sharma | 140101002300 | U Certify | UC/2018/EMP 02/07/06
+26 | Deepali Srivastava | 140101002302 | Net 2 Source | 3rd Nov 2017
+27 | Devesh Yadav | 140101002304 | Shriram | CAN032668
+28 | Gajendra Yadav | 140101002305 | Cynet System | CSPL_10_2019_10
+29 | Gaurav Naib | 140101002308 | Precision | Offer Letter Dated- 24/10/2018
+30 | Harshit Tripathi | 140101002310 | Infosys Limited | Email Dated: 11 May 2018
+31 | Hemangini Gupta | 140101002311 | Technosys | Offer Letter Dated- 21/05/2018
+32 | Himanshi Singh | 140101002312 | Precision | Offer Letter Dated- 24/10/2018
+33 | Hrishabh Tripathi | 140101002313 | Technosys | Offer Letter Dated- 21/05/2018
+34 | Jaagriti Srivastava | 140101002314 | Alight Solution | Email Dated: 19th July, 2018
+35 | Jyotsna Yadav | 140101002315 | Precision | Offer Letter Dated- 24/10/2018
+36 | Kaushik Ganguly | 140101002316 | Infosys Limited | HRD/3T/18-19/12052474
+37 | Kirtika Dubey | 140101002318 | Sakar Enterprises | Offer Letter Dated- 27/04/2018
+38 | Kumar Mayank | 140101002322 | Edutech Educational Welfare Trust | Offer Letter Dated-21/08/2018
+39 | Lovey Srivastava | 140101002324 | Alight Solution | Offer Letter dated: 23 Jul, 2018
+40 | Manjit Kumar | 140101002325 | Hepdeskcare | Offer Letter Dated- 28/03/2018
+41 | Manya Tripathi | 140101002326 | Infosys Limited | Email Dated: 11 May 2018
+42 | Mohd Adil Ahmad | 140101002327 | Sakar Enterprises | Offer Letter Dated- 27/04/2018
+43 | Mudit Jain | 140101002328 | Precision | Offer Letter Dated- 24/10/2018
+44 | Naureen Rizvi | 140101002330 | Hepdeskcare | Offer Letter Dated- 28/03/2018
+45 | Niharika Srivastava | 140101002333 | Technosys | Offer Letter Dated- 21/05/2018
+46 | Nishant Nigam | 140101002335 | Precision | Offer Letter Dated- 24/10/2018
+47 | Nishi Giri | 140101002336 | Epic Research | Offer letter dated : July 2018
+48 | Palak Gupta | 140101002339 | Alight Solution | Offer Letter dated: 13 Jul, 2018
+49 | Pooja Maurya | 140101002342 | Sakar Enterprises | Offer Letter Dated- 27/04/2018
+50 | Poonam Agarwal | 140101002344 | Ericsson | Email dated: 6th March 2020
+51 | Pragati Yadav | 140101002345 | Ucertify | 17, Jan 2018
+52 | Pranjal Jain | 140101002346 | Sopra Steria | Offer letter Dated: 01/07/2018
+53 | Sabnam Kumari Yadav | 1401010111 | Cepta Infotech | Offer Letter Dated-11th April 2018
+54 | Rohan Shah Jagati | 1401010108 | Cepta Infotech | Offer Letter Dated-11th April 2018
+55 | Sonali Bir | 1401010134 | Cepta Infotech | Offer Letter Dated-11th April 2018
+56 | Shubham Pandey | 1401010129 | Cepta Infotech | Offer Letter Dated-11th April 2018
+57 | Km Poonam Devi | 1401010063 | Cepta Infotech | Offer Letter Dated-11th April 2018
+58 | Rupali Ojha | 1401010110 | Digital Dreams | Offer Letter dated: 11/04/2018
+59 | Shashi Kant Mishra | 1401010123 | Digital Dreams | Offer Letter dated: 11/04/2018
+60 | Saif Anis | 1501010908 | Digital Dreams | Offer Letter dated: 11/04/2018
+61 | Kumar Saurabh | 1401010065 | Digital Dreams | Offer Letter dated: 11/04/2018
+62 | Pooja Shah | 1401010085 | Digital Dreams | Offer Letter dated: 11/04/2018
+63 | Manish Kumar Vishwakarma | 1301010052 | Digital Dreams | Offer Letter dated: 11/04/2018
+64 | Sonam Yadav | 1401010135 | Digital Dreams | Offer Letter dated: 11/04/2018
+65 | Sunakshi Jaiswal | 1401010138 | Technophile Pvt Ltd | Offer Letter dated: 15/05/2018
+66 | Gaurav Dinkar | 1401010048 | Technophile Pvt Ltd | Offer Letter dated: 15/05/2018
+67 | Gaurav Kumar Singh | 1401010049 | Technophile Pvt Ltd | Offer Letter dated: 15/05/2018
+68 | Ravishankar Singh | 1401010103 | Technophile Pvt Ltd | Offer Letter dated: 15/05/2018
+69 | Tez Deep Singh Puri | 1401010149 | Technophile Pvt Ltd | Offer Letter dated: 15/05/2018
+70 | Ravendra Vikram Singh | 1401010102 | KNIT | 16/10/2018
+71 | Savita Devi | 1401010061 | KNIT | 16/10/2018
+72 | Rajnish Jaiswal | 1401010099 | Technophile Pvt Ltd | Offer Letter dated: 15/05/2018
+73 | Pratibha Singh | 140101002347 | Hepdeskcare | Offer Letter Dated- 28/03/2018
+74 | Priya Singh | 140101002348 | Mphasis | APPS/1072200/07708845/Bangalore/August/V0
+75 | Priya Verma | 140101002349 | Epic Research | Offer Letter dated: July 2018
+76 | Priyam Pandey | 140101002350 | Sakar Enterprises | Offer Letter Dated- 27/04/2018
+77 | Priyanshu | 140101002351 | Edutech Educational Welfare Trust | Offer Letter Dated-21/08/2018
+78 | Priyanshu Srivastava | 140101002352 | Cepta Infotech | Offer Letter Dated-11th April 2018
+79 | Raghvendra Shukla | 140101002354 | Hepdeskcare | Offer Letter Dated- 28/03/2018
+80 | Rajneesh Kumar Shukla | 140101002356 | Precision | Offer Letter Dated- 24/10/2018
+81 | Ram Ratan Sahani | 140101002358 | Precision | Offer Letter Dated- 24/10/2018
+82 | Rishabh Baranwal | 140101002362 | Hepdeskcare | Offer Letter Dated- 28/03/2018
+83 | Rishabh Singh | 140101002363 | Infosys Limited | HRD/3T/18-19/12172579
+84 | Rishabh Singh | 140101002364 | Technosys | Offer Letter Dated-21/05/2018
+85 | Rupa Singh | 140101002368 | Edutech Educational Welfare Trust | Offer Letter Dated-21/08/2018
+86 | Sakshi Gupta | 140101002371 | Sakar Enterprises | Offer Letter Dated- 27/04/2018
+87 | Sakshi Srivastav | 140101002372 | Infosys Limited | HRD/3T/18-19/12052235
+88 | Sameer Ranjan | 140101002373 | Hepdeskcare | Offer Letter Dated- 28/03/2018
+89 | Samidha Agrawal | 140101002374 | Precision | Offer Letter Dated- 24/10/2018
+90 | Saransh Upadhyay | 140101002375 | Cognizant | Candidate ID: 12256025
+91 | Shailesh Mishra | 140101002378 | Edutech Educational Welfare Trust | Offer Letter Dated-21/08/2018
+92 | Shalini Tripathi | 140101002379 | Focus Academy For Cereer Enhancement | March 21, 2018
+93 | Shubham Kumar Patel | 140101002386 | Hepdeskcare | Offer Letter Dated- 28/03/2018
+94 | Shubham Tiwari | 140101002388 | Edutech Educational Welfare Trust | Offer Letter Dated-21/08/2018
+95 | Smriti Yadav | 140101002389 | Epic Research | Offer Letter dated: July 2018
+96 | Sneha Singh | 140101002390 | Byju's | 5th Jan, 2018
+97 | Snehil Verma | 140101002391 | Precision | Offer Letter Dated- 24/10/2018
+98 | Sonika Pal | 140101002394 | Epic Research | Email dated : 11/Nov/2017
+99 | Stuti Verma | 140101002395 | Edutech Educational Welfare Trust | Offer Letter Dated-21/08/2018
+100 | Supriya Pandey | 140101002397 | Amdocs | Offer Letter Dated: 16, July 2018
+101 | Surabhi Purwar | 140101002398 | Byju's | 5th Jan, 2018
+102 | Suryakant Mishra | 140101002400 | Cognizant | CID-12593425
+103 | Swapnesh Gupta | 140101002401 | Technosys | Offer Letter Dated-21/05/2018
+104 | Swasti Jain | 140101002402 | Infosys Limited | Email Dated: 11 May 2018
+105 | Swati | 140101002403 | Sakar Enterprises | Offer Letter Dated- 27/04/2018
+106 | Sweta Singh | 140101002404 | Byju's | Email dated: 13th Dec 2017
+107 | Tanu Mishra | 140101002405 | Edutech Educational Welfare Trust | Offer Letter Dated-21/08/2018
+108 | Taru Agarwal | 140101002406 | Bhilware Infotechnology | BIL-NOI/HR/COL/2182
+109 | Ujjwal Kumar Singh | 140101002408 | Infosys Limited | Email Dated: 11 May 2018
+110 | Utkarsh Kesharwani | 140101002409 | Sakar Enterprises | Offer Letter Dated- 27/04/2018
+111 | Utkarsh Tripathi | 140101002410 | Edutech Educational Welfare Trust | Offer Letter Dated-21/08/2018
+112 | Vaishali Gupta | 140101002411 | Infosys Limited | Email dated: 01st June 2018
+113 | Varnita Srivastava | 140101002412 | Byju's | 5th Jan, 2018
+114 | Vidit Kesari | 140101002413 | Hepdeskcare | Offer Letter Dated- 28/03/2018
+115 | Aditi Rai | 140101302424 | Infosys Limited | HRD/3T/18-19/12052461
+116 | Adarsh Kushwaha | 140101002264 | NIT Rourkela | 219CS1138
+117 | Neha Sharma | 140101002332 | IIT Indore | IITI/Acad/2018-19/MS (Research)/    Orientation & Reg
+118 | Shashankesh Upadhyay | 140101002380 | NIT Rourkela | 219CS1455
+119 | Ranjana Raj | 140101002359 | Asian School Of Media Studies | 18077845011
+120 | Astha Singh | 140101002295 | MNNIT (Phd) | 200/CSED/2020
+121 | Shivani Keshari | 140101002382 | Science & Technology Entrepreneur | 6806/SEPT-HBTI/2019/PGDM
+122 | Sachin Singh | 140101002370 | IT Support | IT/SP/2019/16
+123 | Aanchal Gautam | 140101002259 | Epic Research | Offer Letter dated: July 2018
+124 | Abhishek Kumar Pandey | 140101002261 | Shubhashray | Offer Letter Dated- 05th May 2018
+
+#### LABS
+
+Statement about the lab, their importance, need and advantages.
+1. Name of different labs.
+2. Table of labs with the relevant, details, semester-wise (even/odd).
+3. Details of Lab staff is also included with in the lab hyperlink.
+A prototype of the same is given as:
+List of Labs in Department of Computer Science & Engineering, UCER
+Sr. No | Name    of the Laboratory | Number of students per set up(Batch    Size) | Name of the Important Equipment | Weekly utilization status(all the    courses for which the lab is utilized) | Technical    Manpower Support
+Name    of the Technical staff | Designation | Qualification
+1 | DS/OS    Lab (Ground Floor) | 60 | Desktop    Computer Systems, Projector | 30 Hrs. | Mr Gaurav Mishra, Laxmikant Pandey | Technical Support | MCA
+2 | Project (1st Floor) | 60 | Desktop    Computer Systems, Projector | 24 Hrs. | Arun Kumar Maurya, Brijesh | Technical Support | Msc(IT)
+3 | Discrete    Structure/Python Language (1stFloor) | 30 | Desktop    Computer Systems, Projector | 24 Hrs. | Brijnandan | Technical Support | MCSA
+4 | DBMS/CN    Lab (1st Floor) | 30 | Desktop    Computer Systems, Projector | 30 Hrs. | Nivesh Pandey | Technical Support | DCNT
+5 | Computer    Organization &Microprocessor Lab (2ndFloor) | 30 | Trainer    Kit, IC, Breadboard | 24 Hrs. | Manoj Yadav | Technical Support | MCSE
+6 | Algo/Compiler    Lab (2ndFloor) | 30 | Desktop    Computer Systems, Projector | 24 Hrs. | Anupam Dubey | Technical Support | MCA
+7 | Web    Technologies/DMW lab (1st Floor) | 30 | Desktop    Computer Systems, Projector | 24 Hrs. | Tatsat | Technical    Support | MCA
+8 | C Lab | 30 | Desktop    Computer Systems, Projector | 24 Hrs | Shafiqurrahman | Technical Support | MCA
+Sr. No
+Name    of the Laboratory
+Number of students per set up(Batch    Size)
+Name of the Important Equipment
+Weekly utilization status(all the    courses for which the lab is utilized)
+Technical    Manpower Support
+Name    of the Technical staff
+Designation
+Qualification
+1
+DS/OS    Lab (Ground Floor)
+60
+Desktop    Computer Systems, Projector
+30 Hrs.
+Mr Gaurav Mishra, Laxmikant Pandey
+Technical Support
+MCA
+2
+Project (1st Floor)
+60
+Desktop    Computer Systems, Projector
+24 Hrs.
+Arun Kumar Maurya, Brijesh
+Technical Support
+Msc(IT)
+3
+Discrete    Structure/Python Language (1stFloor)
+30
+Desktop    Computer Systems, Projector
+24 Hrs.
+Brijnandan
+Technical Support
+MCSA
+4
+DBMS/CN    Lab (1st Floor)
+30
+Desktop    Computer Systems, Projector
+30 Hrs.
+Nivesh Pandey
+Technical Support
+DCNT
+5
+Computer    Organization &Microprocessor Lab (2ndFloor)
+30
+Trainer    Kit, IC, Breadboard
+24 Hrs.
+Manoj Yadav
+Technical Support
+MCSE
+6
+Algo/Compiler    Lab (2ndFloor)
+30
+Desktop    Computer Systems, Projector
+24 Hrs.
+Anupam Dubey
+Technical Support
+MCA
+7
+Web    Technologies/DMW lab (1st Floor)
+30
+Desktop    Computer Systems, Projector
+24 Hrs.
+Tatsat
+Technical    Support
+MCA
+8
+C Lab
+30
+Desktop    Computer Systems, Projector
+24 Hrs
+Shafiqurrahman
+Technical Support
+MCA
+The department has project laboratories having 60 desktop systems. The students are allowed to make use of the available facilities even after their laboratories hours. Following software and simulator are available in Project lab
+1.	Java SE Development Kit
+2.	Eclipse, Net beans
+3.	Apache Tomcat
+4.	My Sql
+5.	Android Studio
+6.	CloudSim
+7.	NS2
+8.	Octave
+9.	Virtual Box
+10.	Weka
+11.	Code blocks
+12.	J-Flap
+13.	Omnet + +
+14.	Peersim
+15.	Oversim
+16.	NS3
+17.	Visual StudioCode
+The above lab is effectively utilized by faculty and students.
+
+#### Development Activity
+
+#### Faculty Initiative for Online Learning
+
+#### Achievements
+
+#### Student Academic Achievements
+
+#### Student Activities
+
+Two Days Workshop on Python was organized by the department of Computer Science Engineering at United College of Engineering & Research (UCER), Allahabad in association with Softpro India Computer Technologies Pvt. Ltd. The workshop was attended by Computer Science Engineering and Information Technology students.
+Dr K.S. Babulal, HOD (Computer Science Engineering), UCER Allahabad welcomed the key speaker and also guided the students about importance of attending and learning in such type of workshop.Mr O P Yadav,Mr Abhishek Kesharwani, Mr Lalman and Mr Ramji dixit coordinated the workshop.
+Mr. Brijesh Mishra, Python development trainer from Softpro India Computer Technologies Pvt. Ltd. familiarized the audience with the need of Python and Research based projects on Python. He said that by further explorations of the Python programming language students become an expert in Data Analysis and Data Science projects. He then introduced the installation of Python, Physical computing using Python, Web Architecture of Python, Web application Development (Project) and SMS API integration. It was a very enriching and knowledgeable Workshop.
+“The united club” which is the first formal club of UCER, organised its inauguration ceremony on 9th oct. 2017 at UCER auditorium. The function was attended by the faculty members and first year students in large numbers. The function began with the ribbon cutting ceremony by Principal UCER, (Prof) Dr. H.P. Shukla sir following which he briefed the students about the importance of extra curriculars. The coordinators of the club gave a presentation on the vision, core values and work culture of the club. They also told that they’ll also be doing social service. The first event in the series INVICTUS was also formally launched on the occasion. The function ended with the national anthem.
+TECHIE OF THE YEAR, a Coding Competition was conducted at UCER, Naini, Allahabad.by TECHNOPHILE society of Computer Science Engineering and Information Technology Department held on 23rd & 24th march 2017.
+194 students participated in the event out of which two students from 1st year and two students from 2nd and 3rd year from CS department were selected as winner.
+The prize distribution ceremony was held on 1st May 2017.The winners of the event are:
+Winners 1st Year :- Abhishek Mishra (CS), Vartika Agarwal(CS).
+Winners 2nd and 3rd Year :- PUSHPAK SRIVASTAVA.(CS), GAURAV KESWANI.(CS).
+The event was a great success with the cooperation of Dr. H.P. Shukla, Principal (UCER), Mr. Sudhanshu Kannojia, Dean Academics, Dr.Sanjay Srivastava HOD (First Year),Mr. Swapnil Srivastava HOD(EN/EE),and Mr Abhishek Kesharwani coordinated the Event.
+
+#### ABOUT DEPARTMENT
+
+- Vision and Mission
+- PEOs
+- POs
+- PSOs
+- CO-PO Attainment Manual
+[PDF LINK] CO-PO Attainment Manual -> download/nba-report.pdf
+- Head Of Deparment
+- Faculty
+- Syllabus
+- Newsletter
+[PDF LINK] Newsletter -> UGI-TechEra.pdf
+- Academic Books
+- Achievements
+- Departmental Achievements
+- Departmental Society
+- Development Activity
+- Faculty Research Publication
+- Gallery
+- Industry Academia Interaction
+- Labs
+- Placements
+- Student Academic Achievements
+- Student Activities
+- Faculty Initiative for Online Learning
+- Online Learning
+- Staff
+- Feedback/Survey Form
+SCHOLARSHIPS GIVEN BY UNITED
+PLACEMENTS OFFERED ON CAMPUS
+ALUMNI PAN INDIA
+STUDENTS OUR CAMPUS
+
+#### Corporate Office
+
+- United Tower 53, Leader Road, Allahabad, U.P. India.
+United Tower 53, Leader Road, Allahabad, U.P. India.
+- Phone : 0532-2402951-55 Toll Free No : 1800 3131 808
+Phone : 0532-2402951-55
+Toll Free No : 1800 3131 808
+- Email ID : info@united.ac.in
+Email ID : info@united.ac.in
+
+#### Campus Address
+
+- UPSIDC INDUSTRIAL AREA, NAINI, ALLAHABAD, U.P., 211010
+UPSIDC INDUSTRIAL AREA, NAINI, ALLAHABAD, U.P., 211010
+- Phone : +91-9999707942 Toll Free No : 1800 3131 808
+Phone : +91-9999707942
+Toll Free No : 1800 3131 808
+- Email ID : info@united.ac.in
+Email ID : info@united.ac.in
+
+#### Important Links
+
+- Vision & Mission
+- Detail As Per NBA
+- For Grievance Redressal Click Here
+- Feedback Facility - Faculty & Students (AICTE Portal)
+© 2025 United College of Engineering & Research all right reserved

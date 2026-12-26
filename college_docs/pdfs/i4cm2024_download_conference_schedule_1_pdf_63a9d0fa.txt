@@ -1,0 +1,555 @@
+Source URL: https://united.ac.in/i4cm2024/download/Conference-Schedule-1.pdf
+==================================================
+
+--- Page 1 ---
+CONFERENCE SCHEDULE
+Track sessions Computing 1 (AIML) Computing 2 Communication 1 Material-1 (Material Sc.) Control 1 Computing 3
+(WSN) (Antenna) (Control) (AIML)
+8:45 am - 10:45 am Venue: E-002 Venue: E-004
+Venue: E-005 Venue: E006 Venue: E-001 Venue: E-003
+10:45 am - 11:00 am Refreshment
+Inaugration Ceremony [Chief Guest Prof. S. N. Singh, Director ABV-IIITM Gwalior]
+11:00 am - 11:45 am
+Venue: UCER Auditorium
+Keynote session by I
+11:45 am -12:30 pm Prof. J. Ramkumar, IIT Kanpur
+Venue: UCER Auditorium
+C
+Panel Discussion on "Challenges in Electric Vehicle market in Indian Panel Discussion on "Impact of Artificial Intelligence on utilization of
+Scenario" human resourse in Industry" C
+Expert: Prof. S. N. Singh, Director, ABV-IITM Gwalior Expert: Prof. A. K. Mishra, Advisor, UGI
+Prof. R.C. Bansal, Univ. of Sharjah Prof. A. K Singh, MNNIT Allahabad C
+ICCCCM- 12:30 pm - 1:15 pm Prof. Asheesh K. Singh, MNNIT Allahabad Prof. Satish K. Singh, IIT Allahabad
+2024 Prof. J. Ramkumar, IIT Kanpur Prof. Chiranjeev Kumar, IIT (ISM) Dhanbad
+Dr. Jai Govind Singh, AIT Bangkok Dr. Akhilesh Tiwari, IIIT Allahabad C
+Day 1 Venue: UIP Conference Hall Venue: UCER Auditorium M
+1:15 pm -2:15 pm Lunch
+10th August
+Keynote session by Prof. Chiranjeev Kumar Keynote session by
+2024 2:15 pm - 3:00 pm IIT (ISM) Dhanbad Prof. R. C. Bansal, University of Sharjah, UAE
+Venue: UCER Auditorium Venue: Centre of Excellence, C Block Ground floor
+2
+Saturday Keynote session by
+Keynote session by
+3:00 pm - 3:45 pm Prof. Asheesh K. Singh, MNNIT Allahabad Dr. Jai Govind Singh, AIT Bangkok
+Venue: Centre of Excellence, C Block Ground floor 0
+Venue: UCER Auditorium
+2
+Communication 2 Control 2 Control 3 Computing 5
+Track sessions Computing 4 (AIML) (Elex) (Control) (Power Sys / RE) (Blockchain / IP) Computing 6 4
+Venue: D Hall Ground (AIML)
+3:45 pm - 5:45 pm Venue: D block Venue: A Block Smart Venue: B-Block Venue: D block
+floor Venue: E-005
+Seminar Hall Room Conference Hall 1 Project lab
+Keynote session by Keynote session by
+5:45 pm - 6:30 pm Prof. Domènec Savi Puig Valls, URV, Spain Prof. Sunil Maharaj, DVC, University of Pretoria, South Africa
+Venue: Centre of Excellence, C Block Ground floor [Online] Venue: D Hall, D block ground floor [Online]
+6:30 PM High Tea
+
+--- Page 2 ---
+Communication 4
+Track sessions Computing 7 Control 4 Computing 8 Communication 3 Computing 9 Control 5 (Antenna)
+(IOT / IP) (Power Sys. / RE) (AIML) (Communcation) (AIML) (Optimization)
+8:45am - 10:45am Venue: B-Block
+Venue: E-002 Venue: E-001 Venue: E-005 Venue: E-006 Venue: E-004 Venue: E-003
+Conference Hall 1
+Keynote session by Keynote session by:
+11:00am - 11:45 am Dr Prabhakar Tiwari, MMMUT, Gorakhpur Dr. Satish Kumar Singh, IIIT Allahabad
+Venue: Centre of Excellence, C Block Ground floor Venue: D Hall, D Block Ground floor
+"IEEE young professional" activities
+Expert talk by Mr. Varun kakar, BTKIT Dwarahat
+ICCCCM-
+Venue: Conference Hall, B Block Ground floor {Online]
+Keynote session by
+2024 11:45am - 12:45 pm Dr. Rajeev Kumar Singh, IIT BHU, Varanasi
+Venue: Centre of Excellence, C Block Ground floor
+"IEEE Humanitarian Technologies" activities
+Expert talk by Mr. Saurabh Ghosh, MNNIT Allahabad
+Day 2
+Venue: D Hall, D Block Ground floor
+11th August 12:45pm - 1:45pm Lunch
+2024
+Computing 10 Control 6 Material-2 Computing 11 Communication 5 Computing 12 Computing 13
+Sunday 1:45pm - 3:45pm (AIML / Blockchain) (Power Sys / RE) (Material Sc.) (AIML) (Elex) (AIML) (AIML)
+Venue: E-001 Venue: E-003 Venue: E-004 Venue: E-002 Venue: E-007 Venue: E-005 Venue: E-006
+Felicitation of Women authors for their great contribution towards "IEEE Women in Engineering"
+3:45 pm: 4:00 pm Best Paper Award
+Venue: CRC Conference Hall
+Validectory session
+4:00 pm - 4:30 pm
+Venue: CRC Conference Hall
+4:30 PM High Tea
+
+--- Page 3 ---
+ICCCM 2024 : Paper ID mapping with Track Sessions
+Computing 1 Computing 2 Computing 3 Computing 4 Computing 5 Computing 6 Computing 7 Computing 8 Computing 9
+34 63 13 184 110 53 71 76 85
+62 108 119 278 197 172 269 173 136
+245 124 147 909 883 178 275 186 205
+359 132 344 1179 913 272 659 208 231
+674 157 1025 1180 1148 362 1055 227 312
+376 439 396 957
+Communication Communication Communication Communication
+Computing 10 Computing 11 Computing 12 Computing 13 Communication 2
+1 3 4 5
+25 54 152 56 787 32 89 210 718
+130 101 191 236 806 187 602 641 808
+225 133 206 391 866 194 739 867 868
+436 458 239 591 1065 782 740 955 930
+1095 805 427 812 1114 996 981 1119 1018
+1134 910 1081 1140 1084
+Control 1 Control 2 Control 3 Control 4 Control 5 Control 6 Materials 1 Materials 2
+I
+C
+259 856 736 153 247 335 195 267
+C
+C
+532 1101 1061 160 440 420 316 403 C
+M
+635 1150 1104 262 441 594 413 457
+-
+663 1170 1111 747 592 1100 455 715 2
+0
+686 1138 1139 620 1135 638 825 2
+4
+748 1103 695 1132
+
+--- Page 4 ---
+ICCCCM 2024 : Track Session Details
+Track: Control
+Session: Control 1
+Date & Time: 10th August 2024 ; 8:45 am - 10:45 am
+Subject area: Electric Vehicle & Control
+Presentation
+S No Paper ID Paper Title
+Mode
+Demand-side management of an isolated residential community with electric vehicle
+1 259 Online
+charging through the use of solar generation and battery storage
+Optimizing Switched Reluctance Motor Performance in Electric Vehicles: A Comparative
+2 532 Online
+Analysis of Hysteresis and Fuzzy Logic Control Methods
+Automatic Fault Diagnosis of Rotating Machine Based on Empirical Mode Decomposition:
+3 635 Online
+A Review
+4 663 Quadrotor Control: A Linear MPC approach for Non-Linear dymanics Online
+Parameter Characterization & Health Estimation With UKF Approach For Lithium-Ion
+5 686 Online
+Battery Pack In Electric Vehicle Application
+6 748 Assessment of wireless chargers for modern electric vehicle Online
+Session: Control 2
+Date & Time: 10th August 2024 ; 3:45 pm - 5:45 pm
+Subject area: Power Electronics & Control
+Presentation
+S No Paper ID Paper Title
+Mode
+1 856 Optimal Voronoi-based Control Algorithm for Drone Intrusion Detection Offline
+2 1101 Two loop controlled SEPIC Boost converter for power source management Offline
+3 1150 Fuzzy controlled electrical vehicle drive Offline
+"A Single-Stage Switched Inductor Cuk Converter On-Board Low Voltage High Current DC-
+4 1170 Offline
+DC Converter for Electric Vehicle"
+Session: Control 3
+Date & Time: 10th August 2024 ; 3:45 pm - 5:45 pm
+Subject area: Power System & Renewable Energy
+Presentation
+S No Paper ID Paper Title
+Mode
+DEIGN AN INNOVATIVE MPPT TECHNIQUE FOR PHOTOVOLTAIC SYSTEMS UNDER
+1 736 Offline
+CHANGING SOLAR IRRADIATION PROFILES
+2 1061 Vehicle Performance Comparison Using ADVISOR Offline
+Power Control in DFIG Fed Wind Turbine using Pitch Controller in Coordination with
+3 1104 Online
+Voltage Reference
+Investigation of FRT Capability in a Grid Connected Photovoltaic Power Plant via dc-link
+4 1111 Offline
+Breaking Chopper Approach
+Solar photovoltaic MPPT analysis using PO-fuzzy logic controller and I-C fuzzy logic
+5 1138 Online
+controller
+
+--- Page 5 ---
+Session: Control 4
+Date & Time: 11th August 2024 ; 8:45 am - 10:45 am
+Subject area: Power System & Renewable Energy
+Presentation
+S No Paper ID Paper Title
+Mode
+Title: Electric field estimation of 220kV and 400kV polymeric insulators using ANSYS-LF
+1 153 Online
+used in transmission line
+"Analysis of Solar PV System Incorporating MPPT and Performance Examination of P&O
+2 160 Online
+and Fuzzy Logic Methodology "
+3 262 Beyond Shadows: Mitigating the Impact of Partial Shading on Solar Cell Performance Online
+4 747 System for evaluating the energy potential of large wind turbines Online
+5 1139 MPPT USING GWO and P&O TECHNIQUES FOR GRID-CONNECTED PV SYSTEMS Online
+Session: Control 5
+Date & Time: 11th August 2024 ; 8:45 am - 10:45 am
+Subject area: Optimization
+Presentation
+S No Paper ID Paper Title
+Mode
+A Comparative Study of Revised Zero Point along with Zero Suffix Methods in Fuzzy
+1 247 Online
+Environment
+Reliability and Availability Analysis in Active Redundant Repairable Systems: Incorporating
+2 440 Online
+Detection Delay Factors
+Enhancing Reliability and Availability Analysis of Active Redundant Repairable Network
+3 441 Online
+with Imperfect Coverage
+Genetic Algorithm-Based Optimization of PID Controller for Magnetic Levitation Systems:
+4 592 Online
+A Comparative Study
+Linear Controller Optimization for HORUS-2B Winged Re-entry Vehicle Using Simulated
+5 620 Online
+Annealing Optimization
+PMU Data Driven Machine Learning Regression Method for Real Time Voltage Stability
+6 1103 Online
+Assessment
+Session: Control 6
+Date & Time: 11th August 2024 ; 1:45 pm - 3:45 pm
+Subject area: Power System & Renewable Energy
+Presentation
+S No Paper ID Paper Title
+Mode
+Synergizing Renewable Distributed Generation Allocation with Demand Response for
+1 335 Online
+Enhanced Energy Efficiency
+Advancement and Challenges in Power Quality Enhencement via fuzzy PI controller D-
+2 420 Online
+STATCOM System: A Critical Review
+3 594 Available Transfer Capability Calculation Using Continuation Power Flow Method Online
+A Multi-Objective Approach to Allocate Distributed Generations in Distribution Networks
+4 1100 Online
+by Using Ant Lion Optimizer
+Modelling of DFIG based Wind Turbine to Identify Stator Interturn Short Circuit Fault using
+5 1135 Online
+Frequency Domain Analysis
+
+--- Page 6 ---
+ICCCCM 2024 : Track Session Details
+Track: Computing
+Session: Computing 1
+Date & Time: 10th August 2024 ; 8:45 am - 10:45 am
+Subject area: Artificial Intelligence & Machine Learning
+S No Paper ID Paper Title Presentation Mode
+1 25 Efficient CNN for Disease Detection in Wheat for Edge Devices Online
+Classifying Normal Eye, Cataract Eye, Glaucomic Eye and Diabetic Retinopathic Eye using
+2 34 Online
+ResNet50 ML algorithm
+Unlocking the Potential of AdaBoost through In-Depth Study of its Efficiency in Electrical
+3 62 Online
+Fault Detection
+4 245 Classification of Foliar Diseases in Apple Tree using Neural Network Online
+Machine Learning Based Brain Tumor Detection and Classification Using MRI Scans with
+5 359 Online
+Convolutional Neural Networks
+6 674 CRYPTOCURRENCY PRICE PREDICTION USING OPTIMISED LSTM WITH GRU Online
+Session: Computing 2
+Date & Time: 10th August 2024 ; 8:45 am - 10:45 am
+Subject area: WSN & Data Communication
+S No Paper ID Paper Title Presentation Mode
+Energy Efficient Clustering Protocol for Network Lifetime Enhancement in Wireless Body
+1 63 Online
+Area Network
+Enhancing Urban Living with MFO based Sensor Node Localization for Outdoor Parking
+2 108 Online
+System
+Performance Comparison of Ryu Controller in Different SDN-Enabled Data Center
+3 124 Online
+Topologies
+4 132 Dual Heuristic Task Classifier Scheduling for Cloud Environment Online
+5 157 Enhancing Trust and Transparency with Blockchain-Powered Remote Electronic Voting Online
+6 376 Quantum computing: Cryptographic perspective Online
+Session: Computing 3
+Date & Time: 10th August 2024 ; 8:45 am - 10:45 am
+Subject area: Artificial Intelligence & Machine Learning
+S No Paper ID Paper Title Presentation Mode
+1 13 Deep Learning-Based Plant Disease Classification Using VGG-16 Online
+2 119 lung cancer prediction using different CNN models Online
+3 147 Integration of AI-ML with Intelligent Digital Twins: A Comprehensive Review Online
+4 344 Violence Detection Using Convolution Neural Network And Long Short Term Memory Online
+DiffNet: An EEG-based Lie Detection framework by Integrating Stockwell Transform with
+5 1025 Online
+CNN-DTLSTM using ERP P300 signals
+
+--- Page 7 ---
+Session: Computing 4
+Date & Time: 10th August 2024 ; 3:45 pm - 5:45 pm
+Subject area: Artificial Intelligence & Machine Learning
+S No Paper ID Paper Title Presentation Mode
+Dynamic ABS Placement: Using Human Mobility Predictions for Adaptive UAV
+1 184 Offline
+Trajectories
+Machine Learing Classification Approach for Empirical Analysis of Therapeutic Drug
+2 191 Offline
+Monitoring
+3 278 Ensembling Naive Bayes and Random Forest for Lung Cancer Prediction Offline
+4 909 Prediction of Employee Attrition Offline
+EmoRoberta-base: Enhancing Mental Well-being through Emotional Analysis and
+5 1179 Offline
+Personalized Recommendations
+6 1180 Credit Card Fraud Detection Using Machine Learning Models Offline
+Session: Computing 5
+Date & Time: 10th August 2024 ; 3:45 pm - 5:45 pm
+Subject area: Blockchain & Image Processing etc.
+S No Paper ID Paper Title Presentation Mode
+1 110 A Non Comparison Sorting Algorithm BitSort Offline
+Semantic Segmentation of Brain Tumor Images using Attention-based Residual U-Net
+2 197 Offline
+Model
+3 883 Enhancing Social Media Security : A Blockchain Approach Offline
+4 913 Donation Based Crowdfunding Application Offline
+Optimizing Intrusion Detection in WSNs: A Data-Driven Analysis of Signature-Based
+5 1148 Offline
+Intrusion Detection Systems
+Session: Computing 6
+Date & Time: 10th August 2024 ; 3:45 pm - 5:45 pm
+Subject area: Artificial Intelligence & Machine Learning
+S No Paper ID Paper Title Presentation Mode
+Utilization of Cutting-Edge Sequential CNN Models for Precise Classification of Coffee
+1 53 Online
+Leaf
+2 172 A Novel deep learning model for rainfall prediction in new delhi Online
+Multitudinous Transfer Learning Based Yield Prediction of Paddy by Enhancing
+3 178 Online
+Sustainable Smart Agriculture
+Advancements in Hand Gesture and Sign Language Recognition Using BiLSTM- SoftMax
+4 272 Online
+and Deep-Learning
+5 362 Predictive Modeling for Critical Defects Using CNN-Random Forest Fusion Online
+6 439 IoT-Based Crop Recommendation Using Deep Learning Online
+
+--- Page 8 ---
+Session: Computing 7
+Date & Time: 11th August 2024 ; 8:45 am - 10:45 am
+Subject area: IOT & Image Processing
+S No Paper ID Paper Title Presentation Mode
+1 71 DeepSynthRetina: A Vision-Based Model for Synthetic Fundus Image Generation Online
+2 269 AGRICULTURAL MONITORING SYSTEM USING IMAGE RECOGNITION Online
+3 275 IoT Implementation in Traffic Light Control Systems Online
+Development and Implementation of an Arduino-Based Celestial Object Tracking System
+4 659 Online
+Utilizing Additively Manufactured Components
+Intelligent Systems for Chronic Disease Management: Integrating IOT and AI for
+5 1055 Online
+Enhanced Delivery of Healthcare
+Session: Computing 8
+Date & Time: 11th August 2024 ; 8:45 am - 10:45 am
+Subject area: Artificial Intelligence & Machine Learning
+S No Paper ID Paper Title Presentation Mode
+1 76 Innovative Approach to Predicting Sheet Metal Narrow Strip Defects: CNN-SVM Harmony Online
+AIR SUSPENDED PARTICLE MEASUREMENT[ASPM] IN DOWN HILL AREAS USING DEEP
+2 173 Online
+LEARNING TECHNIQUE
+3 186 Advancements in Deep Learning Techniques for Robust Detection of DeepFakes Online
+Improved Molecular Binding Affinity Prediction using Deep Learning through Integration
+4 208 Online
+of Chemical Structure
+DRL-iCloud: Deep Reinforcement Learning Based Real-Time Task Scheduling in Integrated
+5 227 Online
+Cloud
+Advanced Disease Classification of Rutabaga plant using CNN-SVM: Enhancing Early
+6 396 Online
+Detection and Precision Agriculture
+Session: Computing 9
+Date & Time: 11th August 2024 ; 8:45 am - 10:45 am
+Subject area: Artificial Intelligence & Machine Learning
+S No Paper ID Paper Title Presentation Mode
+The CNN-SVM Fusion for Improved Classification: A Revolutionary Approach to the
+1 85 Online
+Diagnosis of Jackfruit Leaf Disease
+Synergistic Approach to Predicting Cutting Defects in Broad Strip Sheet Metal: CNN-SVM
+2 136 Online
+Integration
+Deep Learning-Based Weapon Detection in Video Streams with Improved LSTM (I-LSTM)
+3 205 Online
+Models
+4 231 Active Learning for Document Analysis - A Conceptual Framework of AL Scenarios Online
+5 312 Breast Cancer Prediction Using Decision Tree, Random Forest And KNN Algorithms Online
+An Enhanced Approach to Recognize and Categorize Diseases Found in Mango Leaves
+6 957 Online
+Using Efficient-Net Architecture
+
+--- Page 9 ---
+Session: Computing 10
+Date & Time: 11th August 2024 ; 1:45 pm - 3:45 pm
+Subject area: Artificial Intelligence / Machine Learning & Blockchain
+S No Paper ID Paper Title Presentation Mode
+Design and Development of Deep Fake Image and Video Detection using Deep Learning
+1 130 Online
+Algorithm
+2 225 Defect Detection Refinement: The Synergy of CNN-RF for Casting Quality Enhancement Online
+Advancing Neuro-Oncology with Multiclass Brain Tumour Classification using Pre-trained
+3 436 Online
+ResNet50 Model
+Analyzing Amazon Product Reviews using Machine Learning and Natural Language
+4 1095 Online
+processing Techniques
+A secure and robust information transit management technique for cloud in
+5 1134 Online
+Collaborative Environment
+Session: Computing 11
+Date & Time: 11th August 2024 ; 1:45 pm - 3:45 pm
+Subject area: Artificial Intelligence & Machine Learning
+S No Paper ID Paper Title Presentation Mode
+1 54 AI-Powered Maize Analysis by Exploring InceptionV3 CNN Applications Online
+2 101 Audio Sentiment Detection using a Hybrid Analysis Model Online
+Machine Learning based Security Enhancement Framework for Software Defined
+3 133 Online
+Networks
+4 458 Predictive Modeling for Casting Impurity Defects Using CNN-Random Forest Fusion Online
+A Comparative Analysis of Machine Learning Techniques for Emotion Detection: A
+5 805 Online
+Performance Evaluation Study
+6 910 Real-Time Student’s Emotion Recognition Online
+Session: Computing 12
+Date & Time: 11th August 2024 ; 1:45 pm - 3:45 pm
+Subject area: Artificial Intelligence & Machine Learning
+S No Paper ID Paper Title Presentation Mode
+Studying the Influence of Maternal Nutritional Status on Offspring Low Birth Weight
+1 152 Online
+Prediction Using Machine Learning
+PREDICTIVE FORECASTING OF STUDENTS’ PERFORMANCE UTILIZING MACHINE LEARNING
+2 206 Online
+TECHNIQUES
+3 239 Optimizing PCU Values at Roundabouts Using PSO-Based Machine Learning Algorithm Online
+4 427 Deep Learning for Quality Assurance in Casting Production: ResNet152V2 Approach Online
+5 1081 Enhancing Lung Cancer Classification Using CNN and SVM Methods Online
+
+--- Page 10 ---
+Session: Computing 13
+Date & Time: 11th August 2024 ; 1:45 pm - 3:45 pm
+Subject area: Artificial Intelligence & Machine Learning
+S No Paper ID Paper Title Presentation Mode
+Smote Analysis and Bankruptcy Data Equalisation Machine Learning Applications Using
+1 56 Online
+Classification Methodology
+2 236 Enhancing Cardiovascular Risk Prediction with Machine Learning Model Online
+A Novel Hybrid Model for Printed Circuit Board Defect Classification: CNN Meets Random
+3 391 Online
+Forest
+4 591 Detection of Antenatal Health Risk Level Using Machine Learning Algorithm Online
+Improving performance of Machine Learning Algorithm using FAMD on Coronary Artery
+5 812 Online
+Disease
+
+--- Page 11 ---
+ICCCCM 2024 : Track Session Details
+Track: Communication
+Session: Communication 1
+Date & Time: 10th August 2024 ; 8:45 am - 10:45 am
+Subject area: Antenna
+S No Paper ID Paper Title Presentation Mode
+Modified Rectangular-Patch Quad-Port Flexible-MIMO Antenna Generating Four-Narrow Bands for
+1 787 Online
+Future IoT and 5G-FR2 Wireless Band Applications
+Defected I-Shaped Patch with Fountain-Pen Nib Slot And Partial-Ground Four-Port MIMO Antenna for
+2 806 Online
+Ku-Band Applications
+A Tri-Band Four-Port MIMOTB Antenna with Applications Including n48, n77, n78, n79, Satellite: Uplink-
+3 866 Online
+Downlink and Ku-Band Fixed-Satellite Broadcast Service
+An Enhanced Inset-fed Rectangular Microstrip Patch Antenna with Parasitic Structures and Slots for Ka-
+4 1065 Online
+Band and 28GHz mmWave Deployments
+A Noval Modified Dual-Band Microstrip Patch Antenna with Different Slots for V-Band and Ka-Band
+5 1114 Online
+mmWave Applications
+6 1140 Tera Hertz MIMO Antenna for Cutting-Edge Wireless Applications Online
+Session: Communication 2
+Date & Time: 10th August 2024 ; 3:45 pm - 5:45 pm
+Subject area: Electronics & Bio-Instrumentation
+S No Paper ID Paper Title Presentation Mode
+1 32 Frequency and Time domain analysis of the EEG signals in case of Schizophrenic patients Online
+2 187 Simulation of ultra-compact silicon nanowire FETs with Quantum ATK Online
+3 194 A NOVEL DESIGN OF REVERSIBLE ADDER - SUBTRACTOR CIRCUIT USING IBM QISKIT Offline
+4 782 Energy Saving Model for Railway Signalling using Wireless Sensor Networks Offline
+A computationally efficient privacy-preserving authenticated key agreement scheme for TMIS Based on
+5 996 Offline
+ECC
+6 1084 A Comparative Study of Low Power Digital Circuits Using CMOS and QCA Reversible Logic Gates Offline
+Session: Communication 3
+Date & Time: 11th August 2024 ; 8:45 am - 10:45 am
+Subject area: Communication
+S No Paper ID Paper Title Presentation Mode
+1 89 Bidirectional and Symmetric Next Generation PON Incorporating Fronthaul FSO links for Beyond 5G Online
+2 602 FIR-FSOC IN CHALLENGING ATMOSPHERIC CONDITIONS CONSIDERING VARIOUS MODULATION SCHEME Online
+TWIN CORE GOLD COATED PHOTONIC CRYSTAL FIBER TEMPERATURE SENSOR BASED ON SURFACE
+3 739 Online
+PLASMON RESONANCE
+Liquid filled Hexagonal photonic crystal fiber based on chalcogenide glass for mid-infrared
+4 740 Online
+supercontinuum generation
+5 981 Adaptive Differential Evolution-Based Equalizer for Next Gen Wireless Channels Online
+
+--- Page 12 ---
+Session: Communication 4
+Date & Time: 11th August 2024 ; 8:45 am - 10:45 am
+Subject area: Antenna & Satelline Communication
+S No Paper ID Paper Title Presentation Mode
+1 210 Parametric Analysis of DGS Based Sub-6 GHz Antenna for WiFi Communication Offline
+2 641 C and Inverted-C Shaped Multi-band Metamaterial Absorber Offline
+Eight-Port MIMO8-P Antenna Printed on Flexible-Substrate for Multiple-Wireless Applications in WLAN-
+3 867 Online
+mmWave
+4 955 Design and Implementation of direct S-band telemetry data receiver using SDR Offline
+5 1119 Wide band Reconfigurable THz MIMO Antenna with Enhanced Isolation for 5G/6G Applications Offline
+Session: Communication 5
+Date & Time: 11th August 2024 ; 1:45 pm - 3:45 pm
+Subject area: Antenna & Electronics etc.
+S No Paper ID Paper Title Presentation Mode
+1 718 Implementation of 8 bit Digital Comparator with Low Power and Low Area for High Speed Applications Online
+2 808 A mm-Wave Deca-band Two-Port MIMO Antenna with High Resonance at 28GHz (n257 & n261Bands) Online
+Eight-Port MIMOWiMAX/XSS Antenna Printed on Thin-Substrate for Multiple-Wireless Applications in
+3 868 Online
+WiMAX-X Band Satellite System
+4 930 Delay models for RLCG Global Interconnect Based on Single and Two Pole Analysis Online
+5 1018 Performance Evaluation of Energy Detector Based Spectrum Sensing in Cognitive Radio Online
+
+--- Page 13 ---
+ICCCCM 2024 : Track Session Details
+Track: Materials
+Session: Materials 1
+Date & Time: 10th August 2024 ; 8:45 am - 10:45 am
+Subject area: Material Sc.
+S No Paper ID Paper Title Presentation Mode
+1 195 Nanofiber based Optical Sensor for Hydrogen Peroxide Using Carbon Quantum Dots Online
+Tailoring CZTSSe Solar Cells: Exploring Absorption Layer Thickness for Enhanced
+2 316 Online
+Photovoltaic Performance
+Development and Evaluation of RF MEMS Switch Utilizing Bimorph Actuator Technology
+3 413 Online
+for Enhanced Ohmic Performance
+Optimizing Cs-Perovskite Performance through Defect Optimization: SCAPS-1D Simulation
+4 455 Online
+Study
+An investigation on Radiation Shielding Properties of (1-x) B2O3-xBi2O3 (0.80>x>0.20)
+5 638 Online
+Glasses
+Effect of non-local micropolar thermoelasticity with initial stress in the context of dual
+6 695 Online
+phase lag in thermodynamical interactions
+Session: Materials 2
+Date & Time: 11th August 2024 ; 1:45 pm - 3:45 pm
+Subject area: Material Sc.
+S No Paper ID Paper Title Presentation Mode
+Investigation of properties of Aluminium metal matrix composite reinforced by Aluminium
+1 267 Online
+oxide using ANSYS
+Analysis of Mass Attenuation Coefficient and other Parameters of Soil Samples at Gamma
+2 403 Online
+Ray Energy of 356-1275KeV
+Investigating the Influence of Cs-Based Perovskite Active Layer Thickness on Photovoltaic
+3 457 Online
+Parameters
+Effects of CuO, Co3O4 and Al2O3 Nanoparticles on the Dielectric Properties of Insulating
+4 715 Online
+Oils.
+5 825 Evaluation of ECAP's Impact on Mechanical Characteristics of Al-Zn Alloy Online
+Examination of the Microstructure and Mechanical Properties of As-Cast Al-Zn Alloy after
+6 1132 Online
+Heat Treatment

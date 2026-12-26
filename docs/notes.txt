@@ -1,0 +1,11 @@
+set OLLAMA_ORIGINS=*
+ollama serve
+
+python server.py
+
+
+
+
+python ingest.py
+
+#everytime new data

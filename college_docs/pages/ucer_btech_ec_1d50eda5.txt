@@ -1,0 +1,312 @@
+Source URL: https://www.united.ac.in/ucer/btech-ec.php
+Page Title: United College of Engineering & Research, Prayagraj
+==================================================
+
+## Academics
+
+Electronics & Communication Engineering
+
+##### The Department Of Electronics & Communication Engineering
+
+The Department of Electronics & Communication Engineering was established in 1998 to meet the growing requirement of quality education, training, and research in various areas of Electronics and Communication Engineering. The department aims to nurture students into skilled, knowledgeable, and have the life skills needed to lead organizations to success. In the past few years, technological advances have opened the doors for Electronics & Communication Engineers in advanced areas such as VLSI technology, Communication, robotics, signal processing, and the Internet of Things (IoT). Further, an Electronics & Communication Engineering degree also offers an excellent opportunity for advanced knowledge in artificial intelligence, machine learning, and other analytical disciplines. Electronics & Communication Engineering students also get an excellent opportunity to learn, design, and develop smart cities, smart agriculture, smart health systems, and many other emerging applications. With cutting-edge learning opportunities and faculty of the highest professional standards, we carefully ensure active industry-academia collaborations that provide exposure to the students with specialized knowledge and practical skills.
+The Department of ECE has state-of-the-art laboratories, infrastructure, faculty with the highest professional standards, a carefully crafted curriculum, active industry-academia collaborations, and global exposure. We provide students with specialized knowledge and practical skills, enabling them to make groundbreaking discoveries.
+
+### Visit ECE Department Virtually!
+
+Explore our cutting-edge labs, innovative classrooms, and vibrant campus life from anywhere.
+
+#### ENGINEERING
+
+- Computer Science & Engineering
+- Electronics & Communication Engineering
+- Electrical Engineering
+- Mechanical Engineering
+- Civil Engineering
+
+#### Vision & Mission
+
+Nurturing individuals for their “Career” and “Life” through applied Knowledge in Electronics and Communication Engineering, Research & Ethical Values.
+- M1 : To impart theoretical foundation and practical skills for the design & development of electronics and communication engineering system for lifelong learning.
+- M2 : To prepare students for emerging trends in electronics and communication engineering and interpersonal skills.
+- M3 : To develop research interest amongst faculty and students by providing the desired environment, capable of meeting the relevant & timely needs of the society.
+- M4 : To cultivate entrepreneurial skills, leadership qualities and ethical values among students to meet the present industry requirements.
+
+#### PEOs
+
+- PEO1  : Graduates will be able to design & analyze practical engineering system relating to industrial application & research.
+- PEO2  : Exhibit professionalism, ethical attitude & team work to meet out the future technological needs and upcoming research challenges.
+- PEO3  : Graduates will be able to transform themselves into future entrepreneurs & leaders for the emerging trends in engineering for the benefit of the society & mankind.
+
+#### Program Outcomes(POs)
+
+- PO - 1. Engineering Knowledge : Apply knowledge of mathematics, natural science, computing, engineering fundamentals and an engineering specialization as specified in WK1 to WK4 respectively to develop to the solution of complex engineering problems.
+- PO - 2. Problem Analysis : Identify, formulate, review research literature and analyze complex engineering problems reaching substantiated conclusions with consideration for sustainable development. (WK1 to WK4).
+- PO - 3. Design/Development of Solutions : Design creative solutions for complex engineering problems and design/develop systems/components/processes to meet identified needs with consideration for the public health and safety, whole-life cost, net zero carbon, culture, society and environment as required. (WK5).
+- PO - 4. Conduct Investigations of Complex Problems : Conduct investigations of complex engineering problems using research-based knowledge including design of experiments, modelling, analysis & interpretation of data to provide valid conclusions. (WK8).
+- PO - 5. Engineering Tool Usage : Create, select and apply appropriate techniques, resources and modern engineering & IT tools, including prediction and modelling recognizing their limitations to solve complex engineering problems. (WK2 and WK6)
+- PO - 6. The Engineer and The World : Analyze and evaluate societal and environmental aspects while solving complex engineering problems for its impact on sustainability with reference to economy, health, safety, legal framework, culture and environment. (WK1, WK5, and WK7).
+- PO - 7.  Ethics : Apply ethical principles and commit to professional ethics, human values, diversity and inclusion; adhere to national & international laws. (WK9) .
+- PO - 8. Individual and Collaborative Team work : Function effectively as an individual, and as a member or leader in diverse/multi-disciplinary teams.
+- PO - 9. Communication : Communicate effectively and inclusively within the engineering community and society at large, such as being able to comprehend and write effective reports and design documentation, make effective presentations considering cultural, language, and learning differences.
+- PO - 10. Project Management and Finance : Apply knowledge and understanding of 
+engineering management principles and economic decision-making and apply these 
+to one’s own work, as a member and leader in a team, and to manage projects and 
+in multidisciplinary environments.
+- PO - 11. Life-Long Learning : Recognize the need for, and have the preparation and ability 
+for i) independent and life-long learning ii) adaptability to new and emerging 
+technologies and iii) critical thinking in the broadest context of technological change. 
+(WK8).
+
+#### Program Specific Outcomes (PSOs)
+
+- PSO - 1 : An ability to demonstrate knowledge of Electronics Engineering, Semiconductor Technology, Integrated Circuits and VLSI.
+- PSO - 2 : An ability to associate the learning of basic & advanced courses in the field of
+											Communication systems Engineering, Digital systems and Signal Processing along
+											with computing skills for successful engineering practices.
+- PSO - 3 : An ability to design and analyze the concept and applications in the field of Antenna & Wave Propagation, Embedded and Control systems.
+
+#### Head OF Deparment
+
+# Prof. (Dr.) Nandita Pradhan
+
+# Designation : Dean Students Welfare, UCER 
+HoD ECE and CRT,
+
+# Qualification : B.E., (ECE), M.E. (ECE) and PhD (ECE)
+
+# Working Experience : 22 Year
+
+# Areas of Specialization : Bioinstrumentation, Bio medical engineering, Communication Systems.
+
+Welcome to the Department of Electronics & Communication Engineering! We proudly offer a 4-year B.Tech program tailored for aspiring engineers in this dynamic field. Our dedicated faculty, composed of highly educated and experienced professionals, is passionate about fostering student success.
+We go beyond the standard curriculum by providing valuable mentorship for competitive exams such as GATE, CAT, and various PSU examinations. Our students, known for their intelligence and motivation, are well-equipped for careers in the Electronics, Communication, and AI industries, thanks to hands-on experience with cutting-edge technologies.
+To enhance placement opportunities, we offer comprehensive training programs, including Campus Recruitment Training (CRT), Personality Development Programs (PDP), and Communication Classes. Our curriculum also features competitive exams, quizzes, and a range of co-curricular activities to enrich the student experience.
+The ECE department hosts a vibrant student-driven society known as “Illuminati,” where members can engage in innovative projects that resonate with industry needs and share their findings in respected peer-reviewed journals. Our students consistently excel, securing top positions within the university and landing roles in prestigious companies such as LG Electronics, Vivo Mobile, Nokia, Samsung, Ericsson, and ST Microelectronics.
+Best Wishes Prof. (Dr.) Nandita Pradhan Dean Students Welfare, UCER 
+HoD ECE and CRT,
+
+#### Faculty
+
+#### Syllabus
+
+ECE Syllabus - I th year | View
+ECE Syllabus - II th year | View
+ECE Syllabus - III th year | View
+ECE Syllabus - IV th year | View
+[PDF LINK] View -> download/ec/EC-Syllabus-1st-year.pdf
+View
+[PDF LINK] View -> download/ec/EC-Syllabus-2nd-year.pdf
+View
+[PDF LINK] View -> download/ec/EC-Syllabus-3rd-year.pdf
+View
+[PDF LINK] View -> download/ec/EC-Syllabus-4th-year.pdf
+View
+
+#### Newsletter
+
+The department of ECE Publish a regular newsletter to boost our entire achievements and plans by a few notches. Students and faculty are an integral part of the department, but there are many people outside campus grounds interested in what’s happening at the department. By offering a newsletter to a vast audience, our department expands its overall branding to various subsets of the external community, including potential recruiters and prospective students.
+Past Issue(s):
+- https://drive.google.com/file/d/10eh0ZCf0IonLhahhgrfYjBuQ-k8d05IQ/view?usp=drivesdk
+https://drive.google.com/file/d/10eh0ZCf0IonLhahhgrfYjBuQ-k8d05IQ/view?usp=drivesdk
+- https://drive.google.com/file/d/1Coj-dyGnUrwEcxILLul9BV53oWa2gx_g/view?usp=drivesdk
+https://drive.google.com/file/d/1Coj-dyGnUrwEcxILLul9BV53oWa2gx_g/view?usp=drivesdk
+- https://drive.google.com/folderview?id=1jCGlBmd3WbUIdIuGTWpNMSxCg3eW9NmV
+https://drive.google.com/folderview?id=1jCGlBmd3WbUIdIuGTWpNMSxCg3eW9NmV
+
+#### Academic Books
+
+#### Departmental Achievements
+
+- Technical chapted published in  prestigious "Taylor & Francis" published book  "Bioelectronics and Medical devices, Application & Technology"
+3. Dr. Venktesh Mishra 4. Mr. Chitranjan Dwivedi 5. Mr. Ravindra singh 6. Mr. Santosh Dubey
+- One week FDP in Six Sigma from IIT  Kanpur in month of february 2021.
+- One week FDP in Python  from IIT Kanpur in month of March 2021.
+- One week FDP in Cyber Security from IIT  Kanpur in month of march 2021.
+- One week FDP in Web Development from IIT  Kanpur in month of July 2021.
+- Attended a webinar on 5G in month of  july conducted by SIET, Prayagraj.
+- Completed NPTEL CERTIFICATION and FDP  course in Industrial IoT in JANUARY.
+- Completed NPTEL CERTIFICATION and FDP  course in MICROELECTRONICS CIRCUIT AND DEVICES in JANUARY.
+7. Mr. Satya Prakash Singh:
+- Paper title UWB Antenna for ITS Application  are now available in Springer book chapter in Lect. Notes Electrical Eng., Vol.  777, Amit Dhawan et al: RECENT TRENDS IN ELECTRONICS AND COMMUNICATION,  978-981-16-2760-6, 501569_1_En (102)
+8. Mr. Vijit Srivastava:
+- Paper Published in  IJRTE  volume - 9 Issue - 6 March 2021 (Scopus Indexed)
+- Paper Published in  IJRAR Volume 8 Issue 2 June 2021
+- Organising  Toycathon 2021 (event organiser/ SOP) supported by seven ministries of  India.
+- Proposal Submitted to  AKTU for making the UCER as an Incubation center in march 2021(Proposal  accepted by AKTU)
+- Proposal submitted to  EDII Ahmedabad for joint collaboration of conducting entrepreneurship culture  in UCER.
+- Coordinator of IIRS -  ISRO sponsored online certificate courses in UCER (UCER is one of the  registered center for online courses of IIRS-ISRO)
+- Coordinator of NISP (  already sent the details of progress work of UCER for the last three months to  AICTE.)
+9. Mr. Tusar, Mr. Ravi Srivastava, Mr. Nitendra Tiwari
+- Co author in book  (Title: Industrial Control Systems: Theory  and Applications) , which will be published by Scrivener Publishing LLC, 100  Cummings Center, Suite 541J, Beverly,   Massachusetts   01915-6106,  imprint of WILEY and it will also be submitted for indexing in Web of  Science/SCOPUS
+10. Mr. Ravindra Singh
+Published a research paper in the esteemed journal IEEE Transactions on Plasma Science.
+
+#### Departmental Society
+
+The ECE department constitutes a departmental society named as Illuminati beyond the classroom. Illuminati is an essential aspect of student activities. it acts as a platform for the dissemination of knowledge through various events, activities, workshops, and discussions, while on the hand, it brings together students from multiple disciplines to work together.
+
+#### Departmental Activities
+
+Date | Activity | Topic | Name of Organization | Resource Person | Target Audience | No. of Participants
+April 2016 April 2017 April 2018 April 2019 | Awiskar/Udgam core technical event of    UCER | 1. Prototype working technical    project/Model competition. 2. Startups contest. 3. Students Conference. | UGI PRAYGRAJ | Mr. Vijit Srivastava | Open for all branches of B.Tech | 80 in 2016 200 in 2017 300 in 2018 500 in 2019
+Nov 2018 Nov 2019 | Workshop | Kalam    Startup Parikrama | UCER PRAYGRAJ | Mr. Vijit Srivastava | Open for all branches of B.Tech | 200 in 2018 200 in 2019
+Feb 2020 | Workshop | Kalam    Master Class | UCER PRAYGRAJ | Mr. Vijit    Srivastava | Open for all branches of B.Tech | 500
+1st to 5th May    2018 | FDP | Wavelet Theory and its Application in Signal    and Image Processing | UCER PRAYGRAJ | Mr. Vijit    Srivastava | Faculty of Electronics &    Communication Department | 50
+20th July to 25th July 2020 | STTP | Advanced Next Generation Wireless    Technique | UCER PRAYGRAJ | Mr. Vijit Srivastava | Faculty of Electronics &    Communication Department | 80
+11/12/2020 | IGNITRA | Quiz event | UCER PRAYGRAJ | Mr. S. P. Singh | Students of EC Dept. | 50
+15/7/2021 to 1/9/2021 | Industrial    Training | Training on Orcade, Xilinx,  software | UCER PRAYGRAJ | Mr. Venktesh    Mishra | Students of EC Dept. | 50
+10/8/2020 to 15/9/2020 | Industrial    Training | Xilinx, mini project design, prototype    various circuit model design | UCER PRAYGRAJ | Mr. Venktesh    Mishra | Students of EC Dept. | 50
+8/10/2019 | Workshop | Advanced Robotics | UCER PRAYGRAJ | Mr. Vijit    Srivastava | Students of EC Dept. | 100
+10/10/2018 | Workshop | Line follower & Robotics &    Arduino | UCER PRAYGRAJ | Mr. Manish Rai | Students of EC Dept. | 100
+
+#### Industry Academia Interaction
+
+An industrial visit is a part of the activity of engineering & technology, whereby students visit industries and get an insight into the technology implemented in the industry. Industrial visit is considered as one of the practical methods of teaching. Moreover, an industrial visit provides an exposure to students about practical working environment. Electronics & Communication department regularly plans industrial visits as an activity to get practical knowledge after the theoretical study in Electronics Engineering.
+Industrial Visit of ECE students in
+- ITI Mankapur
+- IFFCO Phulpur
+- ISTRAC-ISRO Lucknow
+- UPPCL Thermal Power Plant Anpara
+
+#### PLACEMENTS
+
+Students of ECE are placed in top MNCs like Infosys, LG Soft, Vivo Mobile, TCS, and many more.
+Session | Total no.    of Students in Final Year | No. of    Placed Students | Placement    Percentage (%)
+2015-2019 | 110 | 53 | 48.18
+2016-2020 | 57 | 38 | 66.66
+2017-2021 | 65 | 48 | 73.85
+2018-2022 | 75 | 60 | 80(Till    Now)
+Session
+Total no.    of Students in Final Year
+No. of    Placed Students
+Placement    Percentage (%)
+2015-2019
+110
+53
+48.18
+2016-2020
+57
+38
+66.66
+2017-2021
+65
+48
+73.85
+2018-2022
+75
+60
+80(Till    Now)
+
+#### LABS
+
+Mechanical Engineering Department laboratory is equipped with essential equipment as necessary to learning processes and as per guidelines of APJAKTU Lucknow.
+1. Computer Aided Engineering Graphics Lab (1 st Year)
+2. Workshop Practice Lab (1 st Year)
+3. Fluid Mechanics Lab(2 nd Year)
+4. Machine Drawing Lab-I & II    (2 nd Year)
+5. AT Lab   (2 nd Year)
+6. Material Science & Testing Lab     (2 nd Year)
+7. Machine Design Lab-I & II (3 rd Year)
+8. Refrigeration & Air Conditioning Lab  (3 rd Year)
+9. Theory of Machine Lab  (3 rd Year)
+10. Heat and Mass Transfer Lab  (3 rd Year)
+11. Automobile & IC Engine Lab (4 th Year)
+12. CAM Lab (4 th Year)
+13. Project Lab (4 th Year)
+14. Internet Lab  (All Year)
+
+#### Faculty Initiative for Online Learning
+
+S. No. | Event | Name | Award | Duration | Event Organizing Body
+1. | NPTEL Course | Remote Sensing and GPS | Ankit Gupta | Certificate | Feb to April 2018 | NPTEL
+2. | NPTEL Course | NON CONVENTIONAL ENERGY RESOURCES | Shailendra    Kumar Yadav | Certificate | 2019 | NPTEL
+3. | NPTEL Course | Electronic Waste Management | Ashish Kumar Pandey | Certificate | Jan 2020 to Feb 2020 | NPTEL
+
+#### Student Academic Achievements
+
+1. Ishita  Gupta of EC 3rd students got selected in hackwithinfy 2021 to  receive a job offer for the specialist programmer role at Infosys.
+2. 6  students of EC department has qualified in GATE 2021
+- Saurabh Singh
+- Saurabh Mehra
+- Nishant Srivastava
+- Ishita Gupta
+- Chandan Kumar Yadav
+- Siddhima Dwivedi
+3. 35 students of EC  department has participated in departmental training program list attach with this  file. 4. 59 out of 75  students of EC 3rd year has been enrolled in CRT training program  details attach with this file. 5. 48 out of 65  students of EC final year has been selected in various company details attach  with this file. 6. EC department also organized  various students enhancement program.
+- Workshop on Advanced IOT Applications
+- Illuminati society of EC department  organized the quiz program
+7. All  the final year students of EC department published their project in various reputed  journals details attach with this file.
+
+#### Student Activities
+
+Department of Civil Engineering, UCER, Prayagraj
+S.No. | Event | Name | Time(Date/ Month    /Year) | Event Organizing Body
+1. | Trainning | Skill Development | Third Year Students | Nov-19 | UCER
+2. | Seminar | White Topping in Road | 2nd and 3rd Year    Students | Sep-19 | Ultra Tech Cement Ltd
+3. | Samman Samaroh | 1st year B Tech Civil    Engineering | Third Year Students | Jul-19 | APJAKTU, Lucknow
+4. | Workshop | Survey Camp to    Haridwar | Third Year Students | Mar-19 | UCER
+5. | Visit | IIRS Dheradun | Third Year Students | Apr-18 | UCER
+6. | Visit | Survey of India | Third Year Students | Apr-18 | UCER
+7. | Workshop | Survey Camp to    Haridwar | Third Year Students | Mar-18 | UCER
+8. | Workshop | Survey Camp to    Haridwar | Third Year Students | Mar-17 | UCER
+9. | Workshop | LSDSS | Final Year Students | Oct-16 | MNNIT
+10. | Visit | IIRS Dheradun | Third Year Students | Apr-16 | UCER
+11. | Workshop | Survey Camp to    Haridwar | Third Year Students | Mar-16 | UCER
+
+#### ABOUT DEPARTMENT
+
+- Vision and Mission
+- PEOs
+- POs
+- PSOs
+- Head Of Deparment
+- Faculty
+- Syllabus
+- Newsletter
+- Academic Books
+- Achievements
+- Departmental Achievements
+- Departmental Society
+- Departmental Activities
+- Departmental Magazine
+- Gallery
+- Industry Academia Interaction
+- Labs
+- Placements
+- Student Academic Achievements
+- Student Activities
+- Faculty Initiative for Online Learning
+- Staff
+- Feedback/Survey Form
+SCHOLARSHIPS GIVEN BY UNITED
+PLACEMENTS OFFERED ON CAMPUS
+ALUMNI PAN INDIA
+STUDENTS OUR CAMPUS
+
+#### Corporate Office
+
+- United Tower 53, Leader Road, Allahabad, U.P. India.
+United Tower 53, Leader Road, Allahabad, U.P. India.
+- Phone : 0532-2402951-55 Toll Free No : 1800 3131 808
+Phone : 0532-2402951-55
+Toll Free No : 1800 3131 808
+- Email ID : info@united.ac.in
+Email ID : info@united.ac.in
+
+#### Campus Address
+
+- UPSIDC INDUSTRIAL AREA, NAINI, ALLAHABAD, U.P., 211010
+UPSIDC INDUSTRIAL AREA, NAINI, ALLAHABAD, U.P., 211010
+- Phone : +91-9999707942 Toll Free No : 1800 3131 808
+Phone : +91-9999707942
+Toll Free No : 1800 3131 808
+- Email ID : info@united.ac.in
+Email ID : info@united.ac.in
+
+#### Important Links
+
+- Vision & Mission
+- Detail As Per NBA
+- For Grievance Redressal Click Here
+- Feedback Facility - Faculty & Students (AICTE Portal)
+© 2025 United College of Engineering & Research all right reserved

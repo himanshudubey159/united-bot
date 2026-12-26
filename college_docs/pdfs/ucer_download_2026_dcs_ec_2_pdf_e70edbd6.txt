@@ -1,0 +1,807 @@
+Source URL: https://www.united.ac.in/ucer/download/2026/DCS-EC-2.pdf
+==================================================
+
+--- Page 1 ---
+NATIONAL BOARD OF ACCREDITATION
+Data Capturing Points of the Program Applied for NBA Accreditation–Tier I/II UG(Engineering) Institute Programs
+Program Name :Electronics & Communication Engineering Discipline: Engineering &Technology
+Level: Under Graduate Tier:2
+ApplicationNo:11374 DateofSubmission:10-01-2026
+PARTA-Profile of the Institute
+A1.NameoftheInstitute:UnitedCollegeofEngineering&Research
+YearofEstablishment:1998 Location of the Institute: Prayagraj
+A2.InstituteAddress:UPSIDCIndustrialArea,Naini
+City: Allahabad State: UttarPradesh
+PinCode:211010 Website: www.united.ac.in
+Email: gaurav@united.ac.in Phone No (withSTDCode):0532-2402953
+A3.NameandAddressoftheAffiliatingUniversity(If any):
+Name of the University : Gautam Budh Technical University Lucknow City: Lucknow
+State: Uttar Pradesh Pin Code:0
+A4.TypeoftheInstitution:Self-SupportedInstitute
+A5.OwnershipStatus:Selffinancing
+A6. Details of all Programs being offered by the Institution:
+No. of UG programs: 8
+No. of PG programs: 4
+TableNo.A6.1:List of all programs offered by the Institute.
+Sr.No. Discipline Level of program Name of the program Year of Start Year of Closed Name of The Department
+1 Engineering &Technology Diploma Civil Engineering 2022 -- Civil Engineering
+2 Engineering &Technology UG Civil Engineering 2008 -- Civil Engineering
+3 Engineering &Technology PG Computer Aided Design 2012 -- Mechanical Engineering
+Computer Science and Computer Science and
+4 Engineering &Technology UG 1998 --
+Engineering Engineering
+Computer Science and Computer Science and
+5 Engineering &Technology PG 2006 --
+Engineering Engineering
+Computer Science and Computer Science and
+6 Engineering &Technology UG Engineering(Artificial Intelligence 2021 -- Engineering(Artificial Intelligence
+& Machine Learning) and Machine Learning)
+Electrical &Electronics
+7 Engineering &Technology UG 1998 2022 Electrical Engineering
+Engineering
+8 Engineering &Technology UG Electrical Engineering 2009 -- Electrical Engineering
+
+--- Page 2 ---
+9 Engineering &Technology Diploma Electrical Engineering 2022 -- Electrical Engineering
+Electronics &Communication Electronics and Communication
+10 Engineering &Technology UG 1998 --
+Engineering Engineering
+Computer Science and
+11 Engineering &Technology UG Informatics Technology 1998 2023
+Engineering
+12 Engineering &Technology UG Mechanical Engineering 1998 -- Mechanical Engineering
+13 Engineering &Technology Diploma Mechanical Engineering 2022 -- Mechanical Engineering
+14 Engineering &Technology PG Power Electronics &Drives 2012 -- Electrical Engineering
+15 Management PG Masters in Business Administration 2009 -- Management
+A7. Programs to be considered for Accreditation vide this Application:
+TableNo.A7.1:List of programs to be considered for accreditation.
+Name of the Department Having Allied Departments Name of the Program Program Level
+Electronics and Communication Engineering No Electronics & Communication Engineering UG
+Mechanical Engineering No Mechanical Engineering UG
+TableNo.A7.2:Allied Department(s)totheDepartmentoftheprogramconsideredforaccreditationasabove. Cluster
+ID. Name of the Department (in table no.A7.1) Name of allied Departments/Cluster (for table no.A7.1)
+No Record
+PART-B: Program information
+TableNo.B1: Program details.
+B1. Provide the Required Information for the Program Applied For:
+A .List of the Programs Offered by the Department:
+YEAROF
+START /
+YEAROF NO.
+PROGRAM CLOSED YEAR OF AICTE/COMPETENT OFTIMESPRO
+PROGRAM APPLIEDL SANCTIONEDI INCREASE/DECREASE YEAR OF CURRENT AICTEAPPR AUTHORITY ACCREDITATIONS GRAMACCRE PROGRAM
+SR.NO. NAME EVEL NTAKE INTAKE(ifany) INCREASE/DECREASE INTAKE OVAL ARROVALDETAILS TATUS FROM TO DITED DURATION
+1 Electronics & UG 1998 / -- 90 Yes 2022 90 1998 Applying first time -- -- 4
+Communication
+Engineering
+Sanctioned Intake for Last Five Years for the Electronics & Communication Engineering
+Academic Year Sanctioned Intake
+2025-26 90
+2024-25 90
+2023-24 90
+2022-23 90
+2021-22 120
+2020-21 120
+2019-20 120
+
+--- Page 3 ---
+List of the Allied Departments/Cluster and Programs:
+B2. Detail of Head of the Department for the program under consideration:
+A. Name o f the HoD: Dr. Nandita Pradhan
+B. Nature of appointment: Regular
+C. Qualification: Ph.D
+B3. Program Details
+TableNo.B3.1:Admission details for the program excluding those admitted through multiple entry and exit points.
+Item(In formation to be provided cumulatively for all the 2019-
+2025-26 (CAY) 2024-25 (CAYm1) 2023-24 (CAYm2) 2022-23 (CAYm3) 2021-22 (CAYm4) 2020-21 (CAYm5)
+shifts with explicit headings, wherever applicable) 20(CAY
+m6)
+N=Sanctioned intake of the program (as per AICTE/Competent
+90 90 90 90 120 120 120
+authority)
+N1=Totalno.ofstudentsadmittedinthe1styearminustheno. of
+students, who migrated to other programs/ institutions plus no. 61 69 77 59 36 39 49
+of students, who migrated to this program
+N2=Numberofstudentsadmittedin2ndyearinthesamebatch via
+0 1 3 2 10 6 3
+lateral entry including leftover seats
+N3=Separate division if any 0 0 0 0 0 0 0
+N4=Totalno.ofstudentsadmittedinthe1styearviaall
+0 0 0 0 0 0 0
+supernumerary quotas
+Total number of students admitted in the program (N1 + N2 +
+N3+N4)- excluding those admitted through multiple entry and 61 70 80 61 46 45 52
+exit points.
+CAY=CurrentAcademicYear.CAYm1=CurrentAcademicYearMinus1CAYm2=CurrentAcademicYearMinus2.LYG=LastYearGraduate.LYGm1=LastYearGraduateMinus1.LYGm2=LastYearGraduateMinus 2.
+B4. Enrolment Ratio in the FirstYear
+TableNo.B4.1:Studentenrolmentratiointhe1styear.
+Yearofentry N (From Table 4.1) N1(From Table 4.1) N4(From Table 4.1) Enrollment Ratio [(N1/N)*100]
+2025-26 (CAY) 90 61 0 67.78
+2024-25 (CAYm1) 90 69 0 76.67
+2023-24 (CAYm2) 90 77 0 85.56
+Average [(ER1+ER2+ER3)/3]=76.67≡14.00
+B5. Success Rate of the Students in the Stipulated Period of the Program
+TableNo.B5.1:The success rate in the stipulated period of a program.
+(2021- (2020- (2019-
+Item
+22)LYG 21)LYGm1 20)LYGm2
+A*=(No.ofstudentsadmittedinthe1styearofthatbatchandthoseactuallyadmittedinthe2ndyearvialateralentry,plusthenumberofstudentsadmittedthroughmultipleentry(ifany)and separate division if
+130.00 126.00 123.00
+applicable, minus the number of students who exited through multiple entry (if any).
+B=No. of students who graduated from the program in the stipulated course duration 36.00 40.00 49.00
+
+--- Page 4 ---
+Success Rate (SR)= (B/A) * 100 27.69 31.75 39.84
+Average SR of three batches ((SR_1+SR_2+ SR_3)/3): 33.09
+B6.AcademicPerformanceoftheFirst-YearStudentsoftheProgram
+TableNo.B6.1: Academic Performance of the First-Year Students of the Program.
+Academic Performance CAYm1(2024-25) CAYm2(2023-24) CAYm3(2022-23)
+Mean of CGPA or mean percentage of all successful students(X) 6.58 6.59 6.96
+Y=Total no. of successful students 60.00 68.00 59.00
+Z=Total no. of students appeared in the examination 69.00 77.00 59.00
+API [X*(Y/Z)] 5.72 5.82 6.96
+Average API [(AP1+AP2+AP3)/3 ]: 6.17
+B7:Academic Performance of the Second Year Students of the Program
+TableNo.B7.1: Academic Performance of the Second Year Students of the Program.
+Academic Performance CAYm1(2024-25) CAYm2(2023-24) CAYm3(2022-23)
+X=(Meanof2ndyeargradepointaverageofallsuccessfulstudentsona10-pointscale)or(Meanofthepercentageofmarksofallsuccessfulstudentsin 2rd year/10)
+6.98 7.34 7.30
+Y=Total no. of successful students 69.00 60.00 36.00
+Z=Total no. of students appeared in the examination 71.00 61.00 38.00
+API [ X * (Y/Z) ] 6.78 7.22 6.92
+Average API [ (AP1+AP2 +AP3)/3 ] : 6.97
+B8.AcademicPerformanceoftheThirdYearStudentsofthe Program
+TableNo.B8.1: Academic Performance of the Third Year Students of the Program
+Academic Performance CAYm1(2024-25) CAYm2(2023-24) CAYm3(2022-23)
+X=(Meanof3rdyeargradepointaverageofallsuccessfulstudentsona10-pointscale)or(Meanofthepercentageofmarksofallsuccessfulstudentsin 3rd year/10)
+6.02 6.42 6.40
+Y=Total no. of successful students 60.00 36.00 40.00
+Z=Total no. of students appeared in the examination 60.00 36.00 41.00
+API [ X*(Y/Z) ]: 6.02 6.42 6.24
+Average API [ (AP1+AP2 +AP3)/3] :6.23
+B9. Placement, Higher Studies, and Entrepreneurship
+TableNo.B9.1: Placement, higher studies, and entrepreneurship details.
+Item LYG(2021-22) LYGm1(2020-21) LYGm2(2019-20)
+FS*= Total no. of final year students 130.00 126.00 123.00
+X=No. of students placed 33.00 37.00 47.00
+Y=No. of students admitted to higher studies 2.00 2.00 1.00
+Z= No. of students taking up entrepreneurship 1.00 1.00 1.00
+Placement Index(P) = (((X +Y+ Z)/FS) * 100): 27.69 31.75 39.84
+
+--- Page 5 ---
+Average Placement Index = (P_1+ P_2 + P_3)/3:33.09 Placement Index Points:
+PARTC: Faculty Details in Department and Allied Departments
+(Data to be filled in for the Department and Allied Departments)
+C1. Faculty details of Department and Allied Departments
+TableNo.C1:FacultydetailsintheDepartmentforthepast3yearsincludingCAY
+The date on
+Date of Experience
+Designation which Nature of
+Name of Highest Area of Joining in in years in
+at Time
+Present
+Designated Association(R Currently In case of
+ISHO
+Sr. No PAN No. University Joining in as Professor/ egular/Contra Associated NO, Date
+the Faculty degree Specialization this current Designation D?
+this Associate ct/Adhoc) (Y/N) of Leaving
+Institution institute
+Institution Professor if
+any
+Dr Ajay Dr A P J A K Biomedical
+1 XXXXXXX69A Ph.D 19/02/2003 22.9 Lecturer Professor 06/01/2025 Regular Yes No
+Sharma Technical University Instrumentation
+Lucknow
+Biomedical
+Dr. Nandita Dr A P J A K
+Instrumentation
+Associate
+2 XXXXXXX91C Ph.D and 17/07/2014 11.4 Professor 17/07/2018 Regular Yes Yes
+Pradhan Technical University Professor
+communication
+Lucknow
+system
+Dr.
+University of Nonconventional
+3 Venktesh XXXXXXX41F Ph.D 14/06/2006 19.6 Lecturer Professor 06/01/2025 Regular Yes No
+Allahabad energy resources
+Mishra
+Dr. H.P. R M L Awadh Associate
+4 XXXXXXX95R Ph.D VLSI Design 01/08/2013 12 Professor 01/08/2017 Regular No 31/07/2024 No
+Shukla University Faizabad Professor
+Dr. Brijesh
+Communication
+5 Kumar XXXXXXX26K Ph.D MNNIT Allahabad 01/08/2022 3.4 Professor Professor 01/08/2022 Regular Yes No
+System
+Singh
+Dr. Amit
+Microelectronics
+Associate
+6 XXXXXXX81D Ph.D IIIT, Allahabad & VLSI 01/08/2022 3.4 Professor 06/01/2025 Regular Yes No
+Singh Professor
+Fabrication
+Dr. Vijit University of Assistant Associate
+7 XXXXXXX42G Ph.D Power Quality 19/07/2008 17.4 19/07/2023 Regular Yes No
+Srivastava Allahabad Professor Professor
+Dr. Om
+Associate Associate
+8 Krishan XXXXXXX04D Ph.D DTU VLSI Design 20/08/2024 1.3 Regular Yes No
+Professor Professor
+Gupta
+Chitrajan Assistant
+9 XXXXXXX71G M.Tech KSOU, Karnataka Digital System 03/08/2007 18.4 Lecturer Regular Yes No
+Dwivedi Professor
+Amitabh Embedded& Assistant
+10 XXXXXXX31A M.Tech Kallinga University 16/07/2009 16.4 Lecturer Regular Yes No
+Srivastava VLSI Design Professor
+Communication,
+Assistant
+11 Tushar XXXXXXX00Q M.E. RGPV,Bhopal Control 21/07/2008 17.4 Lecturer Regular Yes No
+Professor
+&Networking
+
+--- Page 6 ---
+Santosh DrAPJAKTechnical Assistant
+12 XXXXXXX87A M.Tech VLSI Design 18/01/2008 17.10 Lecturer Regular Yes No
+Dubey University Lucknow Professor
+Satya Communication
+Assistant
+13 Prakash XXXXXXX09J M.Tech SHUATS,Naini Systems 16/07/2008 17.4 Lecturer Regular Yes No
+Professor
+Singh Engineering
+Sandeep Power Electronics Assistant Assistant
+14 XXXXXXX42A M.Tech MNNIT Allahabad 21/07/2011 14.4 Regular Yes No
+Kanaujia and Drives Professor Professor
+Ravi Digital Electronics Assistant
+15 XXXXXXX16B M.Tech KNIT,Sultanpur 27/01/2011 14.10 Lecturer Regular Yes No
+Srivastava & System Professor
+Vineet
+DrAPJAKTechnical Communication Assistant
+16 Bhusan XXXXXXX88H M.Tech 16/07/2008 17.5 Lecturer Regular Yes No
+University Lucknow System Professor
+Saran
+Microcontrollers &
+MohitS Assistant Assistant
+17 XXXXXXX18B M.Tech DAVV,Indore Advanced 25/07/2012 13.4 Regular Yes No
+axena Professor Professor
+Processors
+Ram
+Dr APJAK Technical Wireless sensor Assistant Assistant
+18 Krishan XXXXXXX03N M.Tech 27/11/2020 5 Regular Yes No
+University Lucknow Network Professor Professor
+Sharma
+Pooja University of Communication Assistant Assistant
+19 XXXXXXX35L M.Tech 25/07/2012 13.4 Regular Yes No
+Jaiswal Allahabad System Professor Professor
+Shatrughan
+Dayal Bag
+Engineering Assistant Assistant
+20 XXXXXXX14P M.Tech EducationalI 04/01/2021 4.11 Regular Yes No
+Mishra Systems Professor Professor
+nstitution
+RKDF Institute of
+Tilak Assistant Assistant
+21 XXXXXXX21R M.Tech Science and Digital System 20/08/2023 1.4 Regular Yes No
+Saxena Professor Professor
+Technology,Bhopal
+Bhupesh
+Assistant Assistant
+22 Chandra XXXXXXX57K M.Tech RTUKota Digital System 04/07/2025 0.5 Regular Yes No
+Professor Professor
+Kushwaha
+Mohd.
+NITTTR, Wireless sensor Assistant
+23 Shariq XXXXXXX23N M.Tech 21/07/2011 14.4 Lecturer Regular Yes No
+Chandigarh Network Professor
+Mahboob
+Dr.
+F
+In
+S
+s
+A
+tit
+E
+ut
+IH
+eo
+E
+f
+(
+P
+M
+h
+o
+y
+s
+s
+c
+ic
+o
+s
+w
+Network Associate Associate
+24 Himanshu XXXXXXX91K Ph.D 20/10/2021 3.9 20/10/2021 Regular No 31/07/2025 No
+&Technology) Anaalysis Professor Professor
+Rai
+Moscow
+Nitendra DrAPJAKTechnical Assistant
+25 XXXXXXX35Q M.Tech Power Electronics 21/07/2011 13 Lecturer Regular No 31/07/2024 No
+Kumar University Lucknow Professor
+Dr.Ranjeet AMITYUNIVERSIT BiomedicalApplic Assistant
+26 XXXXXXX28H Ph.D 01/02/2010 15.6 Lecturer Regular No 31/07/2025 No
+Pathak Y ation Professor
+Dr.
+THzAntennaDesi Assistant
+27 Ravinder XXXXXXX10B Ph.D NITPatna 10/03/2007 18.10 Lecturer Regular Yes No
+gn Professor
+Singh
+
+--- Page 7 ---
+Dr. Sweta University of
+Electronics and
+Assistant Assistant
+28 XXXXXXX40G Ph.D Communication 28/08/2023 0.11 Regular No 30/07/2024 No
+Singh Allahabad Professor Professor
+Science
+Geograhic
+Dr. Mukesh Information Assistant Assistant
+29 XXXXXXX33C Ph.D MNNIT 24/07/2023 1 Regular No 08/08/2024 No
+Kumar System (GIS) & Professor Professor
+Remote Sensing
+TableNo.C2:FacultydetailsofAlliedDepartmentsforthepast3yearsincludingCAY.
+C2. Student-Faculty Ratio (SFR)
+No. of UG(Engineering) programs in Department including allied departments/ clusters (UGn):
+UG1=1stUGprogram
+UGn=nth UG program
+B=No.ofStudentsinUG2ndyear(ST)
+C=No.ofStudentsinUG3rdyear(ST)
+D= No. of Students in UG 4th year (ST)
+No. of PG (Engineering) programs in Department including allied departments/ clusters (PGm):
+PG1=1st PG program.
+PGm=mth PG program
+A= No. of Students in PG 1st year
+B=No.ofStudentsinPG2ndyear
+Student Faculty Ratio (SFR) = S/F
+S= No. of students of all programs in the Department including all students of allied departments/clusters.
+No. of students (ST)=Sanctioned Intake (SA)+Actual admitted students via lateral entry including leftover seats (L) if any (limited to 10 % of SA)
+Studentswhoadmittedundersupernumeraryquotas(SNQ,EWS,etc)willnotbeconsideredincalculatingSFRvalue.Thosestudentsareexempted.
+F=Total no .of regular or contractual faculty members (Full Time) in the Department, including allied departments/clusters (excluding first year faculty (The faculty members who have a100%teachingload in the first-year courses)).
+No.ofUGProgramsintheDepartment1No.ofPGProgramsintheDepartment0 Table
+No.C2.1: Student-faculty ratio.
+Description CAY(2025-26) CAYm1(2024-25) CAYm2(2023-24)
+UG1.B 91 93 92
+UG1.C 93 92 130
+UG1.D 92 130 126
+UG1: Electronics & Communication Engineering 276 315 348
+DS=Total no. of students in all UG and PG programs in the Department 276 315 348
+AS= Total no. of students of all UG and PG programs in allied departments 0 0 0
+S= Total no. of students in the Department (DS) and allied departments (AS) S1= 276 S2= 315 S3= 348
+DF= Total no. of faculty members in the Department 23 24 26
+AF=Total no. of faculty members in the allied Departments 0 0 0
+F=Totalno.offacultymembersintheDepartment(DF)andalliedDepartments(AF) F1= 23 F2= 24 F3= 26
+FF=The faculty members in F who have a 100% teaching load in the first-year courses 5 5 5
+Student Faculty Ratio (SFR)=S/(F-FF) SFR1= 15.33 SFR2= 16.58 SFR3= 16.57
+
+--- Page 8 ---
+Description CAY(2025-26) CAYm1(2024-25) CAYm2(2023-24)
+AverageSFRfor3 years SFR= 16.16
+C3. Faculty Qualification
+Faculty qualification index (FQI) = 2.5 * [(10X +4Y)/RF] where
+X=No. of faculty members with Ph.D. degree or equivalent as per AICTE/UGC norms.
+Y=No.offacultymemberswithM.Tech.orMEdegreeorequivalentasperAICTE/UGCnorms.
+RF=No.ofrequiredfacultyintheDepartmentincludingalliedDepartmentstoadheretothe20:1Student-Facultyratio,with calculations based on both student numbers and faculty requirements as per section C2 of this documents: (RF=S/20).
+TableNo.C3.1:Faculty qualification.
+Year X Y RF FQ = 2.5 x [(10X + 4Y) / RF )]
+2025-26(CAY) 7 16 13.00 25.77
+2024-25(CAYm1) 8 16 15.00 24.00
+2023-24(CAYm2) 8 18 17.00 22.35
+C4. Faculty Cadre Proportion
+Faculty Cadre Proportion is 1(RF1): 2(RF2): 6(RF3)
+RF1= No. of Professors required = 1/9 * No. of Faculty required to comply with 20:1 Student-Faculty ratio based on no. of students (S) as per C2 of this documents:.
+RF2=No.ofAssociateProfessorsrequired=2/9*No.ofFacultyrequiredtocomplywith20:1Student-Facultyratiobasedonno.ofstudents(S)as per section C2 of this documents:. RF3= No.
+ofAssistant Professors required = 6/9 * No. of Faculty required to comply with 20:1 Student-Faculty ratio based on no. of students (S) as per section C2 of this documents:. Faculty
+cadre and qualification and experience should be as per AICTE/UGC norms.
+TableNo.C4.1: Faculty cadre proportion details.
+Professors Associate Professors Assistant Professors
+Year
+Required RF1 AvailableAF1 Required RF2 AvailableAF1 Required RF3 AvailableAF3
+2025-26 1.00 5.00 3.00 2.00 9.00 16.00
+2024-25 1.00 2.00 3.00 5.00 10.00 17.00
+2023-24 1.00 3.00 3.00 5.00 11.00 18.00
+Average RF1=1.00 AF1=3.33 RF2=3.00 AF2=4.00 RF2=10.00 AF2=17.00
+C5.Visiting/Adjunct Faculty/Professor of Practice
+TableNo.C5.1:Listofvisiting/adjunctfaculty/professorofpracticeandtheirteachingandpracticalloads.
+(CAYm1)
+
+--- Page 9 ---
+Name of the No. of hours
+S.No Designation Organization Name of the Course
+Person handled
+Professor & Head Department of Electrical Artificial Intelligence &Its
+1 Prof. S. Chaterjee NITTTR, Chandigarh 55.00
+Engineering (Retd.) applications
+2 Prof.H.P.Shukla Professor and Principal UCER (Retd.) UCER, Naini, Prayagraj VLSI Design 54.00
+J k institute of Applied Physics and Technology, Embedded system and its
+3 Prof. C.K. Dwivedi Professor (Retd.) 52.00
+University of Allahabad application
+(CAYm2)
+Name of the No. of hours
+S.No Designation Organization Name of the Course
+Person handled
+J k institute of Applied Physics and Technology, University of
+1 Prof. C.K. Dwivedi Professor (Retd.) Advanced Microcontroller 55.00
+Allahabad
+Professor & Head Department of Electrical IOT System and its
+2 Prof. S. Chaterjee NITTTR, Chandigarh 55.00
+Engineering (Retd.) application
+Professor and Director at Manipal University Jaipur
+3 Prof. S.N. Sharan Professor and Director (Retd.) Digital Signal Processing 54.00
+Rajasthan
+(CAYm3)
+Nameofthe No. of hours
+S.No Designation Organization Name of the Course
+Person handled
+J k institute of Applied Physics and Technology, Microcontroller and Embedded
+1 Prof. C.K. Dwivedi Professor (Retd.) 52.00
+University of Allahabad system
+Professor & Head Department of Electrical
+2 Prof. S. Chaterjee NITTTR, Chandigarh IOT System and its application 54.00
+Engineering (Retd.)
+Professor and Director at Manipal University Jaipur
+3 Prof. S.N. Sharan Professor and Director (Retd.) Digital Signal Processing 54.00
+Rajasthan
+C6.Academic Research
+TableNo.C6.1:Faculty publication details.
+2024- 2023- 2022-
+S.No. Item
+25(CAY 24(CAY 23(CAY
+m1) m2) m3)
+1 No. of peer reviewed journal papers published 6 12 14
+2 No. of peer reviewed conference papers published 16 3 1
+3 No. of books/book chapters published 9 1 0
+C7. Sponsored Research Project
+TableNo.C7.1: List of sponsored research projects received from external agencies.
+
+--- Page 10 ---
+(CAYm1)
+Co-PI names Name of the Dept., where Durationof Amount(Lacs)
+PI Name Project Title* Name of the Funding agency
+if any project is sanctioned the project i.e. 15,25,000=15.25
+Ajit Kumar Dr. Venktesh Electronics And
+Development of a Green Energy System to Tackle CSTUP Lucknow under the
+Environmental Issues: A Novel Autonomous Solar Tree research and development 03YEARS 15.25
+Yadav Mishra Communication Engineering
+System scheme
+Amount received
+(Rs.):15.25
+(CAYm2)
+Amount(Lacs)
+PI Name Co-PI names if any Name of the Dept., where project is sanctioned Project Title* Name of the Funding agency Duration of the project
+i.e. 15,25,000=15.25
+0 0 0 0 0 0 0.00
+Amount received (Rs.):0.00
+(CAYm3)
+Amount(Lacs)
+PI Name Co-PI names if any Name of the Dept., where project is sanctioned Project Title* Name of the Funding agency Duration of the project
+i.e. 15,25,000=15.25
+0 0 0 0 0 0 0.00
+Amount received (Rs.):0.00
+Total Amount(Lacs)ReceivedforthePast3Years:15.25 Note*:
+Only sponsored research projects will be considered. Infrastructure-based projects will not be considered here.
+C8.ConsultancyWork
+TableNo.C8.1: List of consultancy projects received from external agencies.
+(CAYm1)
+Name of the Dept., where project is Name of the Funding Duration of the Amount(Lacs)
+PI Name Co-PI names if any Project Title*
+sanctioned agency project i.e. 15,25,000=15.25
+Dr. Venktesh Mr. Chitranjan Electronics And
+Enhancing Knowledge of working professional Institute of Engineers 3Years 805853.00
+Mishra Dwivedi Communication Engineering
+Dr. Vijit Mr. Bhupesh Electronics And Developing latest Technology and Imparting Knowledge related to Latest
+Digital Dream Systems 3Years 729599.00
+Srivastava Kushwaha Communication Engineering Technology of AI and IoT
+Mr. Ravinder Mr. Shatrughna Electronics And
+Educating person about digital marketing and Networking Dulcet 6 Month 25000.00
+Singh Mishra Communication Engineering
+Amount received
+(Rs.):1560452.00
+
+--- Page 11 ---
+(CAYm2)
+Amount(Lacs)
+PI Name Co-PI names if any Name of the Dept., where project is sanctioned Project Title* Name of the Funding agency Duration of the project
+i.e. 15,25,000=15.25
+Dr. Venktesh Mishra Mr.Sandeep Kanaujia Electronics And Communication Engineering Enhancing Knowledge of working professional Institute of Engineers 3Years 36244.00
+Amount received (Rs.):36244.00
+(CAYm3)
+Amount(Lacs)
+PI Name Co-PI names if any Name of the Dept., where project is sanctioned Project Title* Name of the Funding agency Duration of the project
+i.e. 15,25,000=15.25
+Dr.Venktesh Mishra Mr.Vineet Bhushan Saran Electronics And Communication Engineering Enhancing Knowledge of working professional Institute of Engineers 3Years 68400.00
+Amount received (Rs.):68400.00
+Total amount (Lacs) received for the past 3 years: 1665096.00
+Note*:
+Only consultancy projects will be considered. Infrastructure-based projects will not be considered here.
+C9. Institution Seed Money or Internal Research Grant to its Faculty for Research Work
+TableNo.C9.1: List of faculty members received seed money or internal research grant from the Institution.
+(CAYm1)
+Amount(Lacs) Amount Utilized(Lacs)
+Faculty name Project title/ Support for Activity Duration of the project Outcomes of the project
+i.e. 15,25,000=15.25 i.e. 15,25,000=15.25
+Dr. Nandita Pradhan Rehabilitation and Prosthetic Control using Electromyography (EMG) in Neuromuscular Disorder 1Year 0.52 0.52 Prototype Model
+Mr. Ravindra Singh Advanced GHzAntennas For RF/MicrowaveApplications 6 Months 0.47 0.47 Conference Paper
+Dr. Venkatesh Mishra Portable Medi Insole Based System 1Year 0.73 0.73 Conference Paper
+Dr. Vijit Srivastava Remote Control Lifeguard 6 Months 0.10 0.10 Conference Paper
+Mr. Ravi Srivastava Cellular Controlled Drone 6 Months 0.34 0.34 Conference Paper
+Mr. Santosh Dubey AUTOMATEDAEROPONICFARMING 6 Months 0.46 0.46 Prototype model
+Mr. Satya Prakash Singh Smart Traffic Management using ML 6 Months 0.36 0.36 Prototype Model
+Mr. Tushar Design and Development of Dielectric Resonator Antenna for C- Band Wireless Communication 6 Months 0.30 0.30 Conference Paper
+Amount received (Rs.): 3.28
+(CAYm2)
+Amount(Lacs) Amount Utilized(Lacs)
+Faculty name Project title/ Support for Activity Duration of the project Outcomes of the project
+i.e. 15,25,000=15.25 i.e. 15,25,000=15.25
+Dr. Ajay Sharma WSN Based Energy-Efficient Protocols for Smart Grid 1Year 0.95 0.95 Journal Paper
+Dr. Venktesh Mishra Hazard Avoidance System In Coal Mines 1Year 0.20 0.20 Journal Paper
+Amount received (Rs.): 1.15
+
+--- Page 12 ---
+(CAYm3)
+Amount(Lacs) Amount Utilized(Lacs)
+Faculty name Project title/ Support for Activity Duration of the project Outcomes of the project
+i.e. 15,25,000=15.25 i.e. 15,25,000=15.25
+Dr. Ajay Sharma Smart City Management And Architecture For Road Traffic 2Years 1.20 1.20 Journal Paper
+Dr. Venkatesh Mishra ARDUINO BASED FIRE FIGHTING ROBOTWITH SMSALERT 6 Months 0.20 1.20 Journal Paper
+Mr. Mohit Saxena IMPLEMENTATIONOFBATTERYSWAPPINGSTATIONUSINGIOTCONCEPT 3 Months 0.15 0.15 Journal Paper
+Mr. Ravi Srivastava IOTBASEDSOLARTRACKINGANDMONITORING SYSTEM 3 Months 0.10 0.10 Journal Paper
+Amount received (Rs.): 1.65
+Total amount (Lacs) receivedforthepast3years:6.08
+PARTD: Laboratory Infrastructure in the Department
+(Data to be filled in for the Department)
+D1.Adequateand Well-Equipped Laboratories, and Technical Manpower
+TableNo.D1.1: List of laboratories and technical manpower.
+Weekly
+utilization
+Technical ManPower Support
+Number of
+S
+No
+r.
+Name of the Laboratory S se tu t d u e p n ( t B s a p tc e h r Name of the Important Equipment
+S
+co
+ta
+u
+t
+r
+u
+s
+s
+e s
+(a
+f
+l
+o
+l
+r
+th e
+Name of the Technical Designation Qualification
+which the lab is
+Size)
+utilized)
+CAD LAB(B Block First Floor) Desktop Computer Systems, Projector PC configuration MR MANOJ GOND Technical Support Diploma
+1
+details attach with this report in Annx - 1
+04 Hrs.
+35
+DSP LAB(B Block First Floor) Desktop Computer Systems, Projector PC configuration MR MANOJ GOND Technical Support Diploma
+2
+details attach with this report in Annx - 1
+04 Hrs.
+35
+VLSI LAB(B Block First Floor) Desktop Computer Systems, Projector PC configuration MR MANOJ GOND Technical Support Diploma
+3
+details attach with this report in Annx - 1
+04 Hrs.
+35
+SIGNALSYSTEM LAB (B Block First Desktop Computer Systems, Projector PC configuration MR MANOJ GOND Technical Support Diploma
+4 Floor)  •
+35
+details attach with this report in Annx - 1 8 Hrs.
+CONTROLSYSTEM – 2 LAB(B Block Desktop Computer Systems, Projector PC configuration MR MANOJ GOND Technical Support Diploma
+5 First Floor)  •
+35
+details attach with this report in Annx - 1 4 Hrs.
+ELECTRONIC DEVICES LAB (B Block ED Lab Kit, CRO, DSO, Function Generator, Multimeter MR. VINOD KUMARTRIP Technical Support ITI, MA, Diploma
+6 First Floor)  •
+35
+Kit details attach with this report in Annx - 2 08 Hrs.
+ANALOG CIRCUITLAB (B Block First Lab Kit, CRO, DSO, Function Generator, Multimeter Kit MR. VINOD KUMARTRIP Technical Support ITI, MA, Diploma
+7 Floor)  •
+35
+details attach with this report in Annx - 3 08 Hrs.
+BASIC ELECTRONICS LAB (B Block First PCB design machine/tools details available inAnnx - 4 MR. JAGDISH CHANDRA Technical Support Diploma
+8
+Floor)
+
+•
+36 Hrs.
+35
+
+--- Page 13 ---
+INTEGRATED CIRCUIT LAB ( B Block  • IC Lab Kit, CRO, DSO, Function Generator, Multimeter Kit
+9 35 4 Hrs. MR. SURENDRASINGH Technical Support Diploma
+First Floor) details attach with this report in Annx - 5
+MICRO PROCESSOR  • Lab Kit details attach with this report inAnnx - 6
+10 35 4 Hrs. MR. SURENDRASINGH Technical Support Diploma
+LAB/MICROCONTROLLER LAB (B Block
+COMMUNICATION LAB( B Block First  • Lab Kit, CRO, DSO, Function Generator, Multimeter Kit
+11 35 4 Hrs. MR. SURENDRASINGH Technical Support Diploma
+Floor) details attach with this report in Annx - 7
+DIGITALLAB(BBlockFirst Floor) Lab Kit, CRO, DSO, Function Generator, Multimeter Kit
+12 35 08 Hrs. MR. ROHITKUMAR SRIV Technical Support Diploma
+details attach with this report in Annx - 8
+ANTENNALAB Lab Kit, CRO, DSO, Function Generator, Multimeter Kit
+13 35 4 Hrs. MR. ROHITKUMAR SRIV Technical Support B.TECH
+details attach with this report in Annx - 9
+D2. Safety Measures in Laboratories
+TableNo.D2.1:List of various safety measures in laboratories.
+Sr.
+Laboratory Name Safety Measures
+No
+• Firstaid box with Band Aid ,Antiseptic liquid,painkillertablets,painkillerbalm/spray,othernecessarymedicines.•FireExtinguisherisavailableto prevent
+CADLab,VLSILab,DSPLab,ControlSystemLab–2,Signal System any hazards in the lab. • Firewall is installed •All electrical wires are protected by MCB and fuses, Electrical Safety Kit, Electrostatic Discharge
+Lab (ESD) Safe Toolkit, ESD Safe Super fine Tip Straight Tweezer, ESD Safe Soft Fine Tip Tweezer, ESD Safe Soft Tip Tweezer, ESD Safe Cleaning
+1
+(B Block First Floor) Brush, ESD Safe Wrist Strap, ESD Safe Micro Cutter, ESD Safe Precision Wire Stripper, ESD Safe Gloves with PU Coated Finger Tips, ESD Mat
+Rolls, ESD Safe Wrist Strap, Common Grounding Point, ESD Safe Bags, ESD Warning Tape, ESD Safe Apron in Blue & White Colors, ESD Safe
+Slippers, Table Top solder fume absorber. • Firewall, Router &Antivirus
+• First aid box with Band Aid, Antiseptic liquid, pain killer tablets, pain killer balm/spray, other necessary medicines. • Fire Extinguisher is available to
+Electronic Devices Lab, Analog Circuit Lab preventanyhazardsinthelab.•AllelectricalwiresareprotectedbyMCBandfuses,ElectricalSafetyKit,ElectrostaticDischarge(ESD)SafeToolkit,
+(B Block First Floor) ESDSafeSuperfineTipStraightTweezer,ESDSafeSoftFineTipTweezer,ESDSafeSoftTipTweezer,ESDSafeCleaningBrush,ESDSafeWrist Strap, ESD
+2
+Safe Micro Cutter, ESD Safe Precision Wire Stripper, ESD Safe Gloves with PU Coated Finger Tips, ESD Mat Rolls, ESD Safe Wrist
+Strap,CommonGroundingPoint,ESDSafeBags,ESDWarningTape,ESDSafeAproninBlue&WhiteColors,ESDSafeSlippers,TableTopsolder fume
+absorber.
+• First aid box with Band Aid, Antiseptic liquid, pain killer tablets, pain killer balm/spray, other necessary medicines. • Fire Extinguisher is available to
+Digital Circuit Lab(B preventanyhazardsinthelab.•AllelectricalwiresareprotectedbyMCBandfuses,ElectricalSafetyKit,ElectrostaticDischarge(ESD)SafeToolkit,
+Block First Floor) ESDSafeSuperfineTipStraightTweezer,ESDSafeSoftFineTipTweezer,ESDSafeSoftTipTweezer,ESDSafeCleaningBrush,ESDSafeWrist Strap, ESD
+3
+Safe Micro Cutter, ESD Safe Precision Wire Stripper, ESD Safe Gloves with PU Coated Finger Tips, ESD Mat Rolls, ESD Safe Wrist
+Strap,CommonGroundingPoint,ESDSafeBags,ESDWarningTape,ESDSafeAproninBlue&WhiteColors,ESDSafeSlippers,TableTopsolder fume
+absorber.
+• First aid box with Band Aid, Antiseptic liquid, pain killer tablets, pain killer balm/spray, other necessary medicines. • Fire Extinguisher is available to
+Basic Electronics Lab preventanyhazardsinthelab.•AllelectricalwiresareprotectedbyMCBandfuses,ElectricalSafetyKit,ElectrostaticDischarge(ESD)SafeToolkit,
+(B Block First Floor) ESDSafeSuperfineTipStraightTweezer,ESDSafeSoftFineTipTweezer,ESDSafeSoftTipTweezer,ESDSafeCleaningBrush,ESDSafeWrist Strap, ESD
+4
+Safe Micro Cutter, ESD Safe Precision Wire Stripper, ESD Safe Gloves with PU Coated Finger Tips, ESD Mat Rolls, ESD Safe Wrist
+Strap,CommonGroundingPoint,ESDSafeBags,ESDWarningTape,ESDSafeAproninBlue&WhiteColors,ESDSafeSlippers,TableTopsolder fume
+absorber.
+
+--- Page 14 ---
+• First aid box with Band Aid, Antiseptic liquid, pain killer tablets, pain killer balm/spray, other necessary medicines. • Fire Extinguisher is available to
+Integrated Circuit lab preventanyhazardsinthelab.•AllelectricalwiresareprotectedbyMCBandfuses,ElectricalSafetyKit,ElectrostaticDischarge(ESD)SafeToolkit,
+(B Block First Floor) ESDSafeSuperfineTipStraightTweezer,ESDSafeSoftFineTipTweezer,ESDSafeSoftTipTweezer,ESDSafeCleaningBrush,ESDSafeWrist Strap, ESD
+5
+Safe Micro Cutter, ESD Safe Precision Wire Stripper, ESD Safe Gloves with PU Coated Finger Tips, ESD Mat Rolls, ESD Safe Wrist
+Strap,CommonGroundingPoint,ESDSafeBags,ESDWarningTape,ESDSafeAproninBlue&WhiteColors,ESDSafeSlippers,TableTopsolder fume
+absorber.
+• First aid box with Band Aid, Antiseptic liquid, pain killer tablets, pain killer balm/spray, other necessary medicines. • Fire Extinguisher is available to
+Communication Lab preventanyhazardsinthelab.•AllelectricalwiresareprotectedbyMCBandfuses,ElectricalSafetyKit,ElectrostaticDischarge(ESD)SafeToolkit,
+(B Block First Floor) ESDSafeSuperfineTipStraightTweezer,ESDSafeSoftFineTipTweezer,ESDSafeSoftTipTweezer,ESDSafeCleaningBrush,ESDSafeWrist Strap, ESD
+6
+Safe Micro Cutter, ESD Safe Precision Wire Stripper, ESD Safe Gloves with PU Coated Finger Tips, ESD Mat Rolls, ESD Safe Wrist
+Strap,CommonGroundingPoint,ESDSafeBags,ESDWarningTape,ESDSafeAproninBlue&WhiteColors,ESDSafeSlippers,TableTopsolder fume
+absorber.
+• First aid box with Band Aid, Antiseptic liquid, pain killer tablets, pain killer balm/spray, other necessary medicines. • Fire Extinguisher is available to
+Microprocessor/ Microcontroller preventanyhazardsinthelab.•AllelectricalwiresareprotectedbyMCBandfuses,ElectricalSafetyKit,ElectrostaticDischarge(ESD)SafeToolkit,
+Lab (B Block First Floor) ESDSafeSuperfineTipStraightTweezer,ESDSafeSoftFineTipTweezer,ESDSafeSoftTipTweezer,ESDSafeCleaningBrush,ESDSafeWrist Strap, ESD
+7
+Safe Micro Cutter, ESD Safe Precision Wire Stripper, ESD Safe Gloves with PU Coated Finger Tips, ESD Mat Rolls, ESD Safe Wrist
+Strap,CommonGroundingPoint,ESDSafeBags,ESDWarningTape,ESDSafeAproninBlue&WhiteColors,ESDSafeSlippers,TableTopsolder fume
+absorber.
+D3. Project Laboratory/Research Laboratory
+Separate Project and R&D Lab, Value Added Lab, Centre of Excellence Lab is established in the department to support the students to do their final and pre-final year Projects, Innovation, Entrepreneurship & Startup activities.
+The each lab has an area of 500 sq. ft with wired internet connectivity.
+Weekly Name of Relevance to
+Nameof the Name of the
+S. No. utilization the technical Designation Qualification Pos/PSOs
+laboratory important equipment
+status staff
+Workbench (5 nos.)each one consisting: 2
+channel DSO, Function generator, Soldering
+Project and R&D station, DMM, and Multichannel DC power supply. Previous years
+1
+Lab projects are available All
+4 Hours Per Day Mr. Rohit Srivastava Lab Instructor B.Tech
+for study and further
+improvement.
+Value Added Lab RF Signal Generator, Spectrum Analyzer, Digital Storage
+Oscilloscope, PCM / TDM Trainer Kit
+(Satellite
+Communication,
+2 4 Hours Per Day Mr. Surendra Singh Lab Instructor Diploma All
+Wireless Noise Generator & Noise Measurement Kit, Digital
+Communication, Communication Trainer, MIMO Trainer, Microwave Test Bench, Bist
+Microwave Gunn Diode Oscillator, Klystron Power Supply & Tube,
+Communication) Directional Coupler,etc.
+3 Centre of Excellence High-performance PCs (i7/Ryzen, 16–32 GB RAM), UPS &
+Power Backup, ESD-Safe Workbenches, High-speed Internet &
+Lab
+LAN, Smart Board / Interactive Display, AC with proper grounding
+All
+Arduino, ESP32, Raspberry Pi Kits, IoT Sensor Kits (Temp, Gas, 4 Hours Per Day Mr. Manoj Gond Lab Instructor Diploma
+Motion, Bio), Industrial IoT Gateway, PLC Trainer, FPGA
+Development Boards (Xilinx / Intel), High-speed Logic Analyzer,
+Cadence / Synopsys, Xilinx Vivado, ModelSim, etc.
+
+--- Page 15 ---
+E1.FirstYearStudent-Faculty Ratio (FYSFR)
+PARTE: First Year faculty and financial Resources
+(Data to be filled in for the first year course faculty and budget allocation and utilization)
+TableNo.E1.1:FYSFR details.
+Percentage= No. of faculty
+Sanctioned intake of all UG No. of required faculty
+No. of faculty members in Basic Science Courses & No. of faculty members in members ((NS1*0.8) +
+Year Humanities and Social Sciences including Management Engineering Science (NS2*0.2))/(No. of required
+programs (S4) (RF4= S4/20)
+courses (NS1) Courses (NS2) faculty(RF4));Percentage=
+((NS1*0.8) +(NS2*0.2))/RF
+2023-24(CAYm2) 1080 54 34 76 79
+2024-25(CAYm1) 1080 54 38 81 86
+2025-26(CAY) 1080 54 41 91 94
+E2. Budget Allocation, Utilization, and Public Accounting at Institute Level
+TableNo.E2.1: Budget and actual expenditure incurred at Institute level.
+Actual Expenses in Actual Expenses in Actual Expenses in Actual Expenses in
+Items Budgeted in 2025-26 Budgeted in 2024-25 Budgeted in 2023-24 Budgeted in 2022-23
+2025-26 till 2024-25 till 2023-24 till 2022-23 till
+Infrastructure Built-Up
+65000000 63138504 60000000 58798825 55000000 55400770 60000000 57209255
+Library
+25000000 25255472 25000000 23519625 23000000 22160365 20000000 21183645
+Laboratory equipment
+38000000 37883296 35000000 35279485 34000000 33240595 38000000 36325610
+
+Teaching and non-teaching 
+130000000 115478880 120000000 112700250 105000000 101690350 95000000 92025170
+Staff salary
+Outreach Programs
+25000000 25256472 24000000 23519625 23000000 22160365 21000000 20883645
+R&D
+40000000 37883296 35000000 35279485 34000000 33240595 27000000 26325515
+
+Training, Placement and  25000000 25253472 24000000 23519625 22000000 22160365 20000000 20883645
+Industry linkage
+SDGs
+40000000 37678848 17000000 16463785 16000000 15512265 12000000 11618580
+Entrepreneurship
+13000000 12627736 12000000 11759860 11000000 11080230 12000000 11441870
+Others, Electricity, Inernet etc
+80000000 74507324 65000000 61690980 50000000 48559250 32000000 31660445
+Total 481000000 454963300 417000000 402531545 373000000 365205150 337000000 329557380
+
+--- Page 16 ---
+E3. Budget Allocation, Utilization, and Public Accounting at Program Specific Level
+TableNo.E3.1: Budget and actual expenditure incurred at program level.
+Actual Expenses in Actual Expenses in Actual Expenses in Actual Expenses in
+Items Budgeted in 2025-26 Budgeted in 2024-25 Budgeted in 2023-24 Budgeted in 2022-23
+2025-26 till 2024-25 till 2023-24 till 2022-23 till
+Laboratory equipment
+6000000 5683040 5400000 5291923 5000000 5038000 4500000 4448842
+Software
+1800000 1708000 1700000 1691000 1700000 1636800 1500000 1510500
+SDGs
+2700000 2657600 2500000 2469568 2300000 2351000 2300000 2242800
+
+Support for faculty  2000000 1984000 1800000 1762500 1700000 1628100 1600000 1552000
+development
+R &D
+6000000 5693600 5500000 5291923 5000000 4838000 5000000 4948900
+
+Industrial Training ,Industry 
+4000000 3801600 4000000 3627944 3500000 3459000 3500000 3432901
+expert, Internship
+Miscellaneous Expenses*
+1800000 1736494 1600000 1558390 1500000 1467700 1400000 1389001
+Total 24300000 23264334 22500000 21693248 20700000 20418600 19800000 19524944

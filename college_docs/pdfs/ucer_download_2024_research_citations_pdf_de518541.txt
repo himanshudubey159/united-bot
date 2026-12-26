@@ -1,0 +1,29 @@
+Source URL: https://www.united.ac.in/ucer/download/2024/Research-Citations.pdf
+==================================================
+
+--- Page 1 ---
+Imapct of Faculty Research in terms of Citations, h-index and i10-index
+S.No. Name Scopus ID ORCID Citations h-index i-10 index
+1 Dr. Vijay Kumar Dwivedi https://www.scopus.com/authid/detail.uri?authorId=57221104181 https://orcid.org/0000-0002-0605-1197View this author’s ORCID profile 83 4 2
+2 Dr. Dharmendra Kumar https://www.scopus.com/authid/detail.uri?authorId=57217453071 https://orcid.org/0000-0003-4311-9610View this author’s ORCID profile 71 6 2
+3 Dr. Ashutosh Kumar Singh https://www.scopus.com/authid/detail.uri?authorId=57215740389 https://orcid.org/0000-0003-3922-4389View this author’s ORCID profile 401 10 10
+4 Dr. Snehlata https://www.scopus.com/authid/detail.uri?authorId=57211372424 https://orcid.org/0000-0003-0621-1805View this author’s ORCID profile 13 2 0
+5 Dr. Manoj Kumar Pal https://www.scopus.com/authid/detail.uri?authorId=58195347500 29 3 0
+6 Dr. Sanjeev https://www.scopus.com/authid/detail.uri?authorId=58740025800 56 5 2
+7 Dr. Umesh Pandey https://www.scopus.com/authid/detail.uri?authorId=57195483904 https://orcid.org/0000-0002-8828-4719View this author’s ORCID profile 429 7 5
+8 Dr. Manmohan Mishra https://www.scopus.com/authid/detail.uri?authorId=59138921600 122 4 4
+9 Dr. Santosh Sharma https://www.scopus.com/authid/detail.uri?authorId=57189073054
+10 Dr. Bireshwar Mazumdar https://www.scopus.com/authid/detail.uri?authorId=35071686100 275 11 11
+11 Mr. Sanjay Pandey https://www.scopus.com/authid/detail.uri?authorId=58195496000 https://orcid.org/0000-0001-6672-8182View this author’s ORCID profile
+12 Ms. Jyoti Kesarwani https://www.scopus.com/authid/detail.uri?authorId=58769583600
+13 Mr. Rajeev Dixit https://www.scopus.com/authid/detail.uri?authorId=58221722700 https://orcid.org/0000-0002-2044-0893View this author’s ORCID profile
+14 Mr.Sanjay Goswami https://www.scopus.com/authid/detail.uri?authorId=57759837800
+15 Ms. Pallavi Shukla https://www.scopus.com/authid/detail.uri?authorId=7202961281 https://orcid.org/0000-0002-2716-2662View this author’s ORCID profile
+16 Mr. Ganesh Prasad Pal https://www.scopus.com/authid/detail.uri?authorId=57536698600 4 1 0
+
+--- Page 2 ---
+17 Mr. Avadh Kishore https://www.scopus.com/authid/detail.uri?authorId=56463102600
+18 Mr. Prashant Soni https://www.scopus.com/authid/detail.uri?authorId=58616744200
+19 Dr. Himanshu Rai 32 3 1
+20 Mr. Dilip Kumar 6 1 0
+21 Mr. Sharad Nigam 46 2 1

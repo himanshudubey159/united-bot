@@ -1,0 +1,179 @@
+Source URL: https://www.united.ac.in/ucer/download/2020-21-1st-year.pdf
+==================================================
+
+--- Page 1 ---
+Revised Structure B. Tech 1st Year
+DR. A.P.J. ABDUL KALAM TECHNICAL
+UNIVERSITY, LUCKNOW
+REVISED EVALUATION SCHEME
+&
+SYLLABUS
+FOR
+B. TECH. I YEAR
+(All Branch except Agriculture (AG)
+and Biotechnology (BT)
+ON
+AICTE MODEL CURRICULUM)
+[Effective from the Session: 2020-21]
+
+--- Page 2 ---
+Revised Structure B. Tech 1st Year
+UG Stream Vs Allied Branch Classification 2020-21 Code
+Stream Branch Name
+Agriculture Agriculture AG
+Bio Technology Biotechnology BT
+Civil Engineering CE
+Civil Engineering
+Environmental Engineering EV
+Chemical Engineering CH
+Chemical Engineering
+Food Technology FT
+Computer Engineering And Information Technology CSA
+Computer Science CS
+Computer Science and Engineering (CS) CSE
+Computer Science and Information Technology CSIT
+Information Technology IT
+Computer Science and Engineering (Artificial Intelligence) CSAI
+Computer Science
+2020-21
+Computer Science And Engineering(Artificial Intelligence & CSME
+Machine Learning) 2020-21
+Computer Science And Engineering(Data Science) 2020-21 CSDS
+Computer Science And Engineering(Internet Of Things) CSIOT
+2020-21
+Computer Science And Business System 2020-21 CSBS
+Electrical Engineering EE
+Electrical Engineering
+Electrical & Electronics Engineering EN
+Applied Electronics & Instrumentation AI
+Bio Medical Engineering BM
+IC
+Instrumentation and Control Engineering, Instrumentation Engineering
+Electronics Electronics Engineering EL
+Engineering Electronics and Communication Engineering EC
+Electronics And Computer Engineering
+Electronics and Instrumentation Engineering EI
+ELECTRONICS & TELECOMMUNICATION ENGINEERING ET
+Aeronautical Engineering AE
+Automobile Engineering AU
+Industrial Production Engineering IP
+Mechanical Manufacturing Technology MT
+Engineering Mechanical and Industrial Engineering MI
+Mechanical Engineering ME
+Plastic Engineering PL
+Production Engineering PE
+Carpet & Textile Chemistry CT
+Textile Chemistry TC
+Textile Engineering
+Textile Technology TT
+Handloom & Textile Technology 2020-21 HTT
+
+--- Page 3 ---
+B. Tech 1st Year
+Effective w.e.f. Academic Session 2020-21
+B. Tech 1st Year
+(All branches except Bio Technology and Agriculture Engg.)
+Revised Structure in accordance with AICTE Model Curriculum
+Effective w.e.f. Academic Session 2020-21
+SEMESTER I
+3 WEEKS COMPULSORY INDUCTION PROGRAM
+AICTE Guidelines in Model Curriculum: After successful completion of 160 credits, a student shall be
+eligible to get Under Graduate degree in Engineering. A student will be eligible to get Under Graduate
+degree with Honours only, if he/she completes additional university recommended courses only
+(Equivalent to 20 credits; NPTEL Courses of 4 Weeks, 8 Weeks and 12 Weeks shall be of 2, 3 and 4
+Credits respectively) through MOOCs. For registration to MOOCs Courses, the students shall follow
+NPTEL Site http://nptel.ac.in/ as per the NPTEL policy and norms. The students can register for these
+courses through NPTEL directly as per the course offering in Odd/Even Semesters at NPTEL. These
+NPTEL courses (recommended by the University) may be cleared during the B. Tech degree program
+(not necessary one course in each semester). After successful completion of these MooCs courses the
+students, shall, provide their successful completion NPTEL status/certificates to the University (COE)
+through their college of study only. The student shall be awarded Hons. Degree (on successful
+completion of MOOCS based 20 credit) only if he/she secures 7.50 or above CGPA and passed each
+subject of that Degree Programme in single attempt without any grace marks.
+
+--- Page 4 ---
+B. Tech 1st Year
+Effective w.e.f. Academic Session 2020-21
+SEMESTER-I
+3 WEEKS COMPULSORY INDUCTION PROGRAM
+Sl. Subject Periods Evaluation Scheme End Semester
+Subject Total Credit
+No. Codes L T P CT TA Total PS TE PE
+1.
+KAS101T/ Engineering Physics/
+3 1 0 30 20 50 100 150 4
+KAS102T Engineering Chemistry
+2. KAS103T Engineering Mathematics-I 3 1 0 30 20 50 100 150 4
+3. KEE101T/
+Basic Electrical Engineering/
+3 0 0 30 20 50 100 150 3
+Emerging Domain in Electronics
+KEC101T
+Engineering
+4. KCS101T/ Programming for Problem Solving / 3 0 0 30 20 50 100 150 3
+KME101T Fundamentals of Mechanical
+Engineering & Mechatronics
+5. KAS151P/ Engineering Physics Lab/ 0 0 2 25 25 50 1
+KAS152P Engineering Chemistry Lab
+6. KEE151P/ Basic Electrical Engineering Lab/ 0 0 2 25 25 50 1
+KEC151P Electronics Engineering Lab
+7. KCS151P/ Programming for Problem Solving / 0 1 2 25 25 50 1
+KAS154P English Language Lab
+8.
+KCE151P/ Engineering Graphics & Design Lab/
+0 1 2 50 50 100 1
+KWS151P Workshop Practices Lab
+9.
+KMC101/ AI For Engineering/
+2 0 0 15 10 25
+25
+50 2
+KMC102 Emerging Technology for Engineering
+10.
+KNC101 Soft Skill I
+2 0 0 15 10 25 25
+MOOCs (For B.Tech. Hons. Degree)*
+Total 900 20
+
+--- Page 5 ---
+B. Tech 1st Year
+Effective w.e.f. Academic Session 2020-21
+SEMESTER-II
+Sl. Subject Periods Evaluation Scheme End Semester
+Subject Total Credit
+No. Codes L T P CT TA Total PS TE PE
+1.
+KAS201T/ Engineering Physics/
+3 1 0 30 20 50 100 150 4
+KAS202T Engineering Chemistry
+2. KAS203T Engineering Mathematics-II 3 1 0 30 20 50 100 150 4
+3. KEE201T/
+Basic Electrical Engineering/
+3 0 0 30 20 50 100 150 3
+Emerging Domain in Electronics
+KEC201T
+Engineering
+4. KCS201T/ Programming for Problem Solving / 3 0 0 30 20 50 100 150 3
+KME201T Fundamentals of Mechanical
+Engineering & Mechatronics
+5. KAS251P/ Engineering Physics Lab/ 0 0 2 25 25 50 1
+KAS252P Engineering Chemistry Lab
+6. KEE151P/ Basic Electrical Engineering Lab/ 0 0 2 25 25 50 1
+KEC151P Electronics Engineering Lab
+7. KCS251P/ Programming for Problem Solving / 0 1 2 25 25 50 1
+KAS254P English Language Lab
+8.
+KCE251P/ Engineering Graphics & Design Lab/
+0 1 2 50 50 100 1
+KWS251P Workshop Practices Lab
+9.
+KMC201/ AI For Engineering/
+2 0 0 15 10 25
+25
+50 2
+KMC202 Emerging Technology for Engineering
+10.
+KNC201 Soft Skill II
+2 0 0 15 10 25 25 0
+MOOCs (For B.Tech. Hons. Degree)*
+Total 900 20

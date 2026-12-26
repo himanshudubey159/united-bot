@@ -1,0 +1,158 @@
+Source URL: https://www.united.ac.in/ucer/download//patent/Patent%20Details%20for%20Verification%20NIRF%202025.pdf
+==================================================
+
+--- Page 1 ---
+Patent Details for Verification_NIRF 2025
+Note: Provide your Institution’s Patent details (Only Utility Patents) Discipline-wise as applied for NIRF Ranking each in Separate List/Table (Only Published & Granted during 2021 – 2023 year-wise) strictly in this provided format, and clearly
+write/mention the Discipline & Institute ID above the List/Table as prescribed. Details of the Design, Trademarks, or Copyrights, and only Filed Patents must be avoided. Those details should not be entered or provided in the list below as those won't be
+considered for the ranking. Patent details must be submitted along with all the source proofs (attached) like screenshots, pdf, image file from databases like InPASS, WIPO, USPTO, Espacenet, Derwent Innovation, etc. and direct URL/Website links, etc.
+Discipline Name applied for NIRF 2025 Ranking: IR_OVERALL Institute ID: e.g. C-00000 / U-00000
+Provide below the Year-wise Count of Submitted Patent Data by the Institute (2021 to 2023) for NIRF2025 as applied in Discipline-specific:
+Total Granted (2021-
+Published_2021 Published_2022 Published_2023 Granted_2021 Granted_2022 Granted_2023 Total Published (2021-2023)
+2023)
+3 1 7 0 0 3 11 3
+Patent Details with proofs (Attach screenshots, pdf, image file, etc.):
+Status of Patent Patent Published Patent Publication Assignee/s Name Here, attach Source
+Patent Filed Date
+Sl. No. Patent Application No. (Published / Inventor/s Name Title of the Patent Applicant/s Name Date / Granted Date Number / Patent (Institute Affiliation/s Proof Screenshots/URL/
+(DD/MM/YYYY)
+Granted) (DD/MM/YYYY) Granted Number at time of Appication) Website Links, etc.
+Dr. S.Joshua Kumaresan,Ms. S. Susila Dr. S.Joshua Kumaresan,Ms. S.
+Sakthy,Ms. Gomathy M,Dr. Saswata Susila Sakthy,Ms. Gomathy
+Chakraborty,Dr. Anuradha. T,Ms. N. V. Design and Usability of M,Dr. Saswata Chakraborty,Dr. UNITED COLLEGE OF https://search.ipindia.gov
+Anuradha. T,Ms. N. V. ENGINEERING AND
+1 202341037112 A Published Haritha,Dr. Rishabh Dev Shukla,Dr. Interfaces for 29/05/2023 16/6/2023 202341037112 A .in/DesignApplicationStat
+Haritha,Dr. Rishabh Dev RESEARCH,NAINI,PRA
+Venktesh Mishra,Dr. Aarti,Dr. Ashmi Automated Vehicles us/
+Shukla,Dr. Venktesh Mishra,Dr. YAGRAJ-211010
+Chakraborty,Mr. Komal M. Garse,Ms. B. Aarti,Dr. Ashmi Chakraborty,Mr.
+Thyla Komal M. Garse,Ms. B. Thyla
+Dr. RISHABH DEV SHUKLA,Mr.
+SUBHAJIT ROY,Dr. VENKTESH
+Dr. RISHABH DEV SHUKLA,Mr. SUBHAJIT OPTIMIZATION OF MISHRA,Mr. ROSHAN NAYAK,Dr
+N R A O Y Y A ,D K r , . D V r E .S N H K A T I E L S E H SH M K IS A H N R T A IL , A M L r P . A RO TE S L H ,M AN r. EL C E H C A T R R G IC IN A G L V IN EH T I H C E LE .SHAILESH K J A A N YD T E IL E A P L PATEL,Mr. UNITED COLLEGE OF https://search.ipindia.gov
+PARMAR,Mr.C.PALANI,Dr. ENGINEERING AND
+2 202331044608 A Published JAYDEEP PARMAR,Mr.C.PALANI,Dr. MANOJ PRESENCE OF SOLAR 07-03-2023 18/8/2023 202331044608 A .in/DesignApplicationStat
+MANOJ KUMAR RESEARCH,NAINI,PRA
+KUMAR SHUKLA,Dr.PRAVAT RANJAN POWER USING DEEP us/
+DIXIT,Mr.M.SIVASANKARAN,Ms. RIFA NIZAM REINFORCEMENT DI S X H IT U ,M KL r A .M ,D . r S . I P V R A A S V A A N T K R A A R N AN JA ,M N s. YAGRAJ-211010
+KHAN,Dr. V.KANNAN,Mr.J. LOGESHWARAN LEARNING RIFA NIZAM KHAN,Dr.
+V.KANNAN,Mr.J.
+LOGESHWARAN
+Dr. Rishabh Dev Shukla, Dr.
+Dr. Rishabh Dev Shukla, Dr. Piyush Kumar
+Piyush Kumar Ojha ,Dr. M. UNITED COLLEGE OF
+Ojha ,Dr. M. Arulmozhi,Dr. Venktesh COUPLED SOLAR AND Arulmozhi,Dr. Venktesh ENGINEERING AND https://search.ipindia.gov
+3 395315-001 Granted Mishra, Mr.Purushottam Kumar WIND MILL Mishra, Mr.Purushottam 17/09/2023 12-2-2024 395315-001 .in/DesignApplicationStat
+RESEARCH,NAINI,PRA
+Maurya,Mr. Roshan Nayak,Dr.Harish CONTROLLING SYSTEM Kumar Maurya,Mr. Roshan us/
+Kumar Banga, Dr.V.Kannan Nayak,Dr.Harish Kumar YAGRAJ-211010
+Banga, Dr.V.Kannan
+Dr.Shruti Bharadwaj,
+Dr.Suneetha
+RikhariDr.U.Sivaji,
+Dr.Shruti Bharadwaj, Dr.Suneetha REAL-TIME TRAFFIC
+Dr.K.Srinivasa UNITED COLLEGE OF
+Rikhari,Dr.U.Sivaji, Dr.K.Srinivasa MANAGEMENT USING https://iprsearch.ipindia.g
+Rao,Mr.Prashant Soni, ENGINEERING AND
+4 202311052673 Published Rao,Mr.Prashant Soni, Dr.U.Devee IOT AND MACHINE 08-04-2023 1-9-2023 35/2023 ov.in/PatentSearch/Paten
+Dr.U.Devee RESEARCH,NAINI,PRA
+Prasan,Mr.K.Syam Babu, Dr.V.V.S.Sasank, LEARNING tSearch/
+Prasan,Mr.K.Syam Babu, YAGRAJ-211011
+Dr.R.Rajavignesh, Mr.M.Sreedhar TECHNIQUES
+Dr.V.V.S.Sasank,
+Dr.R.Rajavignesh,
+Mr.M.Sreedhar
+
+--- Page 2 ---
+Mr.M.Sreedhar
+Sambit Satpathy , Vijay
+UNITED COLLEGE OF
+Sambit Satpathy , Vijay Kumar Dwivedi , Kumar Dwivedi , Adithya https://search.ipindia.gov
+Block chain Based ENGINEERING AND
+5 389280-001 Published Adithya Padthe, Srinivas Aditya Vaddadi, Padthe, Srinivas Aditya 29/06/2023 10-11-2023 45/2023 .in/DesignApplicationStat
+Health Care System RESEARCH,NAINI,PRA
+Mahesh Singh Swati Vashisht Vaddadi, Mahesh Singh Swati us/
+YAGRAJ-211011
+Vashisht
+Praveen Kumar Tripathi,Niraj
+Praveen Kumar Tripathi,Niraj Kumar UNITED COLLEGE OF
+AI BASED NETWORK Kumar Tiwari, Shivam https://search.ipindia.gov
+Tiwari, Shivam Bhardwaj, Pronab Kumar ENGINEERING AND
+6 383378-001 Granted INTRUSION DETECTION Bhardwaj, Pronab Kumar 08-04-2023 28/07/2023 383378-001 .in/DesignApplicationStat
+Adhikari, Sandeep Mukherji, Dr. D Sathish RESEARCH,NAINI,PRA
+DEVICE Adhikari, Sandeep Mukherji, us/
+Kumar YAGRAJ-211011
+Dr. D Sathish Kumar
+Mohit Kumar Saxena, Aishvarya Narain,
+Dr. Rakesh Kumar Yadav, Bhanu Pratap Dr. Rini Saxena Abhishek UNITED COLLEGE OF
+SYSTEM and Method https://search.ipindia.gov
+Rai, Sharad Chandra Srivastava, Dr. Kesarwani, Jyoti Kesarwani, ENGINEERING AND
+7 202311027595 Published for detecting road 15/12/2022 6-2-2023 2.02311E+11 .in/DesignApplicationStat
+Mohan Gupta, Dr. Rini Saxena, Abhishek Amandeep kaur, Dilip RESEARCH,NAINI,PRA
+conditions on highways us/
+Kesarwani, Jyoti Kesarwani, Amandeep Kumar,Gunjan Thakur YAGRAJ-211011
+using IOT
+kaur, Dilip Kumar,Gunjan Thakur
+DR. ARUN DEEPAK ,VIVEK
+DR. ARUN DEEPAK ,VIVEK KUMAR
+EMOTION DETECTION KUMAR PANDEY,ANIL UNITED COLLEGE OF https://iprsearch.ipindia.g
+PANDEY,ANIL KUMAR,BIKRAM KR
+AND ANALYSIS SYSTEM KUMAR,BIKRAM KR ENGINEERING AND ov.in/PatentSearch/Paten
+8 202341048098 Published DUTTA,DR. RUCHI LAL,SMRITI SINGH 17-07-2023 09-01-2023 2.02341E+11
+FOR SOCIAL MEDIA DUTTA,DR. RUCHI LAL,SMRITI RESEARCH,NAINI,PRA tSearch/ViewApplicationS
+CHAUHAN,ADARSH KUMAR, VANDANA
+POSTS SINGH CHAUHAN,ADARSH YAGRAJ-211010 tatus
+YADAV
+KUMAR, VANDANA YADAV
+Dr. Prachi Tripathi,Vivek
+Dr. Prachi Tripathi,Vivek Kumar SYSTEM AND METHOD Kumar Pandey,Dr. Niyati UNITED COLLEGE OF https://iprsearch.ipindia.g
+Pandey,Dr. Niyati Aggrawal,Dr Deepti FOR DETECTION OF Aggrawal,Dr Deepti ENGINEERING AND ov.in/PatentSearch/Paten
+9 202311039875 Published 06-11-2023 14-07-2023 2.02311E+11
+Aggrawal,Dr. Amit Kumar Agarwal,Anjali DUPLICATE MILK PACKET Aggrawal,Dr. Amit Kumar RESEARCH,NAINI,PRA tSearch/ViewApplicationS
+Jain, Dr. Harsh Khatter USING IOT Agarwal,Anjali Jain, Dr. Harsh YAGRAJ-211010 tatus
+Khatter
+Machine learning Dr. dhyanendra jain, Dr.
+Dr. dhyanendra jain, Dr. Mohan Gupta, UNITED COLLEGE OF
+based Mohan Gupta, Ms. Anamika https://search.ipindia.gov
+Ms. Anamika Goel, Ms. Vashali, Er. ENGINEERING AND
+10 407325-001 Granted Electroencephalogram Goel, Ms. Vashali, Er. Gaurav 12-12-2023 407325-001 .in/DesignApplicationStat
+Gaurav Verma, Er. Anurag Kumar, Mr. RESEARCH,NAINI,PRA
+Brain Reading medical Verma, Er. Anurag Kumar, us/
+Venkata Durga Prasad YAGRAJ-211010
+apparatus Mr. Venkata Durga Prasad
+Febrication and Dr. Mohan Gupta, Dr. Kamal
+Dr. Mohan Gupta, Dr. Kamal Sharma, Dr. efficiency Sharma, Dr. Chetan Swaroop, UNITED COLLEGE OF
+https://search.ipindia.gov
+Chetan Swaroop, Mr. Sharad Chandra enhancement of Mr. Sharad Chandra ENGINEERING AND
+11 202211025496 A Published 30/04/2022 5/13/2022 202211025496 A .in/DesignApplicationStat
+Srivastava, Dr. Vivek Kumar, Mr. Maurya refrigeration system by Srivastava, Dr. Vivek Kumar, RESEARCH,NAINI,PRA
+us/
+Akash Yashraj, Mr. Ashutosh Kumar using Accumulator & Mr. Maurya Akash Yashraj, YAGRAJ-211010
+Rectifier plateform Mr. Ashutosh Kumar
+
+--- Page 3 ---
+UNITED COLLEGE OF
+Block chain for 5G https://search.ipindia.gov
+ENGINEERING AND
+12 202111026210 A Published Dr Umesh Kumar Pandey enabled loT for Dr Umesh Kumar Pandey 06-12-2021 6/25/2021 202111026210 A .in/DesignApplicationStat
+RESEARCH,NAINI,PRA
+industrial automation us/
+YAGRAJ-211010
+3-D printing based
+UNITED COLLEGE OF
+design and https://search.ipindia.gov
+ENGINEERING AND
+13 202021056208 Published Dr Umesh Kumar Pandey development of Dr Umesh Kumar Pandey 12/24/2021 22-01-2021 202021056208 .in/DesignApplicationStat
+RESEARCH,NAINI,PRA
+touchless sanitizer us/
+YAGRAJ-211010
+machine
+Two factor UNITED COLLEGE OF
+https://search.ipindia.gov
+Authentication based ENGINEERING AND
+14 202111043102 Published Dr. Swapnil Srivastava Dr. Swapnil Srivastava 23-09-2021 10/15/2021 202111043102 .in/DesignApplicationStat
+on IOT sensors for RESEARCH,NAINI,PRA
+us/
+Secu. Payroll system YAGRAJ-211010

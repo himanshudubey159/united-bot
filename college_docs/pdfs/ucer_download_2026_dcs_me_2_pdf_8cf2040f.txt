@@ -1,0 +1,946 @@
+Source URL: https://www.united.ac.in/ucer/download/2026/DCS-ME-2.pdf
+==================================================
+
+--- Page 1 ---
+NATIONAL BOARD OF ACCREDITATION
+Data Capturing Points of the Program Applied for NBA Accreditation– Tier I/II UG (Engineering) Institute Programs
+Program Name : Mechanical Engineering Discipline: Engineering & Technology
+Level : Under Graduate Tier: 2
+Application No: 11374 Date of Submission: 10-01-2026
+PART A- Profile of the Institute
+A1. Name of the Institute: United College of Engineering & Research
+Year of Establishment: 1998 Location of the Institute: Prayagraj
+A2. Institute Address: UPSIDC Industrial Area, Naini
+City: Allahabad State: Uttar Pradesh
+Pin Code:211010 Website:www.united.ac.in
+Email:gaurav@united.ac.in Phone No(with STD Code):0532-2402953
+A3. Name and Address of the Affiliating University (if any):
+Name of the University: Gautam Budh Technical University Lucknow City: Lucknow
+State: Uttar Pradesh Pin Code: 0
+A4. Type of the Institution: Self-Supported Institute
+A5. Ownership Status: Self financing
+A6. Details of all Programs being Offered by the Institution:
+No. of UG
+programs: 8 No.
+of PG programs:
+4
+Table No. A6.1: List of all programs offered by the Institute.
+Sr.No. Discipline Level of program Name of the program Year of Start Year of Closed Name of The
+Department
+1 Engineering & Diploma Civil Engineering 2022 -- Civil Engineering
+Technology
+2 Engineering & UG Civil Engineering 2008 -- Civil Engineering
+Technology
+3 Engineering & PG Computer Aided Design 2012 -- Mechanical
+Technology Engineering
+4 Engineering & UG Computer Science and 1998 -- Computer Science
+Technology Engineering and
+Engineering
+5 Engineering & PG Computer Science and 2006 -- Computer Science
+Technology Engineering and
+Engineering
+
+--- Page 2 ---
+6 Engineering & UG Computer Science and 2021 -- Computer Science
+Technology Engineering (Artificial and
+Intelligence Engineering
+& Machine Learning) (Artificial
+Intelligence and
+Machine Learning)
+7 Engineering & UG Electrical & Electronics 1998 2022 Electrical
+Technology Engineering Engineering
+8 Engineering & UG Electrical Engineering 2009 -- Electrical
+Technology Engineering
+9 Engineering & Diploma Electrical Engineering 2022 -- Electrical
+Technology Engineering
+10 Engineering & UG Electronics & 1998 -- Electronics and
+Technology Communication Communication
+Engineering Engineering
+11 Engineering & UG Informatics Technology 1998 2023 Computer Science
+Technology and
+Engineering
+12 Engineering & UG Mechanical Engineering 1998 -- Mechanical
+Technology Engineering
+13 Engineering & Diploma Mechanical Engineering 2022 -- Mechanical
+Technology Engineering
+14 Engineering & PG Power Electronics & 2012 -- Electrical
+Technology Drives Engineering
+15 Management PG Masters in Business 2009 -- Management
+Administration
+A7. Programs to be considered for Accreditation vide this Application
+Table No. A7.1: List of programs to be considered for accreditation
+.
+Name of the Department Having Allied Departments Name of the Program Program Level
+Electronics and Communication No Electronics & Communication UG
+Engineering Engineering
+Mechanical Engineering No Mechanical Engineering UG
+Table No. A7.2: Allied Department(s) to the Department of the program considered for accreditation as above.
+Cluster ID. Name of the Department (in table no. A7.1) Name of allied Departments/Cluster (for table no. A7.1)
+
+--- Page 3 ---
+No Record
+PART-B: Program information
+B1. Provide the Required Information for the Program Applied For:
+Table No. B1: Program details.
+A. List of the Programs Offered by the Department:
+SR. PROG PROG YEA SANCTI INCREASE/ YEAR OF CURRENT YEAR AICTE/COM ACCREDIT FR T NO. OF PROG
+NO. RAM RAM R ONED DECREASE INCREASE/ INTAKE OF PETENT ATION OM O TIMES RAM
+NAME APPLI OF INTAKE INTAKE (if DECREASE AICTE AUTHORITY STATUS PROGRA DURA
+ED STAR any) APPRO ARROVAL M TION
+LEVEL T / VAL DETAILS ACCRED
+YEA ITED
+R
+OF
+CLO
+SED
+1 Mechani UG 1998 / 90 Yes 2022 90 1998 Granted 200 20 4
+cal -- accreditation 7 10
+Enginee for 3 years
+ring for the period
+(specify
+period)
+
+--- Page 4 ---
+SR.N PROGR PROGR YEAR SANCTIO INCREASE/DEC YEAR OF CURR YEAR AICTE ACC FRO T NO. OF PROG
+O. AM AM OF NED REASE INCREASE/DEC ENT OF /COMP REDI M O TIMES RAM
+NAME APPLIE STAR INTAKE INTAKE (if any) REASE INTAK AICTE ETEN TATI PROGRAM DURAT
+D T / E APPRO T ON ACCREDITED ION
+LEVEL YEAR VAL AUTH STAT
+ORITY US
+OF
+ARRO
+CLOS
+VAL
+ED
+DETAI
+LS
+Sanctioned Intake for Last Five Years
+for the Computer Aided Design
+Academic Year Sanctioned Intake
+2025-26 90
+2024-25 90
+2023-24 90
+2022-23 90
+2021-22 120
+2020-21 120
+2019-20 120
+List of the Allied Departments/Cluster and Programs:
+B2. Detail of Head of the Department for the program under consideration:
+A. Name of the HoD : Dr.RAKESH KUMAR YADAV
+B. Nature of appointment: Regular
+C. Qualification: Ph.D
+B3. Program Details
+Table No.B3.1: Admission details for the program excluding those admitted through multiple entry and exit points.
+Item (Information to be provided 2025-26 2024-25 2023-24 2022-23 2021-22 2020-21 2019-20
+cumulatively for all the shifts with explicit (CAY) (CAYm1) (CAYm2) (CAYm3) (CAYm4) (CAYm5) (CAYm6)
+headings, wherever applicable)
+N=Sanctioned intake of the program (as per 90 90 90 120 120 120 120
+AICTE
+/Competent authority)
+
+--- Page 5 ---
+N1=Total no. of students admitted in the 1st year 56 26 28 23 12 17 58
+minus the no. of students, who migrated to other
+programs/ institutions plus no. of students, who
+migrated to this program
+N2=Number of students admitted in 2nd year in 0 4 6 9 12 5 14
+the same batch via lateral entry including
+leftover seats
+N3=Separate division if any 0 0 0 0 0 0 0
+N4=Total no. of students admitted in the 1st year 0 0 0 0 0 0 0
+via all supernumerary quotas
+Total number of students admitted in the 56 30 34 32 24 22 72
+program (N1 + N2 + N3 + N4) - excluding those
+admitted through multiple entry and exit points.
+CAY= Current Academic Year. CAYm1= Current Academic Year Minus 1 CAYm2= Current Academic Year Minus 2. LYG= Last Year Graduate. LYGm1= Last Year Graduate
+Minus 1. LYGm2= Last Year Graduate Minus 2.
+B4. Enrolment Ratio in the First Year
+Table No. B4.1: Student enrolment ratio in the 1st year.
+Year of entry N (From Table 4.1) N1 (From Table 4.1) N4 (From Table 4.1) Enrollment Ratio [(N1/N)*100]
+2025-26 (CAY) 90 56 0 62.22
+2024-25 (CAYm1) 90 26 0 28.89
+2023-24 (CAYm2) 90 28 0 31.11
+Average [ (ER1 + ER2 + ER3) / 3 ] = 40.74≡ 5.00
+B5. Success Rate of the Students in the Stipulated Period of the Program
+Table No.B5.1: The success rate in the stipulated period of a program.
+Item (2021-22) (2020-21) (2019-20)
+LYG LYGm1 LYGm2
+A*= (No. of students admitted in the 1st year of that batch and those actually admitted in the 2nd year via lateral entry, plus the 132.00 125.00 134.00
+number of students admitted through multiple entry (if any) and separate division if applicable, minus the number of students
+who exited through multiple entry (if any).
+B=No. of students who graduated from the program in the stipulated course duration 21.00 17.00 67.00
+Success Rate (SR)= (B/A) * 100 15.91 13.60 50.00
+Average SR of three batches ((SR_1+ SR_2+ SR_3)/3): 26.50
+
+--- Page 6 ---
+B6. Academic Performance of the First-Year Students of the Program
+Table No.B6.1: Academic Performance of the First-Year Students of the Program.
+Academic Performance CAYm1( 2024-25 ) CAYm2( 2023-24 ) CAYm3 ( 2022-23 )
+Mean of CGPA or mean percentage of all successful students(X) 5.23 5.63 6.06
+Y=Total no. of successful students 21.00 19.00 19.00
+Z=Total no. of students appeared in the examination 24.00 25.00 22.00
+API [X*(Y/Z)] 4.58 4.28 5.23
+Average API[ (AP1+AP2+AP3)/3 ] : 4.70
+B7: Academic Performance of the Second Year Students of the Program
+Table No. B7.1: Academic Performance of the Second Year Students of the Program.
+Academic Performance CAYm1 ( 2024-25 ) CAYm2 ( 2023-24 ) CAYm3 ( 2022-23 )
+X=(Mean of 2nd year grade point average of all successful students on a 10-point scale) or (Mean 5.59 6.30 6.28
+of the percentage of marks of all successful students in 2rd year/10)
+Y=Total no. of successful students 26.00 26.00 21.00
+Z=Total no. of students appeared in the examination 26.00 28.00 22.00
+API [ X * (Y/Z) ] 5.59 5.85 5.99
+Average API [ (AP1 + AP2 + AP3)/3 ] : 5.81
+B8. Academic Performance of the Third Year Students of the Program
+Table No.B8.1: Academic Performance of the Third Year Students of the Program
+Academic Performance CAYm1 (2024-25) CAYm2 (2023-24) CAYm3 (2022-23)
+X=(Mean of 3rd year grade point average of all successful students on a 10-point scale) or (Mean of 6.24 6.51 5.80
+the percentage of marks of all successful students in 3rd year/10)
+Y=Total no. of successful students 26.00 21.00 17.00
+Z=Total no. of students appeared in the examination 26.00 21.00 20.00
+API [ X*(Y/Z) ]: 6.24 6.51 4.93
+Average API [ (AP1 + AP2 + AP3)/3 ] : 5.89
+
+--- Page 7 ---
+B9. Placement, Higher Studies, and Entrepreneurship
+Table No.B9.1: Placement, higher studies, and entrepreneurship details.
+Item LYG (2021-22) LYGm1(2020-21) LYGm2(2019-20)
+FS*=Total no. of final year students 132.00 125.00 134.00
+X=No. of students placed 20.00 11.00 58.00
+Y=No. of students admitted to higher studies 0.00 4.00 2.00
+Z= No. of students taking up entrepreneurship 1.00 2.00 2.00
+Placement Index(P) = (((X + Y + Z)/FS) * 100): 15.91 13.60 46.27
+Average Placement Index = (P_1 + P_2 + P_3)/3: 25.26 Placement Index Points:
+PART C: Faculty Details in Department and Allied Departments
+(Data to be filled in for the Department and Allied Departments)
+C1. Faculty details of Department and Allied Departments
+Table No.C1: Faculty details in the Department for the past 3 years including CAY
+Sr. Name of the PAN No. High University Area of Date of Experie Designat Present The Nature Curren In case IS
+No Faculty est Specializatio Joining nce in ion at Designat date on of tly of NO, HO
+degre n in this years in Time ion which Associat Associa Date of D?
+e Institut current Joining Designa ion ted Leavin
+ion institute in this ted as (Regula (Y/N) g
+Instituti Profess r/
+on or/ Contrac
+Associa t/ Ad
+te hoc)
+Profess
+or if
+any
+1 Dr.RAKESH XXXXXX Ph.D AKTU, COMPOSIT 21/07/2 11.4 Assistant Professo 01/01/2 Regular Yes Yes
+KUMAR X85J LUCKNO E 014 Professo r 024
+YADAV W MATERIAL r
+2 Dr.JITENDR XXXXXX Ph.D MNNITA, CAD, CAM, 01/07/2 8.5 Associat Professo 01/08/2 Regular Yes No
+A X76A PRAYAGR SCM 017 e r 020
+KUMAR AJ Professo
+GUPTA r
+3 Dr. VIVEK XXXXXX Ph.D SHUATS, AUTOMOBI 05/09/2 18.3 Lecturer Professo 02/08/2 Regular Yes No
+KUMAR X40Q PRAYAGR LE, 007 r 021
+AJ
+
+--- Page 8 ---
+MATERIAL
+TESTING
+4 Dr. MOHAN XXXXXX Ph.D GLA, THERMAL 01/07/2 11.5 Assistant Professo 01/08/2 Regular Yes No
+GUPTA X41G MATHURA ENGINEERI 014 Professo r 023
+NG r
+5 Dr. DINESH XXXXXX Ph.D SHUATS, THERMAL 16/07/2 16.4 Assistant Associat 01/10/2 Regular Yes No
+KUMAR X44N PRAYAGR ENGINEERI 009 Professo e 020
+AJ NG r Professo
+r
+6 Dr. XXXXXX Ph.D NIT, SURFACE 17/07/2 12.4 Assistant Associat 01/01/2 Regular Yes No
+NAVEEN X19H PATNA ENGINEERI 013 Professo e 025
+KUMAR NG r Professo
+r
+7 DHARMEN XXXXXX M.Te SHUATS, INDUSTRIA 16/07/2 16.4 Assistant Assistant Regular Yes No
+DRA X82N ch PRAYAGR L & 009 Professo Professo
+KUMAR AJ PRODUCTI r r
+TIWARI ON
+ENGG
+8 GAURAV XXXXXX M.Te MNNITA, COMPOSIT 17/07/2 12.4 Assistant Assistant Regular Yes No
+VERMA X98A ch PRAYAGR E 013 Professo Professo
+AJ MATERIAL r r
+9 SHARAD XXXXXX M.Te MNNITA, APPLIED 11/03/2 12.9 Assistant Assistant Regular Yes No
+CHANDRA X53L ch PRAYAGR MECHANIC 013 Professo Professo
+SRIVASTAV AJ S r r
+A
+10 SANJAY XXXXXX M.Te JAMIA THERMAL 18/07/2 9.4 Assistant Assistant Regular Yes No
+KUMAR X63K ch MILIA ENGINEERI 016 Professo Professo
+AWASTHI ISLAMIA NG r r
+UNIVERSI
+TY, NEW
+DELHI
+11 SHAILEND XXXXXX M.Te AKTU, MECHANIC 08/08/2 9.4 Assistant Assistant Regular Yes No
+RA X91Q ch LUCKNO A 016 Professo Professo
+YADAV W ENGINEERI r r
+NG
+12 MOHD. XXXXXX M.Te SHUATS, INDUSTRIA 16/07/2 16.4 Assistant Assistant Regular Yes No
+AMAN X62K ch PRAYAGR L & 009 Professo Professo
+AJ PRODUCTI r r
+ON
+ENGG
+
+--- Page 9 ---
+13 RAJENDRA XXXXXX M.Te SHUATS, INDUSTRIA 26/07/2 15.4 Lecturer Assistant Regular Yes No
+PRASAD X92J ch PRAYAGR L & 010 Professo
+VERMA AJ PRODUCTI r
+ON
+ENGG
+14 ROHIT XXXXXX M.Te SHUATS, CAD, CAM 20/01/2 11.10 Assistant Assistant Regular Yes No
+X15P ch PRAYAGR 014 Professo Professo
+AJ r r
+15 Dr.SANTOS XXXXXX Ph.D GLA, ENERGY 07/09/2 18.3 Assistant Associat 01/08/2 Regular Yes No
+H X13J MATHURA STORAGE 007 Professo e 022
+KUMAR r Professo
+SINGH r
+16 Dr. MANAS XXXXXX Ph.D IIT, BHU RAILWAY 17/07/2 12.4 Assistant Associat 20/08/2 Regular Yes No
+PANDEY X68J MAINTENA 013 Professo e 024
+NCE & 3D r Professo
+PRINTING r
+17 MAMTA XXXXXX M.Te MNNITA, PRODUCTI 13/07/2 12.5 Assistant Assistant Regular Yes No
+MISHRA X84E ch PRAYAGR ON 013 Professo Professo
+AJ DESIGN & r r
+DEVELOPM
+ENT
+18 Dr. REHAN XXXXXX Ph.D GLA, COMPOSIT 20/07/2 9.4 Assistant Associat 01/11/2 Regular Yes No
+HAIDER X33H MATHURA E 016 Professo e 025
+MATERIAL r Professo
+r
+19 BRIJESH XXXXXX M.Te SRM CAD 14/08/2 10.4 Assistant Assistant Regular Yes No
+KUMAR X28C ch UNIVERSI 015 Professo Professo
+PATEL TY, r r
+TAMILNA
+DU
+20 SHIVAM XXXXXX M.Te SSSUT&M THERMAL 19/01/2 4.10 Assistant Assistant Regular Yes No
+JAISWAL X81H ch S, ENGINEERI 021 Professo Professo
+BHOPAL NG r r
+21 VINAY XXXXXX M.Te SHUATS, INDUSTRIA 30/10/2 12.1 Assistant Assistant Regular No 10/12/2 No
+TRIPATHI X78Q ch PRAYAGR L & 010 Professo Professo 022
+AJ PRODUCTI r r
+ON
+ENGG
+22 DILSHAD XXXXXX M.Te RGPV, INDUSTRIA 21/07/2 10.5 Assistant Assistant Regular No 30/12/2 No
+HUSSAIN X27D ch BHOPAL L 014 Professo Professo 024
+r r
+
+--- Page 10 ---
+ENGINEERI
+NG
+23 Dr. XXXXXX Ph.D MNNITA, MATERIAL 06/07/2 6.5 Assistant Associat 01/08/2 Regular Yes No
+CHETAN X30Q PRAYAGR SCIENCE 019 Professo e 023
+SWAROOP AJ r Professo
+r
+24 SHRUTI XXXXXX M.Te NITTTR PRODUCTI 21/07/2 11.5 Assistant Assistant Regular Yes No
+SINGH X49R ch CHANDIG ON 014 Professo Professo
+ARH ENGINEERI r r
+NG
+25 SANTOSH XXXXXX M.Te SSSUT&M THERMAL 19/01/2 4.11 Assistant Assistant Regular Yes No
+KUMAR X74L ch S, ENGINEERI 021 Professo Professo
+MAURYA BHOPAL NG r r
+26 ABHISHEK XXXXXX M.Te MNNITA, ADVANCE 05/07/2 3 Assistant Assistant Regular No 08/07/2 No
+SHUKLA X31B ch PRAYAGR CAD 022 Professo Professo 025
+AJ r r
+27 RACHNA XXXXXX M.Te MNNITA, FLUID 05/07/2 3 Assistant Assistant Regular No 08/07/2 No
+DAVID` X34J ch PRAYAGR ENGINEERI 022 Professo Professo 025
+AJ NG r r
+Table No.C2: Faculty details of Allied Departments for the past 3 years including CAY
+C2. Student-Faculty Ratio (SFR)
+No. of UG(Engineering) programs in Department including allied departments/ clusters (UGn):
+UG1=1st UG program
+UGn=nth UG program
+B= No. of Students in UG 2nd year (ST)
+C= No. of Students in UG 3rd year (ST)
+D= No. of Students in UG 4th year (ST)
+No. of PG (Engineering) programs in Department including allied departments/ clusters (PGm):
+PG1=1st PG program.
+PGm=mth PG program
+A= No. of Students in PG 1st year
+B= No. of Students in PG 2nd year Student Faculty Ratio (SFR) = S/F
+S= No. of students of all programs in the Department including all students of allied departments/clusters.
+No. of students (ST)=Sanctioned Intake (SA)+ Actual admitted students via lateral entry including leftover seats (L) if any (limited to 10 % of SA)
+Students who admitted under supernumerary quotas (SNQ, EWS, etc) will not be considered in calculating SFR value. Those students are exempted.
+F=Total no. of regular or contractual faculty members (Full Time) in the Department, including allied departments/clusters (excluding first year faculty (The
+faculty members who have a 100% teaching load in the first-year courses)).
+
+--- Page 11 ---
+No. of UG Programs in the Department1 No. of PG Programs in the Department1
+Table No.C2.1: Student-faculty ratio.
+Description CAY(2025-26) CAYm1 (2024-25) CAYm2 (2023-24)
+UG1.B 94 96 99
+UG1.C 96 99 132
+UG1.D 99 132 125
+UG1: Mechanical Engineering 289 327 356
+PG1.A 12 12 12
+PG1.B 12 12 12
+PG1: Computer Aided Design
+Description CAY(2025-26) CAYm1 (2024-25) CAYm2 (2023-24)
+DS=Total no. of students in all UG and PG programs in the Department 313 351 384
+AS=Total no. of students of all UG and PG programs in allied departments 0 0 0
+S=Total no. of students in the Department (DS) and allied departments (AS) S1=313 S2=351 S3=384
+DF=Total no. of faculty members in the Department 23 25 26
+AF= Total no. of faculty members in the allied Departments 0 0
+F=Total no. of faculty members in the Department (DF) and allied Departments (AF) F1=23 F2=25 F3=26
+FF=The faculty members in F who have a 100% teaching load in the first-year courses 5 5 5
+Student Faculty Ratio (SFR)=S/(F-FF) SFR1=17.39 SFR2=17.55 SFR3=18.29
+Average SFR for 3 years SFR=17.74
+C3. Faculty Qualification
+Faculty qualification index (FQI) = 2.5 * [(10X +4Y)/RF] where
+X=No. of faculty members with Ph.D. degree or equivalent as per AICTE/UGC norms.
+Y=No. of faculty members with M. Tech. or ME degree or equivalent as per AICTE/ UGC norms.
+RF=No. of required faculty in the Department including allied Departments to adhere to the 20:1 Student-Faculty ratio, with calculations based on both
+student numbers and faculty requirements as per section C2 of this documents:
+(RF=S/20).
+
+--- Page 12 ---
+Table No.C3.1: Faculty qualification.
+Year X Y RF FQ = 2.5 x [(10X + 4Y) / RF )]
+2025-26(CAY) 9 14 15.00 24.33
+2024-25(CAYm1) 8 17 17.00 21.76
+2023-24(CAYm2) 7 19 18.00 20.28
+C4. Faculty Cadre Proportion
+Faculty Cadre Proportion is 1(RF1): 2(RF2): 6(RF3)
+RF1= No. of Professors required = 1/9 * No. of Faculty required to comply with 20:1 Student-Faculty ratio based on no. of students (S) as per C2 of this
+documents:.
+RF2= No. of Associate Professors required = 2/9 * No. of Faculty required to comply with 20:1 Student-Faculty ratio based on no. of students (S) as per
+section C2 of this documents:.
+RF3= No. of Assistant Professors required = 6/9 * No. of Faculty required to comply with 20:1 Student-Faculty ratio based on no. of students (S) as per
+section C2 of this documents:.
+Faculty cadre and qualification and experience should be as per AICTE/UGC norms.
+Table No.C4.1: Faculty cadre proportion details.
+Year Professors Associate Professors Assistant Professors
+Required F1 Available Required Available Required F3 Available
+F2
+CAY(2025-26) 1.00 4.00 3.00 5.00 10.00 14.00
+CAYm1(2024-25) 1.00 4.00 3.00 4.00 11.00 17.00
+CAYm2(2023-24) 2.00 3.00 4.00 4.00 12.00 19.00
+Average Numbers 1.33 3.67 3.33 4.33 11.00 16.67
+
+--- Page 13 ---
+C5. Visiting/Adjunct Faculty/Professor of Practice
+Table No. C5.1: List of visiting/adjunct faculty/professor of practice and their teaching and practical loads.
+(CAYm1) 2024-25
+S.No Name of the Person Designation Organization Name of the Course No. of
+hours
+handled
+1 AKHTAR HUSSAIN ANSARI Rtd. Professor Aligarh Muslim University Material Engineering 70.00
+2 B.K. PANDEY Rtd.Professor United Institute of Technology Thermal Engineering 82.00
+3 Dr. NIRJHAR ROY Rtd Professor MNNIT, prayagraj Industrial Engineering 82.00
+4 R.K.SRIVASTAVA Rtd Professor MNNIT, prayagraj Strength of Materials & Engineering Mechanics 78.00
+(CAYm2) 2023-24
+S.No Name of the Person Designation Organization Name of the Course No. of
+hours
+handled
+1 AKHTAR HUSSAIN ANSARI Rtd Professor Aligarh Muslim University Material Engineering 70.00
+2 B.K. PANDEY Rtd.Professor United Institute of Technolog Thermal Engineering 80.00
+3 Dr. NIRJHAR ROY Rtd.Professor MNNIT, prayagraj Industrial Engineering 70.00
+4 R.K.SRIVASTAVA Rtd.Professor MNNIT, prayagraj Strength of Materials & Engineering Mechanics 80.00
+(CAYm3) 2022-23
+S.No Name of the Person Designation Organization Name of the Course No. of
+hours
+handled
+1 AKHTAR HUSSAIN ANSARI Rtd.Professor Aligarh Muslim University Material Engineering 70.00
+2 B.K. PANDEY Rtd.Professor United Institute of Technolog Thermal Engineering 80.00
+3 Dr. NIRJHAR ROY Rtd.Professor MNNIT, prayagraj Industrial Engineering 70.00
+4 R.K.SRIVASTAVA Rtd.Professor MNNIT, prayagraj Strength of Materials & Engineering Mechanics 80.00
+
+--- Page 14 ---
+C6. Academic Research
+Table No. C6.1: Faculty publication details.
+2024-25 2023-24 2022-23
+S.No. Item
+(CAYm1) (CAYm2) (CAYm3)
+1 No. of peer reviewed journal papers 19 8 5
+published
+2 No. of peer reviewed conference papers 18 15 9
+published
+3 No. of books/book chapters published 3 2 1
+C7. Sponsored Research Project
+Table No. C7.1: List of sponsored research projects received from external agencies.
+2024–25 (CAYm1)
+PI Name Co-PI Name of the Dept., Project Title Name of the Funding Duration of Amount (Lacs)
+names (if where project is Agency the Project
+any) sanctioned
+Mr. Ajit Dr. Naveen Mechanical Engineering Development of a Green Energy System to CSTUP Lucknow under the 03 Years 15.25
+Kumar Kumar Tackle Environmental Issues: A Novel Research and Development
+Yadav Autonomous Solar Tree System Scheme
+Amount
+received (Rs.):
+15.25
+2023–24 (CAYm2)
+PI Name Co-PI names Name of the Dept., where Project Title Name of the Duration of the Amount (Lacs)
+(if any) project is sanctioned Funding Agency Project
+Dr. Vivek — Mechanical Engineering Modernization and Removal of Obsolescence AICTE – New 02 Years 7.32
+Kumar in Material Science & Testing Lab Delhi
+Amount received
+(Rs.): 7.32
+
+--- Page 15 ---
+2022–23 (CAYm3)
+PI Name Co-PI names Name of the Dept., where Project Title Name of the Duration of the Amount (Lacs)
+(if any) project is sanctioned Funding Agency Project
+Dr. Vivek — Mechanical Engineering Modernization and Removal of Obsolescence AICTE – New 02 Years 5.68
+Kumar in Material Science & Testing Lab Delhi
+Amount received
+(Rs.): 5.68
+Total Amount (Lacs) Received for the Past 3 Years: 28.25
+Note*:
+Only sponsored research projects will be considered. Infrastructure-based projects will not be considered here.
+C8. Consultancy Work
+Table No. C8.1: List of consultancy projects received from external agencies.
+2024-25 (CAYm1)
+PI Name Co-PI names Name of the Dept., Project Title Name of the Duration of Amount
+(if any) where project is Funding Agency the Project (Lacs)
+sanctioned
+Dr. Dinesh Sharad Chandra Mechanical Engineering Technical Skill Development Program for Institute of 1 Year 0.55
+Kumar Srivastava Mechanical Engineering Students and Engineers India
+Young Engineers
+Dr. Vivek Dr. Mohan Mechanical Engineering Productivity Improvement through Preman 1 Year 0.41
+Kumar Gupta Process Optimization in Manufacturing Enterprises
+Unit
+Dr. Rakesh Dr. Naveen Mechanical Engineering Industry-Oriented Mechanical Skill Engineers 1 Year 3.05
+Kumar Kumar Enhancement Program for Engineering Careers
+Yadav Students
+Dr. Mohan Rohit Mechanical Engineering Mechanical Properties Analysis of Acess Infratech 6 Months 0.14
+Gupta Material
+Amount
+Received (Rs.):
+4.15
+
+--- Page 16 ---
+2023-24 (CAYm2)
+PI Name Co-PI names Name of the Dept., Project Title Name of the Duration of Amount
+(if any) where project is Funding Agency the Project (Lacs)
+sanctioned
+Dr. Dinesh Sharad Chandra Mechanical Engineering Technical Skill Development Program for Institute of 1 Year 1.16
+Kumar Srivastava Mechanical Engineering Students and Engineers India
+Young Engineers
+Dr. Manas Dr. Santosh Mechanical Engineering Design Improvement and Productivity Brijesh 1 Year 0.73
+Pandey Singh Enhancement of Manufacturing Processes Enterprises
+Dr. Rehan Gaurav Verma Mechanical Engineering Design and Performance Analysis of SRA Suspense 1 Year 0.42
+Haider Automotive Suspension Systems
+Dr. Mohan Rajendra P Mechanical Engineering Testing of equipment SLOL 6 Months 0.18
+Gupta Verma
+Amount
+Received (Rs.):
+2.49
+2022-23 (CAYm3)
+PI Name Co-PI names Name of the Dept., Project Title Name of the Duration of Amount
+(if any) where project is Funding Agency the Project (Lacs)
+sanctioned
+Dr. Dinesh Sharad Chandra Mechanical Engineering Technical Skill Development Program for Institute of 1 Year 0.90
+Kumar Srivastava Mechanical Engineering Students and Engineers India
+Young Engineers
+Dr. Vivek Dr. Rehan Mechanical Engineering Productivity Improvement and Process KGN Udyog 1 Year 1.52
+Kumar Haider Optimization in Manufacturing Unit
+Dr. Mohan Rohit Mechanical Engineering Performance Analysis of Equipment YESH 3 Months 0.05
+Gupta Enterprises
+Amount
+Received (Rs.):
+2.47
+Total amount (Lacs) received for the past 3 years: 9.11
+Note*:
+Only consultancy projects will be considered. Infrastructure-based projects will not be considered here.
+
+--- Page 17 ---
+C9. Institution Seed Money or Internal Research Grant to its Faculty for Research Work
+Table No. C9.1: List of faculty members received seed money or internal research grant from the Institution.
+2024–25 (CAYm1)
+Duration of the Amount Utilized Outcomes of the
+Faculty Name Project Title / Support for Activity Amount (Lacs)
+Project (Lacs) Project
+10 Research Papers
+Dr. Naveen Kumar Oxidation and hot corrosion 1 Year 3.12 3.12
+Published
+03 Research Papers
+Dr. Mohan Gupta Heat Transfer Enhancement 1 Year 0.56 0.56
+Published
+Dr. Rakesh Kumar Study of mechanical properties and wear behaviour of 02 Research Papers
+1 Year 0.31 0.31
+Yadav Aluminium Metal Matrix Composite Published
+03 Research Papers
+Dr. Vivek Kumar Renewable Energy Generation 1 Year 1.42 1.42
+Published
+01 Research Paper
+Dr. Dinesh Kumar Thermal Power Generation 6 Months 0.20 0.20
+Published
+01 Research Paper
+Mr. Gaurav Verma Characterization of thermal resistance aluminium oxide 3 Months 0.05 0.05
+Published
+01 Research Paper
+Mr. Sanjay Awasthi Characterization of thermal resistance aluminium oxide 1 Year 0.35 0.35
+Published
+02 Research Papers
+Dr. Jitendra Kumar Supply Chain Management 1 Year 0.48 0.48
+Published
+01 Research Paper
+Dr. Manas Pandey Wear Analysis of Railway Track 6 Months 0.20 0.20
+Published
+01 Research Paper
+Mr. Shailendra Kumar Strengthening of Aluminum Alloy 6 Months 0.21 0.21
+Published
+Mr. Sharad Chandra 01 Research Paper
+Mechanical Characterization of Material 6 Months 0.10 0.10
+Srivastava Published
+Amount Received
+(Rs.): 7.00
+2023–24 (CAYm2)
+Faculty Name Project Title / Support for Activity Duration of the Amount (Lacs) Amount Utilized Outcomes of the
+Project (Lacs) Project
+Dr. Chetan Research Work (Additive 6 Months 0.20 0.20 Research Paper
+Swaroop Manufacturing) Published
+Amount Received (Rs.):
+0.20
+
+--- Page 18 ---
+2022–23 (CAYm3)
+Faculty Name Project Title / Support for Activity Duration of the Project Amount (Lacs) Amount Utilized (Lacs) Outcomes of the Project
+Sanjay Awasthi 3D Printer 1 Year 0.10 0.10 Prototype Model
+Amount received (Rs.): 0.10
+Total Amount (Lacs) Received for the Past 3 Years: 7.30
+PART D: Laboratory Infrastructure in the Department
+(Data to be filled in for the Department)
+D1. Adequate and Well-Equipped Laboratories, and Technical Manpower
+Table No.D1.1: List of laboratories and technical manpower.
+No. of
+Weekly
+students Technical Manpower Support
+utilization status
+Sr. Name of the per
+Name of the Important equipment (all the courses
+No. Laboratory setup
+for which the lab Name of the
+(Batch Designation Qualification
+is utilized) technical staff
+Size)
+Venturimeter,Orifimeter,
+FLUID MECHANICS
+Rotamter,PitotTube,Reynolds
+Apparatus, Major & Minor Losses Technical
+LAB
+1 25 Apparatus Pipe Friction Test Rig 04 Hrs. Mr. Sunil Pandey Diploma
+Support
+(C Block Ground Floor)
+Centrifugal Pump Test Rig,
+Reciprocating Pump Test Rig, Pelton
+Wheel Turbine Model, Francis
+FLUID MACHINERY
+Turbine Test Rig, Kaplan Turbine
+Technical
+LAB
+2 25 Model. 04 Hrs. Mr. Sunil Pandey Diploma
+Support
+(C Block Ground Floor)
+
+--- Page 19 ---
+Universal Testing Machine (UTM) –
+Tensile, compression & bending tests,
+MATERIAL SCIENCE
+Brinell Hardness Tester ,Rockwell
+Technical
+3 LAB (C Block 25 Hardness Tester, Impact Testing 02 Hrs. Mr. Mohit Singh Diploma
+Support
+Machine (Izod/Charpy)
+Ground Floor)
+Vernier Caliper, Micrometer (Screw
+MEASUREMENT AND Gauge), Dial Indicator, Height
+Gauge, Slip Gauges(Gauge Blocks), Technical
+4 METROLOGY LAB 2 5 2 Hrs. Mr. Uttam Singh Diploma
+Sine Bar, Bevel Protractor Support
+(C Block Ground Floor)
+I.C. Engine Test Rig (Petrol &
+Diesel)
+APPPLIED
+THERMODYNAMICS Boiler Model ,Cooling Tower Model, Mr Suresh Technical
+5 25 2 Hrs. Diploma
+LAB (C Bomb Calorimeter, Exhaust Gas Tiwari Support
+Block Ground Floor) Analyzer, Orsat Apparatus
+Universal Governor Apparatus,
+Gyroscope Apparatus, Whirling of
+THEORY OF Shaft Apparatus, Static &
+Dynamic Balancing Machine, Four- Technical
+6 MACHINE LAB 2 5 2 Hrs. Mr. Uttam Singh Diploma
+Bar / Slider-Crank Mechanism Model Support
+(C Block First Floor) Vibration Apparatus (Spring–Mass
+System)
+Thermal Conductivity Apparatus (for
+HEAT AND MASS
+solid materials), Composite Wall
+Technical
+7 TRANSFER LAB 25 Apparatus, Pin Fin Apparatus Heat 02 Hrs. Mr. Sunil Pandey Diploma
+Support
+Transfer in Natural & Forced
+(C Block First Floor)
+Convection Setup. Parallel Flow &
+Counter Flow Heat Exchanger
+
+--- Page 20 ---
+Apparatus. Stefan–Boltzmann
+Apparatus
+Vapor Compression Refrigeration
+(VCR) Test Rig, Vapor Absorption
+Refrigeration (VAR) Test Rig
+REFRIGERATION & ,Window / Split AC Model , Ice Plant
+Demonstration Rig, Compressor Test
+AIR CONDITIONING Mr. Suresh Technical
+8 25 Model (Reciprocating / Rotary) 2 Hrs. Diploma
+LAB (C Block First Evaporator & Condenser Models Yadav Support
+Floor)
+Desktop Computers / Workstations
+(with AutoCAD software installed)-30
+Intel Core i5 8GB RAM, High-
+Resolution Monitors, UPS / Power
+CADM LAB (C Mr. Laxmikant Technical
+Backup Internet Connection /
+9 25 2Hrs. Diploma
+Block First Floor) Pandey Support
+Network Access, Keyboard, Mouse,
+& Software Licenses & Updates
+(AutoCAD / Auto Desk Suite)
+Drawing Boards / Tables, T-
+Square and Set Squares (45° &
+60°),Drawing Sheets / A4 & A3
+ENGINEERING
+Sizes, Pencils, Erasers, and
+Mr.PK Technical
+10 GRAPHICS LAB 6 0 Sharpeners ,Compasses and Dividers, 16 Hrs. Diploma
+Protractors and Scales (Engineering / Srivastava Support
+(A Block Ground Floor)
+Metric / Vernier ) French Curves and
+Templates,
+
+--- Page 21 ---
+Carpentry Tools (Saws, Chisels,
+Hammers),Fitting Tools (Files, Vices,
+Drills),Welding Equipment (Arc &
+WORKSHOP Gas Welding),Smithy / Foundry Tools
+(Forge, Anvil)Tin-Smithy Tools
+PRACTICE LAB
+(Shears, Soldering),Power Tools Mr. Vinod Technical
+11 (B Block Ground Floor) 60 (Lathe, Grinder, Drill),Measuring 16 Hrs. Agarwal Support ITI
+Instruments (Vernier,
+Micrometer),Safety Equipment
+(Gloves, Goggles, Aprons)
+Lathe Machine (Engine
+Lathe),Milling Machine
+(Horizontal/Vertical) ,Drilling
+Machine, Grinding Machine (Surface
+/ Cylindrical),Shaping & Slotting
+Machine, CNC Machine
+MANUFACTURING
+(optional),Gear Cutting & Hobbing
+SCIENCE - I Machine, Measuring Instruments
+Technical
+12 (B Block Ground Floor) 25 (Vernier Caliper, Micrometer, Dial 2Hrs. Mr Parvez ITI
+Support
+Gauge)
+Jigs & Fixtures
+Work holding Devices (Vices,
+Clamps)
+CNC Machines (Milling/Turning)
+Welding Machines (Arc, MIG,
+MANUFACTURING
+TIG),Casting & Foundry Equipment,
+SCIENCE - II Heat Treatment Furnace, Press &
+Mr Manoj Technical
+13 (B Block Ground Floor) 25 Sheet Metal Forming Machines, 2Hrs. ITI
+Dubey Support
+Grinding Machine ,Gear Cutting &
+Finishing Machines Measuring
+Instruments ( Vernier, Micrometer,
+Dial Gauge)
+
+--- Page 22 ---
+Drawing Board / Table, T-Square, Set
+Squares (45° &
+60°),Protractors & Scales, Compasses
+MACHINE DESIGN Technical
+14 25 & Dividers, French Curves & 2Hrs. Mr.Uttam singh Diploma
+(A Block First Floor) Support
+Templates, Pencils, Erasers,
+Sharpeners
+Desktop Computers / Workstations
+MACHINE DRAWING Mr. PK Technical
+15 25 (with AutoCAD software installed)-59 2Hrs. Diploma
+(C Block First Floor) Srivastava Support
+Intel Core i5 8GB.
+D2. Safety Measures in Laboratories
+Table No. D2.1: List of various safety measures in laboratories.
+Sr. No. Name of the Laboratory Safety Measures
+General Rules of Conduct in Laboratories are displayed.
+Fire Extinguisher, Safety Precaution Charts.
+Maintaining a clean and well –organized laboratory.
+Engineering graphics
+1 Specific Safety Rules for students are displayed.
+Machine drawing
+Well-trained technical supporting staff.
+Avoiding the use of cell phones is displayed inside the laboratory.
+Appropriate storage area(for students bgas ,botools,etc)
+Workshop Practice General Rules of Conduct in Laboratories are displayed.
+2 Manufacturing science – I Fire Extinguisher, Safety Precaution Charts.
+Manufacturing science - II Maintaining a clean and well –organized laboratory.
+
+--- Page 23 ---
+Specific Safety Rules for students are displayed.
+Well-trained technical supporting staff.
+Avoiding the use of cell phones is displayed inside the laboratory.
+First aid box is kept inside the laboratory.
+Periodical servicing and checking of the lab equipment.
+Appropriate storage area(for students bags ,bottles,etc)
+In case of any cut or burn on body, workshop is equipped with the first aid box and fire
+extinguishers.
+Workshop is equipped safety shoes, hand gloves and safety glasses.
+All experiments are performed under the supervision of faculty in-charge/experts.
+General Rules of Conduct in Laboratories are displayed.
+Material Science and testing Fire Extinguisher, Safety Precaution Charts.
+Measurement and Meteorology Maintaining a clean and well – organized laboratory.
+Fluid Mechanics Specific Safety Rules for students are displayed.
+Fluid Machinery Well-trained technical supporting staff.
+3 Applied thermodynamics Avoiding the use of cell phones is displayed inside the laboratory.
+Theory of machine First aid box is kept inside the laboratory.
+Heat and mass transfer Periodical servicing and checking of the lab equipment.
+Refrigeration & air conditioning Appropriate storage area(for students bags ,bottles,etc)
+4 Machine design General Rules of Conduct in Laboratories are displayed.
+
+--- Page 24 ---
+CAD/CAM LAB Fire Extinguisher, Safety Precaution Charts.
+Maintaining a clean and well –organized laboratory.
+Specific Safety Rules for students are displayed.
+Well-trained technical supporting staff.
+Avoiding the use of cell phones is displayed inside the laboratory.
+First aid box is kept inside the laboratory.
+Periodical servicing and checking of the lab equipment.
+Appropriate storage area(for students bags ,bottles,etc)
+Internet security system /Firewall
+1Gbps + 250Mbps+50 Mbps)
+5 Computer Lab
+Antivirus
+D3. Project Laboratory/Research Laboratory
+Research Lab
+S no Apparatus Available Facility Available
+1 Lathe Tool Dynamometer (Digital) Measures axial, radial, and tangential cutting forces
+The 40×–2000× magnification range with digital imaging is ideal for research studies on
+Digital Microscope (40x–2000x) material microstructures and mechanical surface analysis. Specifications similar to binocular
+2
+compound microscopes in this class include multiple achromatic objectives and LED
+illumination for clear image.
+Digital Micro hardness Tester Designed for micro hardness testing with Vickers/Knoop scales, ideal for thin films,
+3
+coatings, and microstructure analysis
+Digital Surface Roughness
+A Digital Surface Roughness Tester is essential for research and experiments in suface
+4
+finish, material processing, and quality control
+5 WEAR TEST RIG Digital LVDT wear measurement
+
+--- Page 25 ---
+Friction measurement with software
+Maximum temperature: 2000°C
+MUFFLE FURNACE TEMPT -2000
+CENTRIGADE
+- Working temperature: 1800°C
+6
+- heating elements
+7 Fused Deposition Modelling (3 D Printer) Used to produce models and prototypes for academic teaching and research work.
+8 Laser Cutting Machine CO 2 Laser cutting and engraving using MDF sheet.
+Computer Lab
+SNO Name of the important equipment Facilities
+1 59 nos. of Intel core i5 8GB RAM Desktop To support laboratory work, programming,
+1 nos. of Intel core i3 simulation, and project activities.
+2 8GB RAM, 256 & 128 GB SSD For supporting programming, simulation, laboratory
+DVD RW experiments, and project work.
+3 22” Color Monitor To support laboratory work, programming,
+simulation, and project activities.
+4 Laser,Scroll Mouse For supporting programming, simulation, laboratory
+experiments, and project work
+5 AUTO CAD/MAT LAB To support laboratory work, programming,
+simulation, and project activities.
+6 LAN SWITCH -1000MBPS To support programming, simulation, laboratory
+2- LAN SWITCH -100MBPS experiments, and project work
+9 View sonic projector display wifi . To support teaching, presentations, simulation
+demonstrations, and project work
+
+--- Page 26 ---
+Additional Mini Departmental Workshop/Project Lab
+SNo Apparatus Available Facility Available
+1 Welding Machine Electric Arc Welding for metal parts fabrication of final year projects.
+2 Machine Tool Assembly of final year projects.
+3 Painting and Polishing Shop Display and protection from rusting and corrosion.
+4 Morse Test(Petrol Engine) To find BHP, IP, Mechanical Efficiency of 4 stroke petrol engine.
+5 Diesel Engine To find BHP,IP, Mechanical Efficiency of 4 stroke petrol engine
+6 Battery Charging Machine To charge 12 volt battery of car and other automobile.
+Advance Machining and Testing Lab
+S no Apparatus Available Facility Available
+1 Robotic Arm Pick and place of object.
+2 CNC Lathe Machine Turning, Facing ,Step-Turning, Chamfering ,Knurling
+3 CNC Milling Machine Gear cutting, boring and slotting.
+4 Digital Universal Testing Machine Tensile and Compressive Test
+5 3D Printer Additive Manufacturing products.
+Digital Scanning Calorimeter Thermal analysis, phase change transition, temperature range upto 6000C
+6
+
+--- Page 27 ---
+Centre of Excellence-ElectricVehicle Lab
+SNo Apparatus Available Facility Available
+1 Electric Go Cart Working model to display real life application of Electric vehicle.
+2 Electric Scooty Conversion from petrol engine to E-vehicle
+3 Electric Charging Station Charging of electric vehicle
+4 Battery charge and discharge test system Charging and discharging of battery
+5 Cell charging discharging & capacity tester To evaluate battery configuration and capacity.
+6 Spot Welding Machine Welding of automobile components
+PART E: First Year faculty and financial Resources
+(Data to be filled in for the first year course faculty and budget allocation and utilization)
+E1. First Year Student-Faculty Ratio (FYSFR)
+Table No. E1.1: FYSFR details
+Year Sanctioned intake No. of required No. of faculty members in Basic Science No. of faculty Percentage= No. of
+of all UG programs faculty Courses & Humanities and Social members in faculty members
+(S4) (RF4= S4/20) Sciences including Management courses Engineering ((NS1*0.8) +
+(NS1) Science (NS2*0.2))/(No. of
+Courses (NS2) required faculty
+(RF4));
+Percentage=
+((NS1*0.8)
++(NS2*0.2))/RF
+2023-24(CAYm2) 1080 54 34 76 79
+2024-25(CAYm1) 1080 54 38 81 86
+2025-26(CAY) 1080 54 41 91 94
+E2. Budget Allocation, Utilization, and Public Accounting at Institute Level
+
+--- Page 28 ---
+Table No. E2.1: Budget and actual expenditure incurred at Institute level.
+Budgeted Actual Expenses Budgeted Actual Expenses Budgeted Actual Expenses Budgeted Actual Expenses
+Items in 2025- in 2025- in 2024- in 2024- in 2023- in 2023- in 2022- in 2022-
+26 26 till 25 25 till 24 24 till 23 23 till
+Infrastructure 6500000 6313850 6000000 5879882 5500000 5540077 6000000 5720925
+Built-Up
+Library 2500000 2525547 2500000 2351962 2300000 2216036 2000000 2118364
+Laboratory 3800000 3788329 3500000 3527948 3400000 3324059 3800000 3632561
+equipment
+Teaching and non- 1300000 1154788 1200000 1127002 1050000 1016903 9500000 9202517
+teaching staf
+Outreach Programs 2500000 2525647 2400000 2351962 2300000 2216036 2100000 2088364
+R&D 4000000 3788329 3500000 3527948 3400000 3324059 2700000 2632551
+Training, 2500000 2525347 2400000 2351962 2200000 2216036 2000000 2088364
+Placement and
+Indust
+SDGs 4000000 3767884 1700000 1646378 1600000 1551226 1200000 1161858
+Entrepreneurship 1300000 1262773 1200000 1175986 1100000 1108023 1200000 1144187
+Others, specify 8000000 7450732 6500000 6169098 5000000 4855925 3200000 3166044
+Total 481000000 454963300 417000000 402531545 373000000 365205150 337000000 329557380
+
+--- Page 29 ---
+E3. Budget Allocation, Utilization, and Public Accounting at Program Specific Level
+Table No. E3.1: Budget and actual expenditure incurred at program level.
+Budgeted Actual Expenses Budgeted Actual Expenses Budgeted Actual Expenses Budgeted Actual Expenses
+Items in 2025- in 2025- in 2024- in 2024- in 2023- in 2023- in 2022- in 2022-
+26 26 till 25 25 till 24 24 till 23 23 till
+Laboratory 4000000 3682494 2400000 2291923 2000000 2038574 3000000 2948842
+equipment
+Software 1500000 1484000 1500000 1491000 1000000 1036800 1300000 1210500
+SDGs 1300000 1351827 1300000 1269568 1200000 1151333 1300000 1242787
+Support for faculty 1500000 1476400 1400000 1307150 1200000 1128160 1300000 1220000
+developmen
+R & D 2000000 1982494 1400000 1391923 1500000 1438574 2000000 1948827
+Industrial Training, 2000000 1988321 1700000 1627944 1500000 1459045 2000000 1632547
+Industry exp
+Miscellaneous 1500000 1436494 1300000 1258390 1250000 1207712 1200000 1189760
+Expenses*
+Total 13800000 13402030 11000000 10637898 9650000 9460198 12100000 11393263
