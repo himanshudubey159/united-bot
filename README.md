@@ -2,6 +2,11 @@
 
 A fully offline, local Retrieval-Augmented Generation (RAG) assistant for **United Group of Institutions (UCER / UGI, Prayagraj)**. It answers questions strictly from a curated college knowledge base stored in ChromaDB, powered locally by Ollama with no external LLM APIs.
 
+## 🎥 Live Demo
+
+**Watch United Bot in action:** [Google Drive Demo](https://drive.google.com/file/d/1A-6locxCVTv5spfZeaedNgaC9smzeT1J/view?usp=sharing)
+
+
 ## Architecture
 
 ![United Bot — Local RAG Architecture](docs/architecture.jpg)
